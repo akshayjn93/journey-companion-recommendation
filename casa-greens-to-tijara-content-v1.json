@@ -71,7 +71,8 @@
       "faridabad",
       "mughal",
       "jahangir",
-      "founding"
+      "founding",
+      "area"
     ],
     "location": {
       "lng": 77.3114,
@@ -104,7 +105,8 @@
       "ballabhgarh",
       "1857",
       "nahar-singh",
-      "freedom-struggle"
+      "freedom-struggle",
+      "must-hear"
     ],
     "location": {
       "lng": 77.325,
@@ -168,7 +170,9 @@
     "tags": [
       "aravalli",
       "mountains",
-      "geology"
+      "geology",
+      "must-hear",
+      "area"
     ],
     "location": {
       "lng": 77.09,
@@ -267,7 +271,8 @@
       "gurugram",
       "gurgaon",
       "place-name",
-      "mahabharata"
+      "mahabharata",
+      "area"
     ],
     "location": {
       "lng": 77.0299,
@@ -466,7 +471,8 @@
       "tijara",
       "jain",
       "temple",
-      "chandraprabhu"
+      "chandraprabhu",
+      "must-hear"
     ],
     "location": {
       "lng": 76.8555,

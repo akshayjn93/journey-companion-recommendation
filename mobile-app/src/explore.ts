@@ -1,10 +1,31 @@
 import * as Location from 'expo-location';
-import { findAhead, HeadingTracker } from './ahead';
+import {
+  chooseNext,
+  DESTINATION_GAP_MS,
+  findAhead,
+  findAtDestination,
+  findNearby,
+  HeadingTracker,
+  isFood,
+  PaceTracker,
+  WALK_GAP_MS,
+  WALK_RADIUS_METERS,
+} from './ahead';
 import { fetchNearbyStories } from './api';
 import { markStep, recordError } from './diagnostics';
 import { haversineMeters } from './geo';
 import type { StoryLanguage } from './types';
-import { canStartNow, gapSecondsLeft, playNext, queueStory, type Position } from './playback';
+import {
+  canStartNow,
+  currentGapMs,
+  gapSecondsLeft,
+  playNext,
+  queueStory,
+  type Position,
+} from './playback';
+import { fitsDiet } from './interests';
+import type { Place } from './places';
+import { getSettings } from './settings';
 import {
   getState,
   readExplorePlayed,
@@ -32,11 +53,20 @@ const FIRST_DOWNLOAD_TIMEOUT_MS = 70000;
 const REFRESH_TIMEOUT_MS = 20000;
 
 const heading = new HeadingTracker();
+const pace = new PaceTracker();
 let refreshing = false;
 let lastRefreshAttemptAt = 0;
 
+/** The place the listener said they are heading to, if any. Kept for this drive only. */
+let destination: Place | null = null;
+
+export function setDestination(place: Place | null) {
+  destination = place;
+}
+
 export function resetExplore() {
   heading.reset();
+  pace.reset();
   refreshing = false;
   lastRefreshAttemptAt = 0;
 }
@@ -89,6 +119,28 @@ export async function prepareExplore(
   return { ok: true, message: `${fresh} new stories saved.` };
 }
 
+/**
+ * Downloads the stories around the phone for the preview screen. It does not
+ * start a drive and does not touch the saved journey.
+ */
+export async function fetchNearbyForPreview(apiBase: string, language: StoryLanguage) {
+  const permission = await Location.requestForegroundPermissionsAsync();
+  if (permission.status !== 'granted') {
+    throw new Error('Location permission (while using the app) was denied.');
+  }
+  const fix =
+    (await Location.getLastKnownPositionAsync({ maxAge: 5 * 60 * 1000 })) ??
+    (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced }));
+  const center = { lng: fix.coords.longitude, lat: fix.coords.latitude };
+  return fetchNearbyStories(
+    apiBase,
+    center,
+    DOWNLOAD_RADIUS_METERS,
+    FIRST_DOWNLOAD_TIMEOUT_MS,
+    language,
+  );
+}
+
 /** Downloads a fresh set of stories once the traveller has moved far enough. */
 function refreshIfNeeded(position: Position) {
   const { apiBase, center, storyLanguage } = getState();
@@ -126,25 +178,63 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
   refreshIfNeeded(position);
 
   const headingDeg = heading.update(position, gpsHeadingDeg, position.speedKmh);
+  const walkingPace = pace.update(position, Date.now(), position.speedKmh);
   const state = getState();
 
   if (state.isPaused) {
     setState({ statusMessage: 'Stories are paused.' });
     return;
   }
-  if (headingDeg === null) {
-    setState({ statusMessage: 'Finding your direction of travel. Keep driving...' });
-    return;
+
+  const settings = getSettings();
+  // A vegetarian is never told about a place that serves meat.
+  const stories = state.stories.filter(item => fitsDiet(item, settings.diet));
+
+  const last = state.stories.find(item => item.id === state.currentStoryId);
+  const choice = { lastWasFood: last ? isFood(last) : null, interests: settings.interests };
+
+  // At walking pace, tell what is close by, in any direction. The direction
+  // of travel is not reliable this slow, and in a crowded bazaar the shop
+  // beside you matters more than one two kilometres ahead.
+  let next = walkingPace
+    ? chooseNext(
+        findNearby(stories, state.triggeredIds, position, WALK_RADIUS_METERS),
+        choice,
+      )
+    : null;
+  let closeBy = next !== null;
+  let atDestination = false;
+  let upcoming: ReturnType<typeof findAhead>['upcoming'] = null;
+
+  // Heading to a place: once near it, its stories come first.
+  if (!next && destination) {
+    next = chooseNext(findAtDestination(stories, state.triggeredIds, position, destination), choice);
+    atDestination = next !== null;
   }
 
-  const { tellable, upcoming } = findAhead(state.stories, state.triggeredIds, position, headingDeg);
+  if (!next) {
+    if (headingDeg === null) {
+      setState({ statusMessage: 'Working out which way you are heading. Keep driving.' });
+      return;
+    }
+    const ahead = findAhead(stories, state.triggeredIds, position, headingDeg);
+    next = chooseNext(ahead.tellable, choice);
+    upcoming = ahead.upcoming;
+  }
+
+  // Stories that are right beside the listener can follow each other sooner.
+  const gapMs = closeBy
+    ? Math.min(WALK_GAP_MS, currentGapMs())
+    : atDestination
+      ? Math.min(DESTINATION_GAP_MS, currentGapMs())
+      : currentGapMs();
 
   try {
     // The story is picked only at the moment it can play, so it is always
-    // the nearest one ahead right now and never a stale choice.
-    if (tellable.length && canStartNow()) {
-      queueStory(tellable[0].story, position);
-      if (playNext(position)) return;
+    // the right one for where the listener is now, never a stale choice.
+    if (next && canStartNow(gapMs)) {
+      queueStory(next.story, position);
+      if (playNext(position, gapMs)) return;
     } else {
       playNext(position);
     }
@@ -154,18 +244,22 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
 
   if (getState().isSpeaking) return; // keep the "Playing ..." message
 
-  if (tellable.length) {
-    const minutes = Math.ceil(gapSecondsLeft() / 60);
+  if (next) {
+    const minutes = Math.ceil(gapSecondsLeft(gapMs) / 60);
     setState({
-      statusMessage: `Next: "${tellable[0].story.title}" after a quiet gap of about ${minutes} min.`,
+      statusMessage: closeBy
+        ? `Close by: "${next.story.title}", in about ${minutes} min.`
+        : atDestination
+          ? `Near ${destination?.name}: "${next.story.title}", in about ${minutes} min.`
+          : `Next up: "${next.story.title}", in about ${minutes} min.`,
     });
   } else if (upcoming) {
     setState({
-      statusMessage: `Next: "${upcoming.story.title}" about ${kmText(upcoming.aheadMeters)} ahead.`,
+      statusMessage: `Next up: "${upcoming.story.title}", about ${kmText(upcoming.aheadMeters)} ahead.`,
     });
   } else {
     setState({
-      statusMessage: `No stories ahead right now. ${state.stories.length} stories saved for this area.`,
+      statusMessage: 'No stories just ahead. Enjoy the quiet.',
     });
   }
 }

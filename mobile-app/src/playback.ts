@@ -2,6 +2,7 @@ import { haversineMeters } from './geo';
 import { markStep, recordError } from './diagnostics';
 import { isSpeaking, speakStory, stopSpeaking, type EndReason } from './narration';
 import { logPlay } from './playLog';
+import { GAP_MINUTES, getSettings } from './settings';
 import { getState, setState } from './store';
 import type { Story } from './types';
 
@@ -12,26 +13,31 @@ import type { Story } from './types';
 export const MIN_GAP_MS = 60 * 1000;
 
 /**
- * Explore mode has no plan, so the phone does all the pacing itself. This
- * matches the backend's default gap (defaultMinGapMinutes = 5).
+ * Explore mode has no plan, so the phone does all the pacing itself. The gap
+ * comes from the user's "how talkative" setting: 8, 5 or 3 minutes. The middle
+ * one matches the backend's default (defaultMinGapMinutes = 5).
  */
-export const EXPLORE_MIN_GAP_MS = 5 * 60 * 1000;
-
 function minGapMs(): number {
-  return getState().mode === 'explore' ? EXPLORE_MIN_GAP_MS : MIN_GAP_MS;
+  if (getState().mode !== 'explore') return MIN_GAP_MS;
+  return GAP_MINUTES[getSettings().talkativeness] * 60 * 1000;
 }
 
 /** True when a new story may start right now. */
-export function canStartNow(): boolean {
+export function canStartNow(gapMs: number = minGapMs()): boolean {
   const state = getState();
   if (!state.isDriving || state.isPaused) return false;
   if (isSpeaking()) return false;
-  return Date.now() - lastEndedAt >= minGapMs();
+  return Date.now() - lastEndedAt >= gapMs;
+}
+
+/** The quiet gap that applies right now, from the listener's setting. */
+export function currentGapMs(): number {
+  return minGapMs();
 }
 
 /** Seconds left before the quiet gap is over. 0 when a story may start. */
-export function gapSecondsLeft(): number {
-  return Math.max(0, Math.ceil((minGapMs() - (Date.now() - lastEndedAt)) / 1000));
+export function gapSecondsLeft(gapMs: number = minGapMs()): number {
+  return Math.max(0, Math.ceil((gapMs - (Date.now() - lastEndedAt)) / 1000));
 }
 
 /**
@@ -82,14 +88,14 @@ export function queueStory(story: Story, position: Position) {
  * never talk over a story, keep a quiet gap, and respect pause.
  * Returns the story that started, if any.
  */
-export function playNext(position?: Position): Story | null {
+export function playNext(position?: Position, gapMs: number = minGapMs()): Story | null {
   if (position) lastPosition = position;
   const here = lastPosition;
 
   const state = getState();
   if (!state.isDriving || state.isPaused || !state.queuedIds.length) return null;
   if (isSpeaking()) return null;
-  if (Date.now() - lastEndedAt < minGapMs()) return null;
+  if (Date.now() - lastEndedAt < gapMs) return null;
 
   const queuedIds = [...state.queuedIds];
   const triggeredIds = new Set(state.triggeredIds);
@@ -169,7 +175,7 @@ function onStoryEnd(story: Story, reason: EndReason, listenedSeconds: number) {
       isSpeaking: false,
       triggeredIds,
       statusMessage:
-        "The phone's voice did not start. Stop driving and use Test voice on the start screen.",
+        "The phone's voice did not start. End the drive and check the voice in Settings.",
     });
   } else {
     setState({ isSpeaking: false });
@@ -187,6 +193,43 @@ function onStoryEnd(story: Story, reason: EndReason, listenedSeconds: number) {
       recordError('Play next story', err);
     }
   }, minGapMs() + 500);
+}
+
+/** Where the phone last was. Null before the first GPS fix of a drive. */
+export function getLastPosition(): Position | null {
+  return lastPosition;
+}
+
+/**
+ * Plays a story the listener picked by hand from "Stories around you", right
+ * now. It counts as played, and the usual quiet gap follows it.
+ */
+export function playStoryNow(story: Story) {
+  // Ending the current story first lets its own bookkeeping finish.
+  stopSpeaking('stopped');
+  const state = getState();
+  const triggeredIds = new Set(state.triggeredIds);
+  triggeredIds.add(story.id);
+  setState({
+    triggeredIds,
+    queuedIds: state.queuedIds.filter(id => id !== story.id),
+    currentStoryId: story.id,
+    isSpeaking: true,
+    statusMessage: `Playing "${story.title}".`,
+  });
+  const base = {
+    journeyId: state.journeyId,
+    storyId: story.id,
+    title: story.title,
+    distanceMeters: distanceTo(story, lastPosition),
+  };
+  logPlay({ event: 'picked', ...base });
+  logPlay({ event: 'started', ...base });
+  speakStory(
+    story.summary,
+    (reason, listenedSeconds) => onStoryEnd(story, reason, listenedSeconds),
+    story.language ?? 'en',
+  );
 }
 
 /** Stops the story that is playing now. The next one still waits for the gap. */

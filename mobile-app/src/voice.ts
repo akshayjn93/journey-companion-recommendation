@@ -10,6 +10,20 @@ const VOICE_KEY = 'journey-companion:voice:v1';
 
 /** A little slower than normal, so the words are easier to follow in a car. */
 export const SPEECH_RATE = 0.9;
+/** English is slower still: Indian place names are hard for most English voices. */
+export const ENGLISH_SPEECH_RATE = 0.85;
+
+export function speechRateFor(language: StoryLanguage): number {
+  return language === 'en' ? ENGLISH_SPEECH_RATE : SPEECH_RATE;
+}
+
+/**
+ * Google's network voices send the text to a server and wait for the sound,
+ * so they can take 10 seconds to start. Their names say so.
+ */
+export function needsInternet(voice: { name: string; identifier?: string }): boolean {
+  return /network/i.test(`${voice.name} ${voice.identifier ?? ''}`);
+}
 
 export type PhoneVoice = {
   identifier: string;
@@ -19,6 +33,10 @@ export type PhoneVoice = {
 };
 
 let chosen: Partial<Record<StoryLanguage, string>> = {};
+// The best voice the phone has for each language. Used when the user has not
+// picked one, so we never depend on the phone guessing a voice from the
+// language code alone.
+let fallback: Partial<Record<StoryLanguage, string>> = {};
 let loading: Promise<void> | null = null;
 
 /** Safe to call many times. The background task calls it after a relaunch. */
@@ -32,6 +50,15 @@ export function loadVoiceSettings(): Promise<void> {
       } catch {
         // No saved choice: use the phone's default voice.
       }
+      for (const language of ['en', 'hi'] as const) {
+        const voices = await listVoices(language);
+        const best = voices[0];
+        if (!best) continue;
+        // For English, only an Indian voice that works without internet is
+        // worth naming. Otherwise the phone's own default is the safer choice.
+        if (language === 'en' && (!/-in\b/i.test(best.language) || needsInternet(best))) continue;
+        fallback[language] = best.identifier;
+      }
     })();
   }
   return loading;
@@ -39,7 +66,15 @@ export function loadVoiceSettings(): Promise<void> {
 
 /** The voice picked for this language, or undefined for the phone's default. */
 export function getVoiceFor(language: StoryLanguage): string | undefined {
-  return chosen[language];
+  // Hindi needs a Hindi voice named outright, or the phone may read it with
+  // an English voice. English uses the best Indian voice that runs on the
+  // phone, if there is one, because it says Indian place names better.
+  return chosen[language] ?? fallback[language];
+}
+
+/** True when the phone has at least one voice for this language. */
+export function hasVoiceFor(language: StoryLanguage): boolean {
+  return Boolean(fallback[language]);
 }
 
 export async function setVoiceFor(language: StoryLanguage, identifier: string | undefined) {
@@ -73,6 +108,7 @@ export async function listVoices(language: StoryLanguage): Promise<PhoneVoice[]>
     .sort(
       (a, b) =>
         indian(a) - indian(b) ||
+        Number(needsInternet(a)) - Number(needsInternet(b)) ||
         Number(b.enhanced) - Number(a.enhanced) ||
         a.identifier.localeCompare(b.identifier),
     );
@@ -81,5 +117,6 @@ export async function listVoices(language: StoryLanguage): Promise<PhoneVoice[]>
 /** A short label for a voice, for example "en-IN · x-ene-network (better quality)". */
 export function voiceLabel(voice: PhoneVoice): string {
   const short = voice.name.replace(new RegExp(`^${voice.language}-?`, 'i'), '') || voice.name;
-  return `${voice.language} · ${short}${voice.enhanced ? ' (better quality)' : ''}`;
+  const slow = needsInternet(voice) ? ' (needs internet, slow to start)' : '';
+  return `${voice.language} · ${short}${voice.enhanced ? ' (better quality)' : ''}${slow}`;
 }
