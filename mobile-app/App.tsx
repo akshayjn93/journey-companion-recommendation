@@ -10,7 +10,8 @@ import {
   recordError,
   type LastRun,
 } from './src/diagnostics';
-import { fetchNearbyForPreview, prepareExplore } from './src/explore';
+import { fetchNearbyForPreview, prepareExplore, setDestination } from './src/explore';
+import { findPlace } from './src/places';
 import './src/locationTask';
 import { isTrackingActive, startDriving, stopDriving } from './src/locationTask';
 import { speakStory, stopSpeaking } from './src/narration';
@@ -58,7 +59,7 @@ installGlobalErrorHandler();
 
 // Changes sent through Expo Update keep the same version and build number, so
 // this counter is the only way to see on the phone that an update arrived.
-const UPDATE_NUMBER = 1;
+const UPDATE_NUMBER = 2;
 
 const VERSION = `${appConfig.expo.version} (build ${appConfig.expo.android.versionCode}, update ${UPDATE_NUMBER})`;
 
@@ -87,6 +88,8 @@ export default function App() {
   const [page, setPage] = useState<Page>('home');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // Where the listener says they are heading. Optional, and for one drive only.
+  const [destinationId, setDestinationId] = useState<string | null>(null);
   const [trip, setTrip] = useState<TripSummary | null>(null);
   const [preview, setPreview] = useState<{ title: string; stories: Story[] } | null>(null);
   const [lastRun, setLastRun] = useState<LastRun | null>(null);
@@ -175,6 +178,7 @@ export default function App() {
         setError(problem);
         return;
       }
+      setDestination(findPlace(destinationId));
       const prepared = await prepareExplore(settings.apiBase, settings.storyLanguage);
       if (!prepared.ok) {
         setError(prepared.message);
@@ -195,6 +199,7 @@ export default function App() {
     setLoading(true);
     setError(null);
     try {
+      setDestination(findPlace(destinationId));
       const outcome = await startDriving();
       if (!outcome.ok) setError(outcome.message);
     } catch (err: any) {
@@ -207,6 +212,8 @@ export default function App() {
 
   const handleStop = async () => {
     setAroundOpen(false);
+    setDestination(null);
+    setDestinationId(null);
     const state = getState();
     let summary: TripSummary = { minutes: 0, stories: [] };
     try {
@@ -518,6 +525,8 @@ export default function App() {
       loading={loading}
       error={error}
       savedStories={drivingState.stories.length}
+      destinationId={destinationId}
+      onDestination={setDestinationId}
       onStart={handleStart}
       onUseSaved={handleUseSaved}
       onAround={handleAround}

@@ -1,5 +1,6 @@
 import { Pressable, Text, View } from 'react-native';
-import { AppButton, Card, Choice, Gap, Screen } from '../ui';
+import { AppButton, Card, Chips, Choice, Gap, Label, Screen } from '../ui';
+import { PLACES } from '../places';
 import { colors, space, type } from '../theme';
 import type { StoryLanguage } from '../types';
 
@@ -10,6 +11,8 @@ export function Home({
   loading,
   error,
   savedStories,
+  destinationId,
+  onDestination,
   onStart,
   onUseSaved,
   onAround,
@@ -23,6 +26,9 @@ export function Home({
   error: string | null;
   /** Stories already saved on the phone from the last drive. */
   savedStories: number;
+  /** The place the listener is heading to, or null for none. */
+  destinationId: string | null;
+  onDestination: (id: string | null) => void;
   onStart: () => void;
   onUseSaved: () => void;
   onAround: () => void;
@@ -50,6 +56,20 @@ export function Home({
           { value: 'hi', label: 'हिंदी' },
         ]}
       />
+
+      <Gap size={space.xl} />
+      <Label>Heading somewhere? (optional)</Label>
+      <Gap size={space.sm} />
+      <Chips
+        options={PLACES.map(place => ({ key: place.id, label: place.name }))}
+        values={destinationId ? [destinationId] : []}
+        onToggle={id => onDestination(id === destinationId ? null : id)}
+      />
+      <Gap size={space.sm} />
+      <Text style={type.small}>
+        Pick the place you are going to and its best stories play as you get close. Skip it to
+        hear stories about whatever you pass.
+      </Text>
 
       <Gap size={space.xl} />
       <AppButton label={loading ? 'Getting stories…' : 'Start drive'} big loading={loading} onPress={onStart} />

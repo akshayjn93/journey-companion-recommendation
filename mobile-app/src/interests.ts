@@ -71,6 +71,18 @@ export function isMustHear(story: Story): boolean {
   return Array.isArray(story.tags) && story.tags.includes(MUST_HEAR_TAG);
 }
 
+/**
+ * Editors give this tag to a story about a whole town or region (why a town
+ * has its name, a hill range), not about one spot. Such a story still makes
+ * sense when the listener is a few km away. Stories without it are about one
+ * spot and are told only when the listener is close to it.
+ */
+export const AREA_TAG = 'area';
+
+export function isArea(story: Story): boolean {
+  return Array.isArray(story.tags) && story.tags.includes(AREA_TAG);
+}
+
 // ---- Vegetarian or not ----------------------------------------------------
 
 /** What the listener eats. */

@@ -1,7 +1,7 @@
 import * as Speech from 'expo-speech';
 import { prepareForSpeech } from './speechText';
 import type { StoryLanguage } from './types';
-import { getVoiceFor, SPEECH_RATE } from './voice';
+import { getVoiceFor, speechRateFor } from './voice';
 
 /** Why a narration ended. */
 export type EndReason =
@@ -14,7 +14,7 @@ export type EndReason =
   | 'no_voice'; // the phone never started speaking
 
 /** If the phone has not started speaking after this long, the voice is not working. */
-const START_TIMEOUT_MS = 8000;
+const START_TIMEOUT_MS = 12000;
 
 type OnEnd = (reason: EndReason, listenedSeconds: number) => void;
 
@@ -36,6 +36,8 @@ function end(token: number, reason: EndReason) {
   const finished = current;
   current = null;
   if (finished.startTimer) clearTimeout(finished.startTimer);
+  // A voice that was too slow must not start talking after we gave up on it.
+  if (reason === 'no_voice' || reason === 'timeout') Speech.stop();
   finished.onEnd(reason, Math.round((Date.now() - finished.startedAt) / 1000));
 }
 
@@ -62,17 +64,32 @@ export function speakStory(text: string, onEnd: OnEnd, language: string = 'en') 
     maxMs: Math.max(30000, spokenText.length * 150),
     onEnd,
   };
-  Speech.speak(spokenText, {
-    language: spokenLanguage,
-    voice: getVoiceFor(spokenLanguage),
-    rate: SPEECH_RATE,
-    onStart: () => {
-      if (current?.token === token) current.voiceStarted = true;
-    },
-    onDone: () => end(token, 'finished'),
-    onStopped: () => end(token, 'stopped'),
-    onError: () => end(token, 'error'),
+  // One sentence at a time. The phone queues them, so the first sentence
+  // starts quickly even on a slow voice, and the rest follow without a gap.
+  const sentences = splitSentences(spokenText);
+  sentences.forEach((sentence, index) => {
+    const last = index === sentences.length - 1;
+    Speech.speak(sentence, {
+      language: spokenLanguage,
+      voice: getVoiceFor(spokenLanguage),
+      rate: speechRateFor(spokenLanguage),
+      onStart: () => {
+        if (current?.token === token) current.voiceStarted = true;
+      },
+      onDone: () => {
+        if (last) end(token, 'finished');
+      },
+      onStopped: () => end(token, 'stopped'),
+      onError: () => end(token, 'error'),
+    });
   });
+}
+
+/** Splits at the end of each sentence. Hindi uses "।" as its full stop. */
+export function splitSentences(text: string): string[] {
+  const parts = text.match(/[^.!?।]+[.!?।]+["')\]]*\s*|[^.!?।]+$/g) ?? [text];
+  const sentences = parts.map(part => part.trim()).filter(Boolean);
+  return sentences.length ? sentences : [text];
 }
 
 /** True while a story is being spoken. */

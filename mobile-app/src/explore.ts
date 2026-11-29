@@ -1,7 +1,9 @@
 import * as Location from 'expo-location';
 import {
   chooseNext,
+  DESTINATION_GAP_MS,
   findAhead,
+  findAtDestination,
   findNearby,
   HeadingTracker,
   isFood,
@@ -22,6 +24,7 @@ import {
   type Position,
 } from './playback';
 import { fitsDiet } from './interests';
+import type { Place } from './places';
 import { getSettings } from './settings';
 import {
   getState,
@@ -53,6 +56,13 @@ const heading = new HeadingTracker();
 const pace = new PaceTracker();
 let refreshing = false;
 let lastRefreshAttemptAt = 0;
+
+/** The place the listener said they are heading to, if any. Kept for this drive only. */
+let destination: Place | null = null;
+
+export function setDestination(place: Place | null) {
+  destination = place;
+}
 
 export function resetExplore() {
   heading.reset();
@@ -192,8 +202,15 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
         choice,
       )
     : null;
-  const closeBy = next !== null;
+  let closeBy = next !== null;
+  let atDestination = false;
   let upcoming: ReturnType<typeof findAhead>['upcoming'] = null;
+
+  // Heading to a place: once near it, its stories come first.
+  if (!next && destination) {
+    next = chooseNext(findAtDestination(stories, state.triggeredIds, position, destination), choice);
+    atDestination = next !== null;
+  }
 
   if (!next) {
     if (headingDeg === null) {
@@ -206,7 +223,11 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
   }
 
   // Stories that are right beside the listener can follow each other sooner.
-  const gapMs = closeBy ? Math.min(WALK_GAP_MS, currentGapMs()) : currentGapMs();
+  const gapMs = closeBy
+    ? Math.min(WALK_GAP_MS, currentGapMs())
+    : atDestination
+      ? Math.min(DESTINATION_GAP_MS, currentGapMs())
+      : currentGapMs();
 
   try {
     // The story is picked only at the moment it can play, so it is always
@@ -228,7 +249,9 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
     setState({
       statusMessage: closeBy
         ? `Close by: "${next.story.title}", in about ${minutes} min.`
-        : `Next up: "${next.story.title}", in about ${minutes} min.`,
+        : atDestination
+          ? `Near ${destination?.name}: "${next.story.title}", in about ${minutes} min.`
+          : `Next up: "${next.story.title}", in about ${minutes} min.`,
     });
   } else if (upcoming) {
     setState({

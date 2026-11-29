@@ -1,5 +1,6 @@
 import { haversineMeters } from './geo';
-import { isMustHear, isWanted, type InterestKey } from './interests';
+import { isArea, isMustHear, isWanted, type InterestKey } from './interests';
+import type { Place } from './places';
 import type { Story } from './types';
 
 /**
@@ -7,17 +8,36 @@ import type { Story } from './types';
  * needed. This file has no phone-specific code, so it is easy to test.
  */
 
-/** A story further ahead than this is not told yet. */
-export const AHEAD_MAX_METERS = 4000;
-/** A story this far behind can still be told, to allow for GPS error. */
-export const BEHIND_GRACE_METERS = 200;
 /**
- * How far to the left or right of the direction of travel a story can be.
- * Same as the backend's search radius (preferredSearchRadiusMeters), so town
- * and area stories a few km off the highway are still told. Nearer stories
- * are always picked first.
+ * How close a story has to be before it is told. A story about one spot (a
+ * bridge, a fort, a temple) only makes sense near that spot. Food places and
+ * stories about a whole town or area can be told from further away, and
+ * "must hear" stories get a little more room. A story gets the widest limit
+ * that applies to it.
  */
-export const SIDE_MAX_METERS = 10000;
+export type Reach = { aheadMeters: number; sideMeters: number };
+
+export const SPOT_REACH: Reach = { aheadMeters: 2000, sideMeters: 1000 };
+export const MUST_HEAR_REACH: Reach = { aheadMeters: 3000, sideMeters: 3000 };
+export const FOOD_REACH: Reach = { aheadMeters: 5000, sideMeters: 5000 };
+export const AREA_REACH: Reach = { aheadMeters: 5000, sideMeters: 5000 };
+
+export function reachOf(story: Story): Reach {
+  let reach = SPOT_REACH;
+  const widen = (other: Reach) => {
+    reach = {
+      aheadMeters: Math.max(reach.aheadMeters, other.aheadMeters),
+      sideMeters: Math.max(reach.sideMeters, other.sideMeters),
+    };
+  };
+  if (isFood(story)) widen(FOOD_REACH);
+  if (isArea(story)) widen(AREA_REACH);
+  if (isMustHear(story)) widen(MUST_HEAR_REACH);
+  return reach;
+}
+
+/** A story behind the listener by up to this much can still be told, to allow for GPS error. */
+export const BEHIND_GRACE_METERS = 200;
 /** Below this speed the phone's heading is not reliable. */
 export const MIN_HEADING_SPEED_KMH = 10;
 /** Our own heading is worked out again each time the phone moves this far. */
@@ -60,10 +80,11 @@ export function locate(story: Story, here: LngLat, headingDeg: number): AheadCan
 }
 
 export function isTellable(candidate: AheadCandidate): boolean {
+  const reach = reachOf(candidate.story);
   return (
     candidate.aheadMeters >= -BEHIND_GRACE_METERS &&
-    candidate.aheadMeters <= AHEAD_MAX_METERS &&
-    candidate.sideMeters <= SIDE_MAX_METERS
+    candidate.aheadMeters <= reach.aheadMeters &&
+    candidate.sideMeters <= reach.sideMeters
   );
 }
 
@@ -88,9 +109,9 @@ export function findAhead(
     if (isTellable(candidate)) {
       tellable.push(candidate);
     } else if (
-      candidate.aheadMeters > AHEAD_MAX_METERS &&
+      candidate.aheadMeters > reachOf(story).aheadMeters &&
       // The corridor is allowed to widen with distance, because roads bend.
-      candidate.sideMeters <= Math.max(SIDE_MAX_METERS, candidate.aheadMeters * 0.5) &&
+      candidate.sideMeters <= Math.max(reachOf(story).sideMeters, candidate.aheadMeters * 0.1) &&
       (!upcoming || candidate.distanceMeters < upcoming.distanceMeters)
     ) {
       upcoming = candidate;
@@ -181,6 +202,40 @@ export function chooseNext(
   const pool = wanted.length ? wanted : tellable;
   const mustHear = pool.find(candidate => isMustHear(candidate.story));
   return mustHear ?? pickNext(pool, options.lastWasFood);
+}
+
+// ---- Heading to a place ---------------------------------------------------
+
+/** Stories of the place the listener is heading to start this far out. */
+export const DESTINATION_START_METERS = 20000;
+/** Stories of the destination can follow each other this soon. */
+export const DESTINATION_GAP_MS = 60 * 1000;
+
+/**
+ * Unplayed stories that belong to the destination, once the listener is
+ * close enough to it. Direction does not matter: the listener is going
+ * there, so its stories are worth hearing early. Nearest to the listener
+ * first, and `chooseNext` puts "must hear" stories ahead of the rest.
+ */
+export function findAtDestination(
+  stories: Story[],
+  excludeIds: ReadonlySet<string>,
+  here: LngLat,
+  place: Place,
+): AheadCandidate[] {
+  const toPlace = haversineMeters([here.lng, here.lat], [place.lng, place.lat]);
+  if (toPlace > DESTINATION_START_METERS + place.radiusMeters) return [];
+  const found: AheadCandidate[] = [];
+  for (const story of stories) {
+    if (excludeIds.has(story.id)) continue;
+    const point = story.point ?? story.triggerPoint;
+    if (!point) continue;
+    if (haversineMeters([place.lng, place.lat], [point.lng, point.lat]) > place.radiusMeters) continue;
+    const distanceMeters = haversineMeters([here.lng, here.lat], [point.lng, point.lat]);
+    found.push({ story, distanceMeters, aheadMeters: distanceMeters, sideMeters: 0 });
+  }
+  found.sort((a, b) => a.distanceMeters - b.distanceMeters || a.story.id.localeCompare(b.story.id));
+  return found;
 }
 
 // ---- Walking pace ---------------------------------------------------------
