@@ -40,7 +40,8 @@
       "alluvial",
       "flat",
       "fertile",
-      "geology"
+      "geology",
+      "area"
     ],
     "location": {
       "lng": 78.25,
@@ -74,7 +75,8 @@
       "history",
       "afghan",
       "mughal",
-      "region"
+      "region",
+      "area"
     ],
     "location": {
       "lng": 78.65,
@@ -175,7 +177,8 @@
       "wildlife",
       "forest",
       "transition",
-      "himalaya"
+      "himalaya",
+      "area"
     ],
     "location": {
       "lng": 79.18,
@@ -209,7 +212,8 @@
       "terai",
       "trees",
       "ecology",
-      "timber"
+      "timber",
+      "area"
     ],
     "location": {
       "lng": 79.25,
@@ -278,7 +282,8 @@
       "transition",
       "landscape",
       "kumaon",
-      "geology"
+      "geology",
+      "area"
     ],
     "location": {
       "lng": 79.4,
@@ -415,7 +420,8 @@
       "market",
       "supply",
       "hills",
-      "trade"
+      "trade",
+      "area"
     ],
     "location": {
       "lng": 79.51,

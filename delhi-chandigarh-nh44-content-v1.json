@@ -399,7 +399,8 @@
       "sonipat",
       "mahabharata",
       "pandavas",
-      "name"
+      "name",
+      "area"
     ],
     "location": {
       "lng": 77.023363,
@@ -728,7 +729,8 @@
       "panipat",
       "textile",
       "recycling",
-      "blankets"
+      "blankets",
+      "area"
     ],
     "location": {
       "lng": 76.969664,
@@ -924,7 +926,8 @@
       "karnal",
       "kalpana chawla",
       "space",
-      "astronaut"
+      "astronaut",
+      "area"
     ],
     "location": {
       "lng": 76.989797,
@@ -1022,7 +1025,8 @@
       "nilokheri",
       "partition",
       "refugees",
-      "1947"
+      "1947",
+      "area"
     ],
     "location": {
       "lng": 76.931803,
@@ -1152,7 +1156,8 @@
       "shahabad",
       "hockey",
       "rani-rampal",
-      "women"
+      "women",
+      "area"
     ],
     "location": {
       "lng": 76.861666,
@@ -1184,7 +1189,8 @@
       "markanda",
       "river",
       "shahabad",
-      "ghaggar"
+      "ghaggar",
+      "area"
     ],
     "location": {
       "lng": 76.8667,
@@ -1217,7 +1223,8 @@
       "cantonment",
       "1843",
       "malaria",
-      "kipling"
+      "kipling",
+      "area"
     ],
     "location": {
       "lng": 76.828696,
@@ -1345,7 +1352,8 @@
       "ambala",
       "scientific-instruments",
       "microscope",
-      "industry"
+      "industry",
+      "area"
     ],
     "location": {
       "lng": 76.84806,
@@ -1442,7 +1450,8 @@
       "chandigarh",
       "sectors",
       "sector-13",
-      "mani-majra"
+      "mani-majra",
+      "area"
     ],
     "location": {
       "lng": 76.782589,

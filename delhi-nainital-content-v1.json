@@ -708,7 +708,8 @@
       "moradabad",
       "brass-city",
       "brass",
-      "handicrafts"
+      "handicrafts",
+      "area"
     ],
     "location": {
       "lng": 78.7835,
@@ -830,7 +831,8 @@
       "rampur",
       "raza-library",
       "manuscripts",
-      "indo-islamic"
+      "indo-islamic",
+      "area"
     ],
     "location": {
       "lng": 79.0128,
@@ -2354,7 +2356,8 @@
       "alluvial",
       "flat",
       "fertile",
-      "geology"
+      "geology",
+      "area"
     ],
     "location": {
       "lng": 78.132,
@@ -2388,7 +2391,8 @@
       "history",
       "afghan",
       "mughal",
-      "region"
+      "region",
+      "area"
     ],
     "location": {
       "lng": 78.65,
@@ -2489,7 +2493,8 @@
       "wildlife",
       "forest",
       "transition",
-      "himalaya"
+      "himalaya",
+      "area"
     ],
     "location": {
       "lng": 79.051,
@@ -2523,7 +2528,8 @@
       "terai",
       "trees",
       "ecology",
-      "timber"
+      "timber",
+      "area"
     ],
     "location": {
       "lng": 79.07,
@@ -2592,7 +2598,8 @@
       "transition",
       "landscape",
       "kumaon",
-      "geology"
+      "geology",
+      "area"
     ],
     "location": {
       "lng": 79.416,
@@ -2729,7 +2736,8 @@
       "market",
       "supply",
       "hills",
-      "trade"
+      "trade",
+      "area"
     ],
     "location": {
       "lng": 79.51,
@@ -2870,7 +2878,8 @@
       "purana",
       "hinduism",
       "mythology",
-      "avatar"
+      "avatar",
+      "area"
     ],
     "location": {
       "lng": 78.357,
@@ -2906,7 +2915,8 @@
       "bone",
       "gi-tag",
       "cottage-industry",
-      "artisans"
+      "artisans",
+      "area"
     ],
     "location": {
       "lng": 78.421,
@@ -2943,7 +2953,8 @@
       "river",
       "groundwater",
       "terrain",
-      "must-hear"
+      "must-hear",
+      "area"
     ],
     "location": {
       "lng": 79.247,
@@ -2979,7 +2990,8 @@
       "tectonic",
       "himalaya",
       "basin",
-      "geology"
+      "geology",
+      "area"
     ],
     "location": {
       "lng": 79.464,

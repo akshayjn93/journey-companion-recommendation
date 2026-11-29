@@ -5,7 +5,8 @@
       "bhiwadi",
       "factories",
       "air-pollution",
-      "khairthal-tijara"
+      "khairthal-tijara",
+      "area"
     ],
     "location": {
       "lng": 76.8374,
@@ -71,7 +72,8 @@
       "gandhi",
       "ghasera",
       "1947",
-      "nuh"
+      "nuh",
+      "area"
     ],
     "location": {
       "lng": 77.11,
@@ -170,7 +172,8 @@
       "1911",
       "delhi-durbar",
       "george-v",
-      "lutyens"
+      "lutyens",
+      "area"
     ],
     "location": {
       "lng": 77.209,
@@ -203,7 +206,8 @@
       "lal-kot",
       "siri",
       "shahjahanabad",
-      "cities-of-delhi"
+      "cities-of-delhi",
+      "area"
     ],
     "location": {
       "lng": 77.209,
@@ -431,7 +435,8 @@
       "ghaziabad",
       "ghaziuddinnagar",
       "name-origin",
-      "railway"
+      "railway",
+      "area"
     ],
     "location": {
       "lng": 77.4538,
@@ -526,7 +531,8 @@
       "modinagar",
       "begumabad",
       "gujarmal-modi",
-      "sugar-mill"
+      "sugar-mill",
+      "area"
     ],
     "location": {
       "lng": 77.518,
@@ -724,7 +730,8 @@
       "maya",
       "mandodari",
       "ravana",
-      "legend"
+      "legend",
+      "area"
     ],
     "location": {
       "lng": 77.71,
@@ -756,7 +763,8 @@
       "meerut",
       "publishing",
       "hindi thrillers",
-      "ved prakash sharma"
+      "ved prakash sharma",
+      "area"
     ],
     "location": {
       "lng": 77.7,
@@ -789,7 +797,8 @@
       "alamgirpur",
       "harappa",
       "indus valley",
-      "archaeology"
+      "archaeology",
+      "area"
     ],
     "location": {
       "lng": 77.71,
@@ -823,7 +832,8 @@
       "mela",
       "fair",
       "chandi devi",
-      "bale miyan"
+      "bale miyan",
+      "area"
     ],
     "location": {
       "lng": 77.7,
@@ -1020,7 +1030,8 @@
       "hapur",
       "army",
       "horses",
-      "elephants"
+      "elephants",
+      "area"
     ],
     "location": {
       "lng": 77.77,
@@ -1114,7 +1125,8 @@
     "tags": [
       "sugarcane",
       "jaggery",
-      "uttar pradesh"
+      "uttar pradesh",
+      "area"
     ],
     "location": {
       "lng": 77.962,
@@ -1177,7 +1189,8 @@
     "tags": [
       "gajraula",
       "factories",
-      "medicine"
+      "medicine",
+      "area"
     ],
     "location": {
       "lng": 78.249,
@@ -1241,7 +1254,8 @@
       "moradabad",
       "mughal",
       "murad bakhsh",
-      "shah jahan"
+      "shah jahan",
+      "area"
     ],
     "location": {
       "lng": 78.7835,
@@ -1274,7 +1288,8 @@
       "urdu poetry",
       "ghalib",
       "music",
-      "gharana"
+      "gharana",
+      "area"
     ],
     "location": {
       "lng": 79.021,
@@ -1501,7 +1516,8 @@
       "rishikesh",
       "yoga",
       "vegetarian",
-      "food"
+      "food",
+      "area"
     ],
     "location": {
       "lng": 78.2938,
@@ -1533,7 +1549,8 @@
       "rishikesh",
       "ganga",
       "char dham",
-      "himalaya"
+      "himalaya",
+      "area"
     ],
     "location": {
       "lng": 78.2938,
@@ -1565,7 +1582,8 @@
       "udham singh nagar",
       "udham singh",
       "jallianwala bagh",
-      "freedom struggle"
+      "freedom struggle",
+      "area"
     ],
     "location": {
       "lng": 79.01,
@@ -1597,7 +1615,8 @@
       "pantnagar",
       "university",
       "green revolution",
-      "farming"
+      "farming",
+      "area"
     ],
     "location": {
       "lng": 79.438,
@@ -1886,7 +1905,8 @@
       "muzaffarnagar",
       "mughal",
       "shah jahan",
-      "1633"
+      "1633",
+      "area"
     ],
     "location": {
       "lng": 77.71,

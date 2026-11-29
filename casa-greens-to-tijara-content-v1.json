@@ -71,7 +71,8 @@
       "faridabad",
       "mughal",
       "jahangir",
-      "founding"
+      "founding",
+      "area"
     ],
     "location": {
       "lng": 77.3114,
@@ -170,7 +171,8 @@
       "aravalli",
       "mountains",
       "geology",
-      "must-hear"
+      "must-hear",
+      "area"
     ],
     "location": {
       "lng": 77.09,
@@ -269,7 +271,8 @@
       "gurugram",
       "gurgaon",
       "place-name",
-      "mahabharata"
+      "mahabharata",
+      "area"
     ],
     "location": {
       "lng": 77.0299,

@@ -107,7 +107,8 @@
   {
     "category": "culture",
     "tags": [
-      "cluster:haridwar"
+      "cluster:haridwar",
+      "area"
     ],
     "location": {
       "lng": 78.1642,

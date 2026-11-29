@@ -141,7 +141,8 @@
       "saying",
       "legend",
       "sufi",
-      "stepwell"
+      "stepwell",
+      "area"
     ],
     "location": {
       "lng": 77.241917,
@@ -308,7 +309,8 @@
       "partition",
       "refugees",
       "nit",
-      "nehru"
+      "nehru",
+      "area"
     ],
     "location": {
       "lng": 77.290263,
@@ -408,7 +410,8 @@
       "braj",
       "language",
       "krishna",
-      "surdas"
+      "surdas",
+      "area"
     ],
     "location": {
       "lng": 77.43679,
@@ -504,7 +507,8 @@
     "tags": [
       "greater-noida",
       "planned-city",
-      "sectors"
+      "sectors",
+      "area"
     ],
     "location": {
       "lng": 77.513765,
@@ -599,7 +603,8 @@
       "dankaur",
       "dronacharya",
       "eklavya",
-      "mahabharata"
+      "mahabharata",
+      "area"
     ],
     "location": {
       "lng": 77.554041,
@@ -631,7 +636,8 @@
       "dhanauri",
       "sarus-crane",
       "wetland",
-      "birds"
+      "birds",
+      "area"
     ],
     "location": {
       "lng": 77.61889,
@@ -985,7 +991,8 @@
       "mathura",
       "ancient",
       "megasthenes",
-      "kushan"
+      "kushan",
+      "area"
     ],
     "location": {
       "lng": 77.6736,
@@ -1050,7 +1057,8 @@
       "vrindavan",
       "holi",
       "braj",
-      "festival"
+      "festival",
+      "area"
     ],
     "location": {
       "lng": 77.685358,
@@ -1307,7 +1315,8 @@
       "chaumuhan",
       "brahma",
       "legend",
-      "highway"
+      "highway",
+      "area"
     ],
     "location": {
       "lng": 77.583889,
