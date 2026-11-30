@@ -52,12 +52,7 @@ export function loadVoiceSettings(): Promise<void> {
       }
       for (const language of ['en', 'hi'] as const) {
         const voices = await listVoices(language);
-        const best = voices[0];
-        if (!best) continue;
-        // For English, only an Indian voice that works without internet is
-        // worth naming. Otherwise the phone's own default is the safer choice.
-        if (language === 'en' && (!/-in\b/i.test(best.language) || needsInternet(best))) continue;
-        fallback[language] = best.identifier;
+        if (voices.length) fallback[language] = voices[0].identifier;
       }
     })();
   }
@@ -66,10 +61,10 @@ export function loadVoiceSettings(): Promise<void> {
 
 /** The voice picked for this language, or undefined for the phone's default. */
 export function getVoiceFor(language: StoryLanguage): string | undefined {
-  // Hindi needs a Hindi voice named outright, or the phone may read it with
-  // an English voice. English uses the best Indian voice that runs on the
-  // phone, if there is one, because it says Indian place names better.
-  return chosen[language] ?? fallback[language];
+  // English is fine on the phone's own default, which starts quickly. Hindi
+  // needs a Hindi voice named outright, or the phone may read it with an
+  // English voice.
+  return chosen[language] ?? (language === 'hi' ? fallback.hi : undefined);
 }
 
 /** True when the phone has at least one voice for this language. */

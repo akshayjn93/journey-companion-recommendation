@@ -36,6 +36,8 @@ export type PlayLogEntry = {
   speedKmh?: number;
   accuracyMeters?: number;
   listenedSeconds?: number;
+  /** Seconds the phone took to begin speaking, on the story's last event. */
+  startDelaySeconds?: number;
 };
 
 let entries: PlayLogEntry[] | null = null;

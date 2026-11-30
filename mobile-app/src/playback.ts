@@ -149,13 +149,19 @@ export function playNext(position?: Position, gapMs: number = minGapMs()): Story
   markStep(`Speaking story "${story.title}"`);
   speakStory(
     story.summary,
-    (reason, listenedSeconds) => onStoryEnd(story, reason, listenedSeconds),
+    (reason, listenedSeconds, startDelaySeconds) =>
+      onStoryEnd(story, reason, listenedSeconds, startDelaySeconds),
     story.language ?? 'en',
   );
   return story;
 }
 
-function onStoryEnd(story: Story, reason: EndReason, listenedSeconds: number) {
+function onStoryEnd(
+  story: Story,
+  reason: EndReason,
+  listenedSeconds: number,
+  startDelaySeconds?: number,
+) {
   lastEndedAt = Date.now();
   logPlay({
     event: reason,
@@ -163,6 +169,7 @@ function onStoryEnd(story: Story, reason: EndReason, listenedSeconds: number) {
     storyId: story.id,
     title: story.title,
     listenedSeconds,
+    startDelaySeconds,
     distanceMeters: distanceTo(story, lastPosition),
   });
   if (reason === 'no_voice') {
@@ -227,7 +234,8 @@ export function playStoryNow(story: Story) {
   logPlay({ event: 'started', ...base });
   speakStory(
     story.summary,
-    (reason, listenedSeconds) => onStoryEnd(story, reason, listenedSeconds),
+    (reason, listenedSeconds, startDelaySeconds) =>
+      onStoryEnd(story, reason, listenedSeconds, startDelaySeconds),
     story.language ?? 'en',
   );
 }
@@ -262,7 +270,8 @@ export function replayCurrentStory() {
   logPlay({ event: 'replayed', journeyId, storyId: story.id, title: story.title });
   speakStory(
     story.summary,
-    (reason, listenedSeconds) => onStoryEnd(story, reason, listenedSeconds),
+    (reason, listenedSeconds, startDelaySeconds) =>
+      onStoryEnd(story, reason, listenedSeconds, startDelaySeconds),
     story.language ?? 'en',
   );
 }
