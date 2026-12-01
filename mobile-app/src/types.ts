@@ -19,6 +19,11 @@ export type Story = {
   language?: string;
   /** Explore mode: where the place really is. */
   point?: TriggerPoint | null;
+  /**
+   * Road stories only: points [lng, lat] along the road (or stretch) the story
+   * is about. The story is told whenever the traveller is on this line.
+   */
+  routeLine?: [number, number][];
   approxKm: number | null;
 };
 

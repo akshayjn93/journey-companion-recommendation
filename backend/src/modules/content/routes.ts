@@ -227,6 +227,11 @@ export async function contentRoutes(app: FastifyInstance) {
       sourceName: row.source_name,
       sourceUrl: row.source_url,
       point: { lng: Number(row.lng), lat: Number(row.lat) },
+      // Road stories only: the line of the road. The phone tells the story
+      // whenever the traveller is on this line.
+      ...(row.route_line_json
+        ? { routeLine: JSON.parse(row.route_line_json).coordinates as [number, number][] }
+        : {}),
       distanceMeters: Math.round(Number(row.distance_m)),
     }));
 

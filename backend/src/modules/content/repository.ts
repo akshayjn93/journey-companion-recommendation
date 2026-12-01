@@ -80,6 +80,8 @@ export type NearbyStoryRow = {
   distance_m: number;
   /** True when the text is in the requested language, false when it fell back to English. */
   has_translation: boolean;
+  /** Road stories only: the road's line as GeoJSON text, lightly simplified. */
+  route_line_json: string | null;
 };
 
 /**
@@ -103,15 +105,21 @@ export async function findNearPoint(
       COALESCE(t.narration_hint, te.narration_hint) AS narration_hint,
       ST_X(c.location) AS lng,
       ST_Y(c.location) AS lat,
-      ST_Distance(c.location::geography, here.geom::geography) AS distance_m,
+      LEAST(
+        ST_Distance(c.location::geography, here.geom::geography),
+        COALESCE(ST_Distance(c.route_line::geography, here.geom::geography), 'Infinity'::float8)
+      ) AS distance_m,
       te.title AS en_title,
-      (t.content_id IS NOT NULL) AS has_translation
+      (t.content_id IS NOT NULL) AS has_translation,
+      CASE WHEN c.route_line IS NULL THEN NULL
+           ELSE ST_AsGeoJSON(ST_SimplifyPreserveTopology(c.route_line, 0.0004), 5) END AS route_line_json
     FROM (SELECT ST_SetSRID(ST_MakePoint($1, $2), 4326) AS geom) here
     JOIN content c ON c.active = true AND c.verified = true
       AND c.family_friendly = true AND c.confidence >= $5
     JOIN content_translations te ON te.content_id = c.id AND te.language = 'en'
     LEFT JOIN content_translations t ON t.content_id = c.id AND t.language = $4
     WHERE ST_DWithin(c.location::geography, here.geom::geography, $3)
+       OR (c.route_line IS NOT NULL AND ST_DWithin(c.route_line::geography, here.geom::geography, $3))
     ORDER BY distance_m ASC
     LIMIT $6;
   `;
