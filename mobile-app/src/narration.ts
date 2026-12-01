@@ -89,6 +89,32 @@ export function speakStory(text: string, onEnd: OnEnd, language: string = 'en') 
   });
 }
 
+/** How often a silent word is sent to keep the phone's speech engine awake. */
+const WARM_EVERY_MS = 2.5 * 60 * 1000;
+let lastWarmAt = 0;
+
+/**
+ * After a long silence the phone's speech engine goes cold, and the next story
+ * can take about 10 seconds to start. A silent word every couple of minutes
+ * keeps it ready. Does nothing while a story is playing.
+ */
+export function keepVoiceWarm(language: StoryLanguage) {
+  if (current) return;
+  const now = Date.now();
+  if (now - lastWarmAt < WARM_EVERY_MS) return;
+  lastWarmAt = now;
+  try {
+    Speech.speak('.', {
+      language,
+      voice: getVoiceFor(language),
+      rate: speechRateFor(language),
+      volume: 0,
+    });
+  } catch {
+    // Warming up is only a help. It must never break a drive.
+  }
+}
+
 /** True while a story is being spoken. */
 export function isSpeaking(): boolean {
   if (!current) return false;

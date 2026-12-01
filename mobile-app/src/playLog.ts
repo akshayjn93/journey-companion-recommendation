@@ -5,7 +5,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
  * the phone only, and can be shared from the app after a drive.
  */
 const PLAY_LOG_KEY = 'journey-companion:play-log';
-const MAX_ENTRIES = 1000;
+const MAX_ENTRIES = 1500;
 
 export type PlayLogEvent =
   | 'queued' // reached the trigger point, waiting for its turn
@@ -22,6 +22,9 @@ export type PlayLogEvent =
   | 'picked' // chosen by hand from "Stories around you"
   | 'liked' // thumbs up from the listener
   | 'disliked' // thumbs down from the listener
+  | 'drive_started'
+  | 'drive_stopped'
+  | 'position' // where the phone was, every couple of minutes
   | 'stories_paused'
   | 'stories_resumed';
 
@@ -38,6 +41,14 @@ export type PlayLogEntry = {
   listenedSeconds?: number;
   /** Seconds the phone took to begin speaking, on the story's last event. */
   startDelaySeconds?: number;
+  /** 'position' entries: where the phone was, and the heading it was travelling in. */
+  lng?: number;
+  lat?: number;
+  headingDegrees?: number;
+  /** 'position' entries: unplayed stories close enough to tell right now. */
+  tellableNow?: number;
+  /** 'position' entries: the kind of drive rule in force. */
+  note?: string;
 };
 
 let entries: PlayLogEntry[] | null = null;
