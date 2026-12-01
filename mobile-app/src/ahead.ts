@@ -44,6 +44,11 @@ export function reachOf(story: Story): Reach {
  * is on its line, and is only a filler: any other story in reach goes first.
  */
 export const ROAD_REACH_METERS = 400;
+/**
+ * A road story waits until the road has been quiet this long, so it fills a
+ * real silence instead of using itself up in the first quiet minute.
+ */
+export const ROAD_QUIET_MS = 12 * 60 * 1000;
 
 export function isRoad(story: Story): boolean {
   return Array.isArray(story.routeLine) && story.routeLine.length >= 2;

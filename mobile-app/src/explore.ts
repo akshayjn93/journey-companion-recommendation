@@ -7,7 +7,9 @@ import {
   findNearby,
   HeadingTracker,
   isFood,
+  isRoad,
   PaceTracker,
+  ROAD_QUIET_MS,
   WALK_GAP_MS,
   WALK_RADIUS_METERS,
 } from './ahead';
@@ -235,11 +237,13 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
   }
 
   // Stories that are right beside the listener can follow each other sooner.
-  const gapMs = closeBy
+  let gapMs = closeBy
     ? Math.min(WALK_GAP_MS, currentGapMs())
     : atDestination
       ? Math.min(DESTINATION_GAP_MS, currentGapMs())
       : currentGapMs();
+  // A road story fills a long silence only.
+  if (next && isRoad(next.story)) gapMs = Math.max(gapMs, ROAD_QUIET_MS);
 
   try {
     // The story is picked only at the moment it can play, so it is always
