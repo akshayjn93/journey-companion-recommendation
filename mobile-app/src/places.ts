@@ -39,6 +39,10 @@ export const PLACES: Place[] = [
   { id: 'kurukshetra', name: 'Kurukshetra', lng: 76.8783, lat: 29.9695, radiusMeters: 7000 },
   { id: 'vrindavan', name: 'Vrindavan', lng: 77.7006, lat: 27.5806, radiusMeters: 5000 },
   { id: 'jaipur', name: 'Jaipur', lng: 75.7873, lat: 26.9124, radiusMeters: 14000 },
+  { id: 'mussoorie', name: 'Mussoorie', lng: 78.0644, lat: 30.4598, radiusMeters: 8000 },
+  { id: 'dehradun', name: 'Dehradun', lng: 78.0322, lat: 30.3165, radiusMeters: 10000 },
+  { id: 'saharanpur', name: 'Saharanpur', lng: 77.551, lat: 29.968, radiusMeters: 6000 },
+  { id: 'deoband', name: 'Deoband', lng: 77.68, lat: 29.69, radiusMeters: 5000 },
   { id: 'alwar', name: 'Alwar', lng: 76.6, lat: 27.5666, radiusMeters: 8000 },
 ];
 
