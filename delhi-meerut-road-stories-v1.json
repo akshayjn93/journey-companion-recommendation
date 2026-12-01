@@ -1,0 +1,1071 @@
+[
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "expressway",
+      "rules-of-the-road",
+      "delhi-meerut"
+    ],
+    "location": {
+      "lng": 77.55598,
+      "lat": 28.73157
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Dasna, roughly the middle of the road",
+    "confidence": 0.85,
+    "sourceName": "Delhi High Court judgment quoting NHAI (Court Kutchehry)",
+    "sourceUrl": "https://courtkutchehry.com/judgments/gautam-kumar-laha-vs-nhai-and-anr",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Slow vehicles are banned on this expressway",
+        "shortDescription": "The Delhi-Meerut Expressway is closed to two-wheelers, three-wheelers, tractors and animal-drawn vehicles. NHAI says it is a high-speed corridor.",
+        "longDescription": "This road runs from Nizamuddin in Delhi to Meerut, about 96 kilometres, and it is built for fast traffic. So some vehicles are not allowed on it. The National Highways Authority of India has barred two-wheelers, three-wheelers, tractors and animal-drawn vehicles, under notices from 2018 and 2021. The reason given is safety. Slow and fast vehicles together make it hard for drivers to judge distance.",
+        "narrationHint": "Matter of fact, no scolding."
+      },
+      "hi": {
+        "title": "इस एक्सप्रेसवे पर धीमी गाड़ियों की मनाही है",
+        "shortDescription": "दिल्ली-मेरठ एक्सप्रेसवे पर दोपहिया, तिपहिया, ट्रैक्टर और जानवर से खिंचने वाली गाड़ियाँ नहीं चल सकतीं। एनएचएआई इसे तेज़ रफ़्तार वाली सड़क बताता है।",
+        "longDescription": "यह सड़क दिल्ली के निज़ामुद्दीन से मेरठ तक करीब 96 किलोमीटर चलती है और तेज़ गाड़ियों के लिए बनी है। इसलिए कुछ गाड़ियों को इस पर आने की इजाज़त नहीं है। भारतीय राष्ट्रीय राजमार्ग प्राधिकरण ने 2018 और 2021 की अधिसूचनाओं से दोपहिया, तिपहिया, ट्रैक्टर और जानवर से खिंचने वाली गाड़ियों पर रोक लगाई है। वजह सुरक्षा बताई गई है। धीमी और तेज़ गाड़ियाँ साथ चलें तो चालक को दूरी का अंदाज़ा लगाना मुश्किल होता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "NHAI told, via an RTI reply quoted in a Delhi High Court judgment, that two-wheelers, three-wheelers, tractors and other slow vehicles including animal-drawn vehicles are barred on the Delhi-Meerut Expressway under gazette notifications of 14.06.2018 and 15.01.2021 (Section 35, Control of National Highways (Land and Traffic) Act, 2002), because it is a high-speed corridor and mixed speeds are a safety risk.",
+        "sourceUrl": "https://courtkutchehry.com/judgments/gautam-kumar-laha-vs-nhai-and-anr"
+      },
+      {
+        "fact": "Two-wheelers, autos and tractor-trolleys are barred on the expressway because of the speed gap with vehicles running at 80-90 kmph.",
+        "sourceUrl": "https://www.india.com/news/india/delhi-meerut-expressway-two-wheelers-autos-tractor-trolleys-to-be-fined-heavily-deets-inside-5546412/"
+      },
+      {
+        "fact": "Length about 96 km, Nizamuddin (Delhi) to Partapur near Meerut.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Delhi%E2%80%93Meerut_Expressway"
+      }
+    ],
+    "note": "Two sources: Delhi High Court judgment (via Court Kutchehry) and india.com. They differ slightly (court: three-wheelers and animal-drawn vehicles; india.com: autos, tractor-trolleys); the story lists the court's wording. Fines, speed limits and enforcement were left out on purpose as they change; a variable speed limit trial began in August 2026. Highway designation today: Wikipedia calls the road National Expressway 3 (NE3), joining old NH 9 / NH 24 alignment and NH 334 near Meerut; story avoids numbers. Coordinate is approximate (middle of road).",
+    "routeLine": [
+      [
+        77.26029,
+        28.59552
+      ],
+      [
+        77.25975,
+        28.59622
+      ],
+      [
+        77.25798,
+        28.59601
+      ],
+      [
+        77.25702,
+        28.59427
+      ],
+      [
+        77.25839,
+        28.59063
+      ],
+      [
+        77.25802,
+        28.59054
+      ],
+      [
+        77.25547,
+        28.5984
+      ],
+      [
+        77.25904,
+        28.59938
+      ],
+      [
+        77.27657,
+        28.60731
+      ],
+      [
+        77.27874,
+        28.60889
+      ],
+      [
+        77.2848,
+        28.61542
+      ],
+      [
+        77.28769,
+        28.61727
+      ],
+      [
+        77.3326,
+        28.6323
+      ],
+      [
+        77.38094,
+        28.63226
+      ],
+      [
+        77.38446,
+        28.63287
+      ],
+      [
+        77.40959,
+        28.64073
+      ],
+      [
+        77.41442,
+        28.64138
+      ],
+      [
+        77.41822,
+        28.6411
+      ],
+      [
+        77.4529,
+        28.63396
+      ],
+      [
+        77.45613,
+        28.63403
+      ],
+      [
+        77.45977,
+        28.63579
+      ],
+      [
+        77.47193,
+        28.65278
+      ],
+      [
+        77.48011,
+        28.66524
+      ],
+      [
+        77.50666,
+        28.68212
+      ],
+      [
+        77.50829,
+        28.68484
+      ],
+      [
+        77.50893,
+        28.69122
+      ],
+      [
+        77.51645,
+        28.69987
+      ],
+      [
+        77.52365,
+        28.70545
+      ],
+      [
+        77.53209,
+        28.70904
+      ],
+      [
+        77.53736,
+        28.71355
+      ],
+      [
+        77.56115,
+        28.73657
+      ],
+      [
+        77.57093,
+        28.74728
+      ],
+      [
+        77.58048,
+        28.75606
+      ],
+      [
+        77.59308,
+        28.77251
+      ],
+      [
+        77.60695,
+        28.7892
+      ],
+      [
+        77.61906,
+        28.80011
+      ],
+      [
+        77.6373,
+        28.8136
+      ],
+      [
+        77.65549,
+        28.82938
+      ],
+      [
+        77.65645,
+        28.8315
+      ],
+      [
+        77.65638,
+        28.83411
+      ],
+      [
+        77.65316,
+        28.83924
+      ],
+      [
+        77.65231,
+        28.84238
+      ],
+      [
+        77.65235,
+        28.84482
+      ],
+      [
+        77.65424,
+        28.85115
+      ],
+      [
+        77.65458,
+        28.85507
+      ],
+      [
+        77.65352,
+        28.8678
+      ],
+      [
+        77.65161,
+        28.8801
+      ],
+      [
+        77.64688,
+        28.89293
+      ],
+      [
+        77.64112,
+        28.90405
+      ],
+      [
+        77.63668,
+        28.90974
+      ],
+      [
+        77.63653,
+        28.91057
+      ],
+      [
+        77.63736,
+        28.91129
+      ],
+      [
+        77.6397,
+        28.91115
+      ],
+      [
+        77.64155,
+        28.91257
+      ],
+      [
+        77.64226,
+        28.91465
+      ],
+      [
+        77.64441,
+        28.91556
+      ],
+      [
+        77.66389,
+        28.93512
+      ],
+      [
+        77.67144,
+        28.94532
+      ],
+      [
+        77.68271,
+        28.95647
+      ],
+      [
+        77.68415,
+        28.95855
+      ],
+      [
+        77.6906,
+        28.97324
+      ],
+      [
+        77.69241,
+        28.9744
+      ],
+      [
+        77.69336,
+        28.97622
+      ],
+      [
+        77.696,
+        28.98498
+      ],
+      [
+        77.69859,
+        28.98643
+      ],
+      [
+        77.69884,
+        28.98776
+      ],
+      [
+        77.70065,
+        28.98902
+      ],
+      [
+        77.70544,
+        28.99488
+      ],
+      [
+        77.70576,
+        28.99833
+      ],
+      [
+        77.70851,
+        28.99667
+      ],
+      [
+        77.71186,
+        28.99608
+      ],
+      [
+        77.71483,
+        28.99646
+      ],
+      [
+        77.71596,
+        28.99819
+      ],
+      [
+        77.71682,
+        28.99853
+      ]
+    ],
+    "interestingness": 7.6
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "expressway",
+      "delhi",
+      "hybrid-annuity"
+    ],
+    "location": {
+      "lng": 77.28629,
+      "lat": 28.61633
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Midpoint between OpenStreetMap points for Nizamuddin Bridge and Ghazipur",
+    "confidence": 0.85,
+    "sourceName": "Construction World",
+    "sourceUrl": "https://www.constructionworld.in/articles/newsmakers/Fast-Executor-/19225",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "This stretch was built a year ahead of schedule",
+        "shortDescription": "The 9 kilometres from Nizamuddin Bridge to the Uttar Pradesh border were given 30 months to build. They opened in 2018, about a year early.",
+        "longDescription": "You are on the oldest part of the Delhi-Meerut Expressway, the nine kilometres from Nizamuddin Bridge to the Uttar Pradesh border. Builders were given 30 months. They finished in 2018, about a year early. The job is described as India's first road project under the hybrid annuity model, where the builder arranges most of the money first and the government pays part of the cost over the years.",
+        "narrationHint": "Proud but plain tone."
+      },
+      "hi": {
+        "title": "यह हिस्सा तय समय से करीब एक साल पहले बन गया",
+        "shortDescription": "निज़ामुद्दीन पुल से उत्तर प्रदेश की सीमा तक के 9 किलोमीटर बनाने के लिए 30 महीने मिले थे। यह 2018 में खुल गया, करीब एक साल पहले।",
+        "longDescription": "आप दिल्ली-मेरठ एक्सप्रेसवे के सबसे पहले बने हिस्से पर हैं। यह निज़ामुद्दीन पुल से उत्तर प्रदेश की सीमा तक करीब 9 किलोमीटर का है। बनाने वालों को 30 महीने मिले थे। उन्होंने इसे 2018 में पूरा कर दिया, करीब एक साल पहले। इसे हाइब्रिड एन्युइटी मॉडल पर भारत की पहली सड़क परियोजना बताया जाता है। इसमें बनाने वाली कंपनी शुरू में ज़्यादातर पैसे का इंतज़ाम करती है और सरकार अपना हिस्सा सालों में चुकाती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Package I, 8.716 km, Nizamuddin Bridge to the UP border: awarded January 2016, finished 2018, original schedule 30 months, finished early (the article says 14 months early); described as the first project under the hybrid annuity model.",
+        "sourceUrl": "https://www.constructionworld.in/articles/newsmakers/Fast-Executor-/19225"
+      },
+      {
+        "fact": "Same package completed 332 days ahead of schedule in 2018; page calls it the company's first HAM project.",
+        "sourceUrl": "https://welspunenterprises.com/rnh-details.php?seo_url=1"
+      },
+      {
+        "fact": "Original estimate 30 months; built much faster (18 months per the article).",
+        "sourceUrl": "https://www.thebetterindia.com/143140/delhi-meerut-14-lane-expressway-remarkable-facts/amp/"
+      },
+      {
+        "fact": "Under the hybrid annuity model the concessionaire funds about 60 percent and NHAI 40 percent during construction (Wikipedia, whole project).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Delhi%E2%80%93Meerut_Expressway"
+      }
+    ],
+    "note": "Two main sources: Construction World (May 2018) and Welspun Enterprises' own project page. The Better India agrees on 30 vs 18 months. Build time is quoted as 16, 18 or 19 months and early finish as 332 days to 14 months, so the story says only 'about a year early'. 'First HAM project' comes from the builder and the trade press, so it is worded as 'described as'. The 'pays over the years' wording is the general HAM idea and rests on Wikipedia's 40 percent / 60 percent split. Midpoint is approximate. Ghazipur is used as the Delhi-UP border marker (OpenStreetMap point for the area), approximate.",
+    "routeLine": [
+      [
+        77.25573,
+        28.59849
+      ],
+      [
+        77.25904,
+        28.59938
+      ],
+      [
+        77.27657,
+        28.60731
+      ],
+      [
+        77.27874,
+        28.60889
+      ],
+      [
+        77.2848,
+        28.61542
+      ],
+      [
+        77.28818,
+        28.6175
+      ],
+      [
+        77.32097,
+        28.62853
+      ]
+    ],
+    "interestingness": 7.6
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "expressway",
+      "delhi",
+      "cycle-track"
+    ],
+    "location": {
+      "lng": 77.28629,
+      "lat": 28.61633
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Midpoint between OpenStreetMap points for Nizamuddin Bridge and Ghazipur",
+    "confidence": 0.83,
+    "sourceName": "Construction World",
+    "sourceUrl": "http://www.constructionworld.in/latest-construction-news/real-estate-news/Delhi-section-of-the-82-km-14-lane-Delhi-Meerut-Green-Expressway-completed-in-a-record-18-months.-Here-s-more-/19560",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Vertical gardens and a cycle track beside the road",
+        "shortDescription": "The Nizamuddin to Uttar Pradesh border stretch has vertical gardens with drip watering, a cycle track on both sides and solar power.",
+        "longDescription": "Look along this stretch, from Nizamuddin Bridge to the Uttar Pradesh border. Plants grow in vertical gardens, watered by drip pipes. On both sides of the road runs a cycle track two and a half metres wide. Solar panels make some of the power for the lights and equipment. All of this was built in when the stretch opened in 2018.",
+        "narrationHint": "Point the listener to what they can see."
+      },
+      "hi": {
+        "title": "खड़े बाग़ और सड़क के साथ साइकिल ट्रैक",
+        "shortDescription": "निज़ामुद्दीन से उत्तर प्रदेश की सीमा तक के इस हिस्से में बूँद-बूँद सिंचाई वाले खड़े बाग़, दोनों तरफ़ साइकिल ट्रैक और सौर बिजली है।",
+        "longDescription": "इस हिस्से में निज़ामुद्दीन पुल से उत्तर प्रदेश की सीमा तक नज़र डालिए। यहाँ खड़े बाग़ बने हैं, जिन्हें बूँद-बूँद सिंचाई वाले पाइप पानी देते हैं। सड़क के दोनों तरफ़ ढाई मीटर चौड़ा साइकिल ट्रैक है। सौर पैनल बत्तियों और उपकरणों के लिए कुछ बिजली बनाते हैं। यह सब 2018 में इस हिस्से के खुलने के समय ही बनाया गया था।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Delhi section: 2.5 m cycle track on each side, vertical garden with drip irrigation, solar power plant and solar lighting.",
+        "sourceUrl": "http://www.constructionworld.in/latest-construction-news/real-estate-news/Delhi-section-of-the-82-km-14-lane-Delhi-Meerut-Green-Expressway-completed-in-a-record-18-months.-Here-s-more-/19560"
+      },
+      {
+        "fact": "Vertical gardens with drip irrigation, solar panels, separate lanes for cyclists and pedestrians on the 8.716 km package.",
+        "sourceUrl": "https://welspunenterprises.com/rnh-details.php?seo_url=1"
+      },
+      {
+        "fact": "Cycle track 2.5 m wide on either side; vertical gardens with drip irrigation; solar power for energy needs.",
+        "sourceUrl": "https://www.thebetterindia.com/143140/delhi-meerut-14-lane-expressway-remarkable-facts/amp/"
+      }
+    ],
+    "note": "Three sources agree (Construction World, Welspun Enterprises page, The Better India, 2018). Exact locations of the vertical gardens are not given by the sources (The Better India says the first is at the Yamuna Bridge, single source, left out), so the story says 'along this stretch' only. The 'walls' wording is an assumption from 'vertical garden'; an editor may check this on the ground. Midpoint approximate.",
+    "routeLine": [
+      [
+        77.25573,
+        28.59849
+      ],
+      [
+        77.25904,
+        28.59938
+      ],
+      [
+        77.27657,
+        28.60731
+      ],
+      [
+        77.27874,
+        28.60889
+      ],
+      [
+        77.2848,
+        28.61542
+      ],
+      [
+        77.28818,
+        28.6175
+      ],
+      [
+        77.32097,
+        28.62853
+      ]
+    ],
+    "interestingness": 7.6
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "highway",
+      "kanwar-yatra",
+      "haridwar",
+      "closures"
+    ],
+    "location": {
+      "lng": 77.72252,
+      "lat": 29.22702
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Khatauli town centre (OpenStreetMap), roughly the middle of the Delhi to Haridwar road in Uttar Pradesh",
+    "confidence": 0.85,
+    "sourceName": "Business Today",
+    "sourceUrl": "https://www.businesstoday.in/india/story/kanwar-yatra-2026-delhi-haridwar-highway-reserved-for-kanwariyas-check-list-of-traffic-restrictions-here-545692-2026-07-29",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Every summer, this road is handed to the pilgrims",
+        "shortDescription": "Each year, for about two weeks around Shivratri in July and August, this Delhi to Haridwar road is closed or restricted for the Kanwar pilgrims.",
+        "longDescription": "This road is the main way from Delhi to Haridwar. Every summer, it is given to pilgrims for about two weeks. They walk it, carrying Ganga water home from Haridwar. First, heavy trucks are stopped. Then cars are held to one lane. In the last days before Shivratri, parts of the road can be closed to all vehicles. If you drive here in July, check the diversions first.",
+        "narrationHint": "Calm and practical, like advice from a local driver."
+      },
+      "hi": {
+        "title": "हर गर्मी में यह सड़क कांवड़ियों को सौंप दी जाती है",
+        "shortDescription": "हर साल जुलाई और अगस्त में शिवरात्रि के आसपास क़रीब दो हफ़्ते दिल्ली से हरिद्वार की यह सड़क कांवड़ यात्रा के लिए बंद या सीमित कर दी जाती है।",
+        "longDescription": "यह सड़क दिल्ली से हरिद्वार जाने का मुख्य रास्ता है। हर साल गर्मियों में क़रीब दो हफ़्ते यह सड़क कांवड़ियों के लिए छोड़ दी जाती है। वे हरिद्वार से गंगाजल लेकर पैदल घर लौटते हैं। पहले भारी ट्रक रोके जाते हैं। फिर कारें सिर्फ़ एक लेन में चलती हैं। शिवरात्रि से ठीक पहले के दिनों में सड़क के कुछ हिस्से सब गाड़ियों के लिए बंद हो सकते हैं। जुलाई में इस रास्ते पर निकलें, तो पहले डायवर्जन देख लें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "2026: the Delhi-Haridwar highway was reserved for kanwariyas; heavy vehicles restricted from July 30 and all vehicles banned August 4 to 12; the article calls it an annual pilgrimage.",
+        "sourceUrl": "https://www.businesstoday.in/india/story/kanwar-yatra-2026-delhi-haridwar-highway-reserved-for-kanwariyas-check-list-of-traffic-restrictions-here-545692-2026-07-29"
+      },
+      {
+        "fact": "2024: 14-day Kanwar Yatra; heavy vehicles restricted from July 22, only light and medium vehicles in the left lane on NH 58 from July 25, severe restrictions July 29 to August 4; article says 'like every year'.",
+        "sourceUrl": "https://www.india.com/news/india/traffic-restrictions-on-delhi-meerut-expressway-nh-58-for-14-days-for-kanwar-yatra-check-details-dates-delhi-to-haridwar-7064946/"
+      },
+      {
+        "fact": "Wikipedia describes a two-week period each year when one lane is reserved for pilgrims walking to carry Ganga water home.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/National_Highway_58_(India,_old_numbering)"
+      }
+    ],
+    "note": "Two sources: Business Today (2026) and india.com (2024), plus Wikipedia. Exact dates and closures change every year, so the story gives only the pattern, no dates. Pilgrim numbers differ between reports, so none are given. Whole-road story, location is approximate.",
+    "routeLine": [
+      [
+        77.45372,
+        28.66936
+      ],
+      [
+        77.45445,
+        28.66959
+      ],
+      [
+        77.45456,
+        28.66892
+      ],
+      [
+        77.45619,
+        28.66947
+      ],
+      [
+        77.45604,
+        28.6652
+      ],
+      [
+        77.46422,
+        28.66152
+      ],
+      [
+        77.46988,
+        28.65696
+      ],
+      [
+        77.47178,
+        28.65313
+      ],
+      [
+        77.48067,
+        28.66594
+      ],
+      [
+        77.50666,
+        28.68212
+      ],
+      [
+        77.50829,
+        28.68484
+      ],
+      [
+        77.50893,
+        28.69122
+      ],
+      [
+        77.51645,
+        28.69987
+      ],
+      [
+        77.52365,
+        28.70545
+      ],
+      [
+        77.53137,
+        28.70866
+      ],
+      [
+        77.53356,
+        28.7101
+      ],
+      [
+        77.56072,
+        28.73614
+      ],
+      [
+        77.56998,
+        28.74633
+      ],
+      [
+        77.58048,
+        28.75606
+      ],
+      [
+        77.59308,
+        28.77251
+      ],
+      [
+        77.60567,
+        28.78786
+      ],
+      [
+        77.61912,
+        28.80033
+      ],
+      [
+        77.6124,
+        28.80648
+      ],
+      [
+        77.60664,
+        28.81341
+      ],
+      [
+        77.58493,
+        28.83363
+      ],
+      [
+        77.58424,
+        28.83348
+      ],
+      [
+        77.58315,
+        28.83159
+      ],
+      [
+        77.58428,
+        28.83424
+      ],
+      [
+        77.57999,
+        28.83875
+      ],
+      [
+        77.57945,
+        28.83882
+      ],
+      [
+        77.57753,
+        28.837
+      ],
+      [
+        77.58672,
+        28.84846
+      ],
+      [
+        77.58945,
+        28.85261
+      ],
+      [
+        77.59272,
+        28.85907
+      ],
+      [
+        77.59651,
+        28.86372
+      ],
+      [
+        77.60157,
+        28.86849
+      ],
+      [
+        77.61332,
+        28.88469
+      ],
+      [
+        77.62405,
+        28.8964
+      ],
+      [
+        77.64083,
+        28.91236
+      ],
+      [
+        77.64155,
+        28.91257
+      ],
+      [
+        77.64236,
+        28.91476
+      ],
+      [
+        77.64441,
+        28.91556
+      ],
+      [
+        77.66389,
+        28.93512
+      ],
+      [
+        77.67144,
+        28.94532
+      ],
+      [
+        77.68271,
+        28.95647
+      ],
+      [
+        77.68415,
+        28.95855
+      ],
+      [
+        77.6906,
+        28.97324
+      ],
+      [
+        77.69163,
+        28.9739
+      ],
+      [
+        77.69437,
+        28.97407
+      ],
+      [
+        77.69679,
+        28.97335
+      ],
+      [
+        77.69765,
+        28.97551
+      ],
+      [
+        77.69884,
+        28.9764
+      ],
+      [
+        77.70228,
+        28.98169
+      ],
+      [
+        77.70351,
+        28.9819
+      ],
+      [
+        77.7052,
+        28.98402
+      ],
+      [
+        77.7086,
+        28.98592
+      ],
+      [
+        77.70633,
+        28.98435
+      ],
+      [
+        77.70544,
+        28.99488
+      ],
+      [
+        77.70576,
+        28.99833
+      ],
+      [
+        77.70429,
+        29.00519
+      ],
+      [
+        77.70404,
+        29.01284
+      ],
+      [
+        77.70546,
+        29.02028
+      ],
+      [
+        77.70848,
+        29.03004
+      ],
+      [
+        77.70658,
+        29.03653
+      ],
+      [
+        77.70981,
+        29.08169
+      ],
+      [
+        77.71115,
+        29.08712
+      ],
+      [
+        77.7107,
+        29.09248
+      ],
+      [
+        77.71396,
+        29.1444
+      ],
+      [
+        77.7185,
+        29.19026
+      ],
+      [
+        77.71907,
+        29.19265
+      ],
+      [
+        77.72104,
+        29.19636
+      ],
+      [
+        77.7209,
+        29.19811
+      ],
+      [
+        77.71926,
+        29.20109
+      ],
+      [
+        77.72019,
+        29.20811
+      ],
+      [
+        77.72031,
+        29.21395
+      ],
+      [
+        77.72511,
+        29.24224
+      ],
+      [
+        77.72475,
+        29.24594
+      ],
+      [
+        77.72339,
+        29.24981
+      ],
+      [
+        77.71398,
+        29.26571
+      ],
+      [
+        77.70957,
+        29.27431
+      ],
+      [
+        77.70914,
+        29.27687
+      ],
+      [
+        77.7126,
+        29.28502
+      ],
+      [
+        77.71707,
+        29.2912
+      ],
+      [
+        77.71903,
+        29.29514
+      ],
+      [
+        77.72337,
+        29.31375
+      ],
+      [
+        77.72422,
+        29.32071
+      ],
+      [
+        77.72339,
+        29.32418
+      ],
+      [
+        77.70201,
+        29.38261
+      ],
+      [
+        77.69602,
+        29.4686
+      ],
+      [
+        77.69658,
+        29.47178
+      ],
+      [
+        77.69893,
+        29.47111
+      ],
+      [
+        77.70338,
+        29.47325
+      ],
+      [
+        77.71437,
+        29.47266
+      ],
+      [
+        77.70412,
+        29.47301
+      ],
+      [
+        77.70039,
+        29.47484
+      ],
+      [
+        77.69653,
+        29.4754
+      ],
+      [
+        77.69773,
+        29.48042
+      ],
+      [
+        77.69716,
+        29.48553
+      ],
+      [
+        77.69869,
+        29.49615
+      ],
+      [
+        77.70481,
+        29.51405
+      ],
+      [
+        77.70513,
+        29.51653
+      ],
+      [
+        77.70662,
+        29.51868
+      ],
+      [
+        77.73213,
+        29.53153
+      ],
+      [
+        77.76458,
+        29.56858
+      ],
+      [
+        77.77069,
+        29.57401
+      ],
+      [
+        77.7971,
+        29.61326
+      ],
+      [
+        77.80612,
+        29.6234
+      ],
+      [
+        77.80908,
+        29.62776
+      ],
+      [
+        77.81432,
+        29.64632
+      ],
+      [
+        77.81729,
+        29.65237
+      ],
+      [
+        77.81937,
+        29.65522
+      ],
+      [
+        77.82278,
+        29.6586
+      ],
+      [
+        77.84218,
+        29.671
+      ],
+      [
+        77.84706,
+        29.67448
+      ],
+      [
+        77.84816,
+        29.67586
+      ],
+      [
+        77.84982,
+        29.68148
+      ],
+      [
+        77.84956,
+        29.69728
+      ],
+      [
+        77.85112,
+        29.74576
+      ],
+      [
+        77.85167,
+        29.75168
+      ],
+      [
+        77.85355,
+        29.76063
+      ],
+      [
+        77.86052,
+        29.78878
+      ],
+      [
+        77.8624,
+        29.79013
+      ],
+      [
+        77.86633,
+        29.78957
+      ],
+      [
+        77.87264,
+        29.79179
+      ],
+      [
+        77.87515,
+        29.79544
+      ],
+      [
+        77.88454,
+        29.83672
+      ],
+      [
+        77.88791,
+        29.85431
+      ]
+    ],
+    "interestingness": 7.6
+  }
+]
