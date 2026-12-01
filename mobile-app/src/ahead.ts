@@ -1,5 +1,5 @@
 import { haversineMeters } from './geo';
-import { isArea, isMustHear, isWanted, type InterestKey } from './interests';
+import { isArea, isDetour, isMustHear, isWanted, type InterestKey } from './interests';
 import type { Place } from './places';
 import type { Story } from './types';
 
@@ -21,6 +21,8 @@ export const SPOT_REACH: Reach = { aheadMeters: 2000, sideMeters: 1000 };
 export const MUST_HEAR_REACH: Reach = { aheadMeters: 3000, sideMeters: 3000 };
 export const FOOD_REACH: Reach = { aheadMeters: 5000, sideMeters: 5000 };
 export const AREA_REACH: Reach = { aheadMeters: 5000, sideMeters: 5000 };
+/** A notable place a few km off the road, worth turning off for. */
+export const DETOUR_REACH: Reach = { aheadMeters: 4000, sideMeters: 4000 };
 
 export function reachOf(story: Story): Reach {
   let reach = SPOT_REACH;
@@ -32,8 +34,43 @@ export function reachOf(story: Story): Reach {
   };
   if (isFood(story)) widen(FOOD_REACH);
   if (isArea(story)) widen(AREA_REACH);
+  if (isDetour(story)) widen(DETOUR_REACH);
   if (isMustHear(story)) widen(MUST_HEAR_REACH);
   return reach;
+}
+
+/**
+ * A road story is about a road, not a spot. It is told whenever the listener
+ * is on its line, and is only a filler: any other story in reach goes first.
+ */
+export const ROAD_REACH_METERS = 400;
+/**
+ * A road story waits until the road has been quiet this long, so it fills a
+ * real silence instead of using itself up in the first quiet minute.
+ */
+export const ROAD_QUIET_MS = 12 * 60 * 1000;
+
+export function isRoad(story: Story): boolean {
+  return Array.isArray(story.routeLine) && story.routeLine.length >= 2;
+}
+
+/** Shortest distance in metres from a point to a line of [lng, lat] points. */
+export function distanceToLineMeters(here: LngLat, line: readonly [number, number][]): number {
+  const mPerDegLat = 111195;
+  const mPerDegLng = mPerDegLat * Math.cos((here.lat * Math.PI) / 180);
+  let best = Infinity;
+  for (let i = 1; i < line.length; i++) {
+    const ax = (line[i - 1][0] - here.lng) * mPerDegLng;
+    const ay = (line[i - 1][1] - here.lat) * mPerDegLat;
+    const bx = (line[i][0] - here.lng) * mPerDegLng;
+    const by = (line[i][1] - here.lat) * mPerDegLat;
+    const dx = bx - ax;
+    const dy = by - ay;
+    const lengthSquared = dx * dx + dy * dy;
+    const t = lengthSquared ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / lengthSquared)) : 0;
+    best = Math.min(best, Math.hypot(ax + t * dx, ay + t * dy));
+  }
+  return best;
 }
 
 /** A story behind the listener by up to this much can still be told, to allow for GPS error. */
@@ -67,6 +104,10 @@ export function bearingDegrees(from: LngLat, to: LngLat): number {
 
 /** Where a story sits compared to the traveller's position and heading. */
 export function locate(story: Story, here: LngLat, headingDeg: number): AheadCandidate | null {
+  if (isRoad(story)) {
+    const distanceMeters = distanceToLineMeters(here, story.routeLine!);
+    return { story, distanceMeters, aheadMeters: 0, sideMeters: distanceMeters };
+  }
   const point = story.point ?? story.triggerPoint;
   if (!point) return null;
   const distanceMeters = haversineMeters([here.lng, here.lat], [point.lng, point.lat]);
@@ -80,6 +121,7 @@ export function locate(story: Story, here: LngLat, headingDeg: number): AheadCan
 }
 
 export function isTellable(candidate: AheadCandidate): boolean {
+  if (isRoad(candidate.story)) return candidate.distanceMeters <= ROAD_REACH_METERS;
   const reach = reachOf(candidate.story);
   return (
     candidate.aheadMeters >= -BEHIND_GRACE_METERS &&
@@ -109,6 +151,7 @@ export function findAhead(
     if (isTellable(candidate)) {
       tellable.push(candidate);
     } else if (
+      !isRoad(story) &&
       candidate.aheadMeters > reachOf(story).aheadMeters &&
       // The corridor is allowed to widen with distance, because roads bend.
       candidate.sideMeters <= Math.max(reachOf(story).sideMeters, candidate.aheadMeters * 0.1) &&
@@ -199,7 +242,10 @@ export function chooseNext(
 ): AheadCandidate | null {
   if (!tellable.length) return null;
   const wanted = tellable.filter(candidate => isWanted(candidate.story, options.interests));
-  const pool = wanted.length ? wanted : tellable;
+  const preferred = wanted.length ? wanted : tellable;
+  // A road story is only a filler: any other story in reach goes first.
+  const placeStories = preferred.filter(candidate => !isRoad(candidate.story));
+  const pool = placeStories.length ? placeStories : preferred;
   const mustHear = pool.find(candidate => isMustHear(candidate.story));
   return mustHear ?? pickNext(pool, options.lastWasFood);
 }
@@ -228,6 +274,7 @@ export function findAtDestination(
   const found: AheadCandidate[] = [];
   for (const story of stories) {
     if (excludeIds.has(story.id)) continue;
+    if (isRoad(story)) continue;
     const point = story.point ?? story.triggerPoint;
     if (!point) continue;
     if (haversineMeters([place.lng, place.lat], [point.lng, point.lat]) > place.radiusMeters) continue;
@@ -257,6 +304,7 @@ export function findNearby(
   const close: AheadCandidate[] = [];
   for (const story of stories) {
     if (excludeIds.has(story.id)) continue;
+    if (isRoad(story)) continue; // a road story has no single spot to be close to
     const point = story.point ?? story.triggerPoint;
     if (!point) continue;
     const distanceMeters = haversineMeters([here.lng, here.lat], [point.lng, point.lat]);

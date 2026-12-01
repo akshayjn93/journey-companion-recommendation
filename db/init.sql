@@ -16,6 +16,8 @@ CREATE TABLE IF NOT EXISTS content (
   category TEXT NOT NULL,
   tags TEXT[] NOT NULL DEFAULT '{}',
   location geometry(Point, 4326) NOT NULL,
+  -- Road stories only (see migration 007): the line of the road the story is about.
+  route_line geometry(LineString, 4326),
   interestingness NUMERIC(4,2) NOT NULL CHECK (interestingness >= 0 AND interestingness <= 10),
   confidence NUMERIC(4,3) NOT NULL CHECK (confidence >= 0 AND confidence <= 1),
   source_name TEXT NOT NULL,
@@ -57,6 +59,7 @@ CREATE TABLE IF NOT EXISTS content_translations (
 
 CREATE UNIQUE INDEX IF NOT EXISTS content_content_key_uidx ON content(content_key);
 CREATE INDEX IF NOT EXISTS content_location_idx      ON content USING GIST(location);
+CREATE INDEX IF NOT EXISTS content_route_line_idx    ON content USING GIST(route_line);
 CREATE INDEX IF NOT EXISTS content_category_idx      ON content(category);
 CREATE INDEX IF NOT EXISTS content_review_status_idx ON content(review_status);
 CREATE INDEX IF NOT EXISTS content_trigger_mode_idx  ON content(trigger_mode);

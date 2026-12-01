@@ -16,13 +16,16 @@ export type EndReason =
 /** If the phone has not started speaking after this long, the voice is not working. */
 const START_TIMEOUT_MS = 12000;
 
-type OnEnd = (reason: EndReason, listenedSeconds: number) => void;
+/** `startDelaySeconds`: how long the phone took to begin speaking. Missing if it never did. */
+type OnEnd = (reason: EndReason, listenedSeconds: number, startDelaySeconds?: number) => void;
 
 type Utterance = {
   token: number;
   startedAt: number;
   /** True once the phone reports that it has begun to speak. */
   voiceStarted: boolean;
+  /** When the phone began to speak. */
+  spokeAt?: number;
   startTimer: ReturnType<typeof setTimeout> | null;
   maxMs: number;
   onEnd: OnEnd;
@@ -38,7 +41,11 @@ function end(token: number, reason: EndReason) {
   if (finished.startTimer) clearTimeout(finished.startTimer);
   // A voice that was too slow must not start talking after we gave up on it.
   if (reason === 'no_voice' || reason === 'timeout') Speech.stop();
-  finished.onEnd(reason, Math.round((Date.now() - finished.startedAt) / 1000));
+  finished.onEnd(
+    reason,
+    Math.round((Date.now() - finished.startedAt) / 1000),
+    finished.spokeAt ? Math.round((finished.spokeAt - finished.startedAt) / 100) / 10 : undefined,
+  );
 }
 
 /**
@@ -64,32 +71,48 @@ export function speakStory(text: string, onEnd: OnEnd, language: string = 'en') 
     maxMs: Math.max(30000, spokenText.length * 150),
     onEnd,
   };
-  // One sentence at a time. The phone queues them, so the first sentence
-  // starts quickly even on a slow voice, and the rest follow without a gap.
-  const sentences = splitSentences(spokenText);
-  sentences.forEach((sentence, index) => {
-    const last = index === sentences.length - 1;
-    Speech.speak(sentence, {
-      language: spokenLanguage,
-      voice: getVoiceFor(spokenLanguage),
-      rate: speechRateFor(spokenLanguage),
-      onStart: () => {
-        if (current?.token === token) current.voiceStarted = true;
-      },
-      onDone: () => {
-        if (last) end(token, 'finished');
-      },
-      onStopped: () => end(token, 'stopped'),
-      onError: () => end(token, 'error'),
-    });
+  // The whole story in one piece. Speaking it sentence by sentence made the
+  // voice stop and start again between sentences.
+  Speech.speak(spokenText, {
+    language: spokenLanguage,
+    voice: getVoiceFor(spokenLanguage),
+    rate: speechRateFor(spokenLanguage),
+    onStart: () => {
+      if (current?.token === token && !current.voiceStarted) {
+        current.voiceStarted = true;
+        current.spokeAt = Date.now();
+      }
+    },
+    onDone: () => end(token, 'finished'),
+    onStopped: () => end(token, 'stopped'),
+    onError: () => end(token, 'error'),
   });
 }
 
-/** Splits at the end of each sentence. Hindi uses "।" as its full stop. */
-export function splitSentences(text: string): string[] {
-  const parts = text.match(/[^.!?।]+[.!?।]+["')\]]*\s*|[^.!?।]+$/g) ?? [text];
-  const sentences = parts.map(part => part.trim()).filter(Boolean);
-  return sentences.length ? sentences : [text];
+/** How often a silent word is sent to keep the phone's speech engine awake. */
+const WARM_EVERY_MS = 2.5 * 60 * 1000;
+let lastWarmAt = 0;
+
+/**
+ * After a long silence the phone's speech engine goes cold, and the next story
+ * can take about 10 seconds to start. A silent word every couple of minutes
+ * keeps it ready. Does nothing while a story is playing.
+ */
+export function keepVoiceWarm(language: StoryLanguage) {
+  if (current) return;
+  const now = Date.now();
+  if (now - lastWarmAt < WARM_EVERY_MS) return;
+  lastWarmAt = now;
+  try {
+    Speech.speak('.', {
+      language,
+      voice: getVoiceFor(language),
+      rate: speechRateFor(language),
+      volume: 0,
+    });
+  } catch {
+    // Warming up is only a help. It must never break a drive.
+  }
 }
 
 /** True while a story is being spoken. */

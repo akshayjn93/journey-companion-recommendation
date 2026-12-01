@@ -1,0 +1,384 @@
+[
+  {
+    "category": "history",
+    "tags": [
+      "sultan-ghari",
+      "tomb",
+      "iltutmish",
+      "delhi",
+      "mehrauli",
+      "detour"
+    ],
+    "location": {
+      "lng": 77.1371,
+      "lat": 28.5334
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates 28.533444N 77.137056E",
+    "confidence": 0.88,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sultan_Ghari",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A fortress-like tomb for a sultan's lost son",
+        "shortDescription": "Sultan Iltutmish built this walled tomb around 1231 for his eldest son, Nasiruddin Mahmud. The grave lies in an underground chamber.",
+        "longDescription": "A short detour is worth it here. About two kilometres off the highway, near Malakpur Kohi village, stands a walled tomb with towers at the corners, like a small fort. Sultan Iltutmish built it around 1231 for his eldest son, Nasiruddin Mahmud, who died in Bengal. The grave lies in an underground chamber called a ghari, which means cave. It is often described as the oldest surviving Islamic tomb in India.",
+        "narrationHint": "Look for a walled tomb with corner towers near Malakpur Kohi. Say 'around 1231' and 'often described as'."
+      },
+      "hi": {
+        "title": "राजा के खोए बेटे का क़िले जैसा मक़बरा",
+        "shortDescription": "सुल्तान इल्तुतमिश ने क़रीब 1231 में अपने सबसे बड़े बेटे नासिरुद्दीन महमूद के लिए यह चारदीवारी वाला मक़बरा बनवाया। क़ब्र ज़मीन के नीचे एक कमरे में है।",
+        "longDescription": "यहाँ थोड़ा हटकर जाने लायक जगह है। हाईवे से लगभग दो किलोमीटर दूर, मालकपुर कोही गाँव के पास, एक चारदीवारी वाला मक़बरा है, जिसके कोनों पर बुर्ज हैं और जो छोटे क़िले जैसा दिखता है। सुल्तान इल्तुतमिश ने इसे क़रीब 1231 में अपने सबसे बड़े बेटे नासिरुद्दीन महमूद के लिए बनवाया, जिनकी मौत बंगाल में हुई थी। क़ब्र ज़मीन के नीचे एक कमरे में है, जिसे ग़ारी यानी गुफा कहते हैं। इसे अक्सर भारत का सबसे पुराना बचा हुआ इस्लामी मक़बरा बताया जाता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built by Sultan Iltutmish for his eldest son Nasiruddin Mahmud (Wikipedia infobox and history give 1231; the lead gives 1233, so worded 'around 1231'); LiveHistoryIndia gives 1231.",
+        "sourceUrl": "https://livehistoryindia.com/story/monuments/sultan-ghari"
+      },
+      {
+        "fact": "Nasiruddin Mahmud died in Bengal (1229 per LiveHistoryIndia; Wikipedia says he governed Lakhnauti about 18 months).",
+        "sourceUrl": "https://livehistoryindia.com/story/monuments/sultan-ghari"
+      },
+      {
+        "fact": "Walled enclosure with corner bastions, underground chamber called ghari (cave) under a flat octagonal roof; marble mihrab probably a later addition.",
+        "sourceUrl": "https://livehistoryindia.com/story/monuments/sultan-ghari"
+      },
+      {
+        "fact": "Same design points: fortress-like enclosure with corner towers, octagonal chamber over underground crypt reached by steps.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sultan_Ghari"
+      },
+      {
+        "fact": "Oldest surviving Islamic tomb in India: stated by LiveHistoryIndia; worded 'often described as'.",
+        "sourceUrl": "https://livehistoryindia.com/story/monuments/sultan-ghari"
+      },
+      {
+        "fact": "Location near Malakpur Kohi village on Mehrauli-Mahipalpur Road, 28.533444N 77.137056E.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sultan_Ghari"
+      }
+    ],
+    "note": "Two sources opened: Wikipedia and LiveHistoryIndia (heritage magazine). Wikipedia is internally inconsistent on date (1231 vs 1233), so 'around 1231'. 'Oldest' claim rests on LiveHistoryIndia, worded softly. The World Monuments Fund page loaded empty. Newest source: undated. About 4 km off National Highway 48 at Mahipalpur.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "culture",
+    "tags": [
+      "museo-camera",
+      "photography",
+      "museum",
+      "gurugram",
+      "kulwant-roy"
+    ],
+    "location": {
+      "lng": 77.0802,
+      "lat": 28.4695
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Camera Museum, Sector 28, Gurugram",
+    "confidence": 0.88,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Museo_Camera",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A camera museum that began in a basement",
+        "shortDescription": "Museo Camera in Gurugram began in 2009 as photographer Aditya Arya's private collection. It opened to the public on 28 August 2019.",
+        "longDescription": "In Gurugram there is a museum full of old cameras. It began in 2009 as the private collection of photographer Aditya Arya, kept in a basement. It opened to the public on 28 August 2019, with more than 2,500 cameras from the 1800s. It also holds the Kulwant Roy collection, a photojournalist's archive that includes pictures of Gandhi. You can also join hands-on photography workshops here.",
+        "narrationHint": "Say it is a museum you can stop at. Keep the camera count as 'more than 2,500'."
+      },
+      "hi": {
+        "title": "कैमरों का म्यूज़ियम, जो एक तहख़ाने से शुरू हुआ",
+        "shortDescription": "गुरुग्राम के म्यूज़ियो कैमरा की शुरुआत 2009 में फ़ोटोग्राफ़र आदित्य आर्य के निजी संग्रह से हुई। यह 28 अगस्त 2019 को आम लोगों के लिए खुला।",
+        "longDescription": "गुरुग्राम में पुराने कैमरों से भरा एक म्यूज़ियम है। इसकी शुरुआत 2009 में फ़ोटोग्राफ़र आदित्य आर्य के निजी संग्रह से हुई, जो एक तहख़ाने में रखा था। यह 28 अगस्त 2019 को आम लोगों के लिए खुला। यहाँ 1800 के दशक के बाद के 2,500 से ज़्यादा कैमरे हैं। यहाँ कुलवंत रॉय का संग्रह भी है, जो एक फ़ोटो पत्रकार का संग्रह है और इसमें गांधी जी की तस्वीरें भी हैं। यहाँ फ़ोटोग्राफ़ी की वर्कशॉप भी होती हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Began in 2009 in the basement as Aditya Arya's personal collection.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Museo_Camera"
+      },
+      {
+        "fact": "Began in 2009 as a personal collection in Aditya Arya's basement.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/haryana/gurugram/museo-camera"
+      },
+      {
+        "fact": "Opened 28 August 2019.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Museo_Camera"
+      },
+      {
+        "fact": "Opened 28 August 2019; more than 2,500 cameras; Kulwant Roy collection includes Gandhi photographs; hands-on workshops.",
+        "sourceUrl": "https://scroll.in/article/978294/gururgams-museo-camera-reopens-after-covid-proofing-itself-with-an-exhibition-on-life-in-pandemic"
+      },
+      {
+        "fact": "More than 2,500 antique cameras from over 100 countries.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Museo_Camera"
+      }
+    ],
+    "note": "Sources opened: Wikipedia, Scroll.in (reopening feature, 2020 or 2021), Incredible India (official tourism). Camera count disagrees: 2,500 (Wikipedia, Scroll), over 4,000 (Incredible India), 8,000 (a headline), so kept to 'more than 2,500'. Oldest camera date also differs (1850 vs 1870s), so 'from the 1800s'. Hindi says 'from the 1800s onward' loosely. Opening hours not included because only one source (Tuesday to Sunday, 11 to 7). Check it is still open before use. Roughly 6 km from National Highway 48.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "sheetla-mata",
+      "temple",
+      "gurugram",
+      "kripi",
+      "drona"
+    ],
+    "location": {
+      "lng": 77.031,
+      "lat": 28.478
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Sheetla Mata Mandir, Sector 6, Gurugram",
+    "confidence": 0.82,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "Gurugram's smallpox goddess is said to be Drona's wife",
+        "shortDescription": "The Sheetla Mata temple in old Gurugram honours a goddess of smallpox. Folklore says she was Kripi, wife of Guru Drona.",
+        "longDescription": "This is the Sheetla Mata temple, in old Gurugram. Folklore says the goddess was Kripi, the wife of Guru Drona, who nursed children sick with smallpox and came to be worshipped as Sheetla, the smallpox goddess. A devotee named Singha is said to have brought the goddess to Gurugram. The temple draws large crowds at festivals, and an annual fair is still held. It is a legend, not recorded history.",
+        "narrationHint": "Mark the Kripi link clearly as folklore. Do not promise cures."
+      },
+      "hi": {
+        "title": "गुरुग्राम की शीतला माता, जिन्हें द्रोण की पत्नी माना जाता है",
+        "shortDescription": "पुराने गुरुग्राम का शीतला माता मंदिर चेचक की देवी का मंदिर है। लोक कथा के अनुसार वे गुरु द्रोण की पत्नी कृपी थीं।",
+        "longDescription": "यह पुराने गुरुग्राम का शीतला माता मंदिर है। लोक कथा के अनुसार देवी गुरु द्रोण की पत्नी कृपी थीं, जो चेचक के बीमार बच्चों की सेवा करती थीं और बाद में चेचक की देवी शीतला के रूप में पूजी गईं। माना जाता है कि सिंघा नाम के एक भक्त देवी को गुरुग्राम लाए थे। त्योहारों पर यहाँ भारी भीड़ जुटती है और हर साल मेला आज भी लगता है। यह लोक कथा है, दर्ज इतिहास नहीं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Temple honours Shitala (Sheetla), identified in tradition as Kripi (Kirpai), wife of Dronacharya, who cared for smallpox-sick children; people called her Mata and she became the smallpox goddess.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon"
+      },
+      {
+        "fact": "Folklore links the goddess to Kirpai, Dronacharya's wife, who cared for children with smallpox.",
+        "sourceUrl": "https://livehistoryindia.com/story/eras/gurugram-daughter-of-serendipity"
+      },
+      {
+        "fact": "Singha brought and installed the goddess at Gurugram (Wikipedia); a landholder named Singha moved the temple to Gurgaon after a dream (LiveHistoryIndia, dream left out).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sheetla_Mata_Mandir_Gurgaon"
+      },
+      {
+        "fact": "An annual mela is still held (LiveHistoryIndia); crowds at Navaratri and other festivals (Wikipedia).",
+        "sourceUrl": "https://livehistoryindia.com/story/eras/gurugram-daughter-of-serendipity"
+      }
+    ],
+    "note": "Two sources opened: Wikipedia and LiveHistoryIndia. Left out (single source): the 1910 gazetteer figure of 50,000 to 60,000 pilgrims, Jat king Jawahar Singh building the temple in the 18th century (also in a Curly Tales blog), the Begum Samru child-cure story (differs between sources). The Business Standard article (403) and the temple's own site could not be opened. Newest source: undated. In old Gurugram, a few km from National Highway 48.",
+    "interestingness": 7.8
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "eklavya-temple",
+      "khandsa",
+      "gurugram",
+      "eklavya",
+      "drona"
+    ],
+    "location": {
+      "lng": 76.99,
+      "lat": 28.4219
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia coordinates 28 25 19 N 76 59 24 E for Khandsa village temple; OpenStreetMap did not find it",
+    "confidence": 0.82,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ekalavya_Temple",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "A one-room temple marks where Eklavya gave his thumb",
+        "shortDescription": "In Khandsa village, a one-room temple stands where tradition says Eklavya gave his thumb to Drona. Bhil pilgrims come from other states.",
+        "longDescription": "In Khandsa village, in the south of Gurugram, a one-room temple honours Eklavya, the archer who taught himself in front of an image of Drona. Tradition holds that this is where he cut off his right thumb and gave it to Drona as his fee, and that the thumb was buried here. A villager is said to have built the temple in 1721. Bhil pilgrims come from Rajasthan and Madhya Pradesh.",
+        "narrationHint": "Make clear this is tradition. Say it is a small village shrine."
+      },
+      "hi": {
+        "title": "एक कमरे का मंदिर, जहाँ एकलव्य ने अंगूठा दिया था",
+        "shortDescription": "गुरुग्राम के खांडसा गाँव में एक कमरे का मंदिर है, जहाँ परंपरा के अनुसार एकलव्य ने द्रोण को अपना अंगूठा दिया था। भील तीर्थयात्री दूसरे राज्यों से आते हैं।",
+        "longDescription": "गुरुग्राम के दक्षिण में खांडसा गाँव में एक कमरे का मंदिर है, जो एकलव्य को समर्पित है। एकलव्य ने द्रोण की मूर्ति के सामने ख़ुद धनुर्विद्या सीखी थी। परंपरा के अनुसार यहीं उन्होंने अपना दाहिना अंगूठा काटकर गुरु दक्षिणा में द्रोण को दिया और अंगूठा यहीं दफ़नाया गया। माना जाता है कि 1721 में एक गाँव वाले ने यह मंदिर बनवाया। राजस्थान और मध्य प्रदेश से भील तीर्थयात्री यहाँ आते हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Temple in Khandsa village, Sector 37, Gurugram; built 1721 by an affluent villager; one room; legend that Ekalavya cut his right thumb and gave it as guru dakshina here and it was buried.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ekalavya_Temple"
+      },
+      {
+        "fact": "One-room temple built 1721 AD by an affluent resident; Ekalavya cut right thumb and gave it to Dronacharya at this site; thumb believed buried, samadhi built.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/features/will-renaming-gurgaon-change-the-fate-of-legendary-temples-222441"
+      },
+      {
+        "fact": "Bhil community visits in large numbers from Rajasthan, Madhya Pradesh and elsewhere; 1721 date; legend.",
+        "sourceUrl": "https://www.apnisanskriti.com/eklavya-temple-khandsa-gurugram-haryana"
+      },
+      {
+        "fact": "Bhil people visit in large numbers from Rajasthan and Madhya Pradesh.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ekalavya_Temple"
+      }
+    ],
+    "note": "Sources opened: Wikipedia, Tribune (April 2016), Apni Sanskriti (undated, a culture site that likely copies Wikipedia). The place is in Khandsa, Sector 37, not near Manesar, which is about 20 km further. It is a different place from the live Dankaur story and adds the thumb legend and the Bhil pilgrims. Wikipedia calls it 'the only Hindu temple in the world dedicated to Ekalavya': left out because Apni Sanskriti does not say it. Tribune said in 2016 it was in ruins; current state unknown. Coordinates from Wikipedia only. About 5 km from National Highway 48.",
+    "interestingness": 7.8
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "ferozepur-jhirka",
+      "shiva",
+      "cave-temple",
+      "aravalli",
+      "detour"
+    ],
+    "location": {
+      "lng": 76.9275,
+      "lat": 27.8228
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Coordinates on the Wikipedia page for the temple",
+    "confidence": 0.8,
+    "sourceName": "Amar Ujala",
+    "sourceUrl": "https://www.amarujala.com/delhi-ncr/nuh/cm-saini-performed-jalabhishek-in-nuh-on-occasion-of-mahashivratri-2026-02-15",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "The Shiva cave tied to the Pandavas",
+        "shortDescription": "Jhirkeshwar Mahadev is a cave temple of Shiva in the Aravalli hills near Ferozepur Jhirka. Tradition says Yudhishthira set up its lingam.",
+        "longDescription": "A short detour is worth it here. About three kilometres off the road, in the Aravalli foothills near Ferozepur Jhirka, is Jhirkeshwar Mahadev, a cave temple of Shiva. Tradition says the Pandavas worshipped here during their exile, and that Yudhishthira set up the Shiva lingam in the cave. That is belief, not proven history. Thousands come on Mahashivratri, and a big fair is held every year.",
+        "narrationHint": "Make clear the Pandava link is a belief, then end on the crowds and the fair."
+      },
+      "hi": {
+        "title": "शिव की वो गुफा, जहाँ पांडवों के आने की मान्यता है",
+        "shortDescription": "झिरकेश्वर महादेव फ़िरोज़पुर झिरका के पास अरावली की पहाड़ियों में शिव का गुफा मंदिर है। परंपरा के अनुसार शिवलिंग युधिष्ठिर ने स्थापित किया।",
+        "longDescription": "यहाँ थोड़ा हटकर जाने लायक जगह है। सड़क से लगभग तीन किलोमीटर दूर, फ़िरोज़पुर झिरका के पास अरावली की तलहटी में झिरकेश्वर महादेव है, शिव का एक गुफा मंदिर। मान्यता है कि पांडवों ने अज्ञातवास में यहाँ पूजा की, और युधिष्ठिर ने गुफा में शिवलिंग स्थापित किया। यह आस्था की बात है, पक्का इतिहास नहीं। महाशिवरात्रि पर यहाँ हज़ारों लोग आते हैं और हर साल बड़ा मेला लगता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Jhirkeshwar Mahadev is a cave temple of Shiva in the Aravalli foothills near Ferozepur Jhirka, in Nuh district",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jhirkeshwar_mahadev"
+      },
+      {
+        "fact": "Belief: Yudhishthira set up the Shiva lingam during the Pandavas' exile (Wikipedia: by mantras on the way to Virat Nagar)",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jhirkeshwar_mahadev"
+      },
+      {
+        "fact": "Amar Ujala (15 Feb 2026) says the Pandavas are believed to have worshipped here, Yudhishthira installed a Shivling in a cave, and thousands came on Mahashivratri 2026",
+        "sourceUrl": "https://www.amarujala.com/delhi-ncr/nuh/cm-saini-performed-jalabhishek-in-nuh-on-occasion-of-mahashivratri-2026-02-15"
+      },
+      {
+        "fact": "Big fair at Mahashivratri; thousands of devotees at Sawan and Mahashivratri (Amar Ujala 6 Aug 2026)",
+        "sourceUrl": "https://www.amarujala.com/haryana/palwal/mobile-network-issues-at-jhirkeshwar-mahadev-temple-palwal-news-c-25-1-mwt1001-114292-2026-08-06"
+      }
+    ],
+    "note": "Two sources opened: Wikipedia (Jhirkeshwar_mahadev) and Amar Ujala (15 Feb 2026; 6 Aug 2026 for Sawan crowds). Newest source Aug 2026. Hindi newspaper is the non-Wikipedia source. Left out as single-source: the 1870 dream of tehsildar Jeevanlal Sharma, the 1970 development board, the Braj Mandal yatra. Do not confuse with Nalhar Mahadev (Nuh). Amar Ujala says about 5 km from town; Wikipedia coordinates are about 4 km north of town.",
+    "interestingness": 7.8
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "ferozepur-jhirka",
+      "jain-temple",
+      "bhond",
+      "lodhi",
+      "detour"
+    ],
+    "location": {
+      "lng": 76.91872,
+      "lat": 27.78144
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Coordinates on the Wikipedia page for Dehra Temple",
+    "confidence": 0.88,
+    "sourceName": "The Tribune",
+    "sourceUrl": "https://www.tribuneindia.com/news/haryana/plan-to-revive-archaeological-tourism-in-haryana-618929",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A Jain temple dated 1451, now being repaired",
+        "shortDescription": "Dehra Temple at Bhond, near Ferozepur Jhirka, is a Jain temple dated by an inscription to 1451. Haryana took it up first for repair.",
+        "longDescription": "A short detour is worth considering here. About three kilometres off the road, at Bhond village near Ferozepur Jhirka, stands the Dehra Temple, a Jain temple. An inscription over the entrance of its pillared hall gives the year 1451, and its style is close to the Lodhi buildings of that time. In 2024 Haryana's archaeology department named it the first monument to be repaired in a plan costing over five crore rupees.",
+        "narrationHint": "Keep it concrete: Jain temple, 1451 inscription, then the repair plan."
+      },
+      "hi": {
+        "title": "1451 का जैन मंदिर, जिसकी मरम्मत हो रही है",
+        "shortDescription": "फ़िरोज़पुर झिरका के पास भोंड गाँव में देहरा मंदिर एक जैन मंदिर है। शिलालेख के हिसाब से यह 1451 का है। हरियाणा ने सबसे पहले इसी की मरम्मत ली।",
+        "longDescription": "यहाँ थोड़ा हटकर जाने लायक जगह है। सड़क से लगभग तीन किलोमीटर दूर, फ़िरोज़पुर झिरका के पास भोंड गाँव में देहरा मंदिर है, एक जैन मंदिर। इसके खंभों वाले हॉल के दरवाज़े के ऊपर एक शिलालेख है, जिसमें साल 1451 लिखा है, और इसकी बनावट उस ज़माने की लोदी इमारतों से मिलती है। 2024 में हरियाणा के पुरातत्व विभाग ने पाँच करोड़ रुपये से ज़्यादा की योजना में इसे सबसे पहले सुधारने के लिए चुना।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Dehra Mandir, Bhond village, Ferozepur Jhirka block, Nuh district; Jain temple dated to about 1451 AD (Samvat 1508) from an inscription",
+        "sourceUrl": "https://www.tribuneindia.com/news/haryana/plan-to-revive-archaeological-tourism-in-haryana-618929"
+      },
+      {
+        "fact": "Style heavily influenced by Lodhi architecture; bulging masonry and deteriorating roof; revival plan over Rs 5 crore; first monument taken up (Tribune, 8 May 2024)",
+        "sourceUrl": "https://www.tribuneindia.com/news/haryana/plan-to-revive-archaeological-tourism-in-haryana-618929"
+      },
+      {
+        "fact": "Inscription dated 1451 CE (Samvat 1508) above the entrance of the pillared hall; Hindu and Lodhi style; structural problems; Haryana restoration from 2024 with Rs 50 million; about 2 km west of Ferozepur Jhirka",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dehra_Temple"
+      }
+    ],
+    "note": "Two sources opened: The Tribune (8 May 2024, Sumedha Sharma) and Wikipedia (Dehra_Temple). Newest source May 2024; I did not confirm that the work is finished. Wikipedia says the original temple is 10th century; left out as single-source. Wikipedia says Rs 50 million (5 crore), matching the Tribune. Left out: Shiva lingam moved to Jain temple in town (Wikipedia and a blog only), the four elephants, and Ajitanatha.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "nature",
+    "tags": [
+      "jaipur",
+      "leopard",
+      "jhalana",
+      "aravalli"
+    ],
+    "location": {
+      "lng": 75.85,
+      "lat": 26.885
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Coordinates on the Wikipedia page for the reserve (reserve centre; entrance gates not checked)",
+    "confidence": 0.85,
+    "sourceName": "Outlook Traveller",
+    "sourceUrl": "https://www.outlooktraveller.com/experiences/nature/an-oasis-of-wildlife",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Jaipur's hills had tigers until 1943, now leopards",
+        "shortDescription": "The Jhalana forest at the edge of Jaipur was a royal hunting ground. The last tigress is said to have been shot in 1943. Leopards took over.",
+        "longDescription": "The hills at the edge of Jaipur are Jhalana forest. Jaipur's royals hunted tigers and leopards here. The last tigress of Jhalana is said to have been shot by Maharani Gayatri Devi in 1943. After that, leopards became the top hunters. In 2017 Jhalana was declared a leopard reserve. Recent counts give around 30 to 40 leopards, and visitors can go on safari.",
+        "narrationHint": "Say the 1943 tigress is told as a story, then give the leopard numbers."
+      },
+      "hi": {
+        "title": "जयपुर की पहाड़ियों में 1943 तक बाघ थे, अब तेंदुए",
+        "shortDescription": "जयपुर के किनारे का झालाना जंगल शाही शिकारगाह था। माना जाता है कि आख़िरी बाघिन 1943 में मारी गई। उसके बाद तेंदुए यहाँ बस गए।",
+        "longDescription": "जयपुर के किनारे की ये पहाड़ियाँ झालाना जंगल हैं। जयपुर के राजा-रानी यहाँ बाघ और तेंदुए का शिकार करते थे। माना जाता है कि झालाना की आख़िरी बाघिन को महारानी गायत्री देवी ने 1943 में मारा था। उसके बाद तेंदुए यहाँ के सबसे बड़े शिकारी बन गए। 2017 में झालाना को तेंदुआ अभयारण्य घोषित किया गया। हाल की गिनती में क़रीब 30 से 40 तेंदुए मिले हैं, और लोग यहाँ सफ़ारी कर सकते हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Tigers lived at Jhalana until the early 1940s; royals and British officers hunted; Gayatri Devi is said to have shot the last tigress in 1943; leopards then settled; about 40 leopards; safaris opened in 2017 (Outlook Traveller, updated 23 May 2022)",
+        "sourceUrl": "https://www.outlooktraveller.com/experiences/nature/an-oasis-of-wildlife"
+      },
+      {
+        "fact": "Before 1943 Jaipur royals used Jhalana as a hunting reserve; Gayatri Devi shot the last tigress in 1943; leopard now apex predator; 2020 census about 30 leopards; declared a Leopard Reserve in 2017 under Project Leopard (Sahapedia)",
+        "sourceUrl": "https://www.sahapedia.org/leopards-jhalana-big-cats-pink-city"
+      },
+      {
+        "fact": "Wikipedia: declared 2017; 28 leopards in 2019 and 40 in December 2022; old royal hunting use",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jhalana_Amagarh_leopard_conservation_reserve"
+      }
+    ],
+    "note": "Two independent sources opened: Outlook Traveller (updated May 2022) and Sahapedia (about 2020-21); Wikipedia also read as a third. Coordinate is the reserve centre from Wikipedia, so approximate; it lies about 10 km from central Jaipur (Outlook Traveller). Sources disagree on area (20, 23 or about 35 sq km with Amagarh) so no area is given. Sahapedia states the 1943 shooting as fact; Outlook says 'is said to', so it is worded as said. Not on the Delhi to Jaipur road itself in the strict sense; it is on the Jaipur edge, south of the Agra highway per Wikipedia.",
+    "interestingness": 8.0
+  }
+]

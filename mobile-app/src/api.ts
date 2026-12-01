@@ -79,6 +79,16 @@ export async function fetchJourneySimulation(
  * Downloads every story within `radiusMeters` of a point. No route or journey
  * is needed. The phone then picks stories on its own, so it works offline.
  */
+/** A road story's line, or undefined when the server sent none or it looks wrong. */
+function cleanLine(raw: unknown): [number, number][] | undefined {
+  if (!Array.isArray(raw)) return undefined;
+  const line = raw.filter(
+    (p): p is [number, number] =>
+      Array.isArray(p) && typeof p[0] === 'number' && typeof p[1] === 'number',
+  );
+  return line.length >= 2 ? line : undefined;
+}
+
 export async function fetchNearbyStories(
   apiBase: string,
   center: TriggerPoint,
@@ -125,6 +135,7 @@ export async function fetchNearbyStories(
         sourceUrl: item.sourceUrl ?? undefined,
         triggerPoint: null,
         point: { lng: item.point.lng, lat: item.point.lat },
+        routeLine: cleanLine(item.routeLine),
         approxKm: null,
       }));
 

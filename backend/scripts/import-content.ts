@@ -36,6 +36,8 @@ type ContentRecord = {
   familyFriendly?: boolean;
   editorialScore?: number;
   storyType?: 'verified_fact' | 'local_tradition';
+  /** Road stories only: points [lng, lat] along the road the story is about. Needs migration 007. */
+  routeLine?: [number, number][];
   translations: { en: Translation; [lang: string]: Translation | undefined };
 };
 
@@ -182,6 +184,16 @@ async function main() {
             rec.editorialScore ?? null,
             rec.storyType ?? 'verified_fact',
           ],
+        );
+      }
+
+      if (rec.routeLine) {
+        if (!Array.isArray(rec.routeLine) || rec.routeLine.length < 2) {
+          throw new Error(`routeLine needs at least 2 points: ${rec.translations.en.title}`);
+        }
+        await client.query(
+          `UPDATE content SET route_line = ST_SetSRID(ST_GeomFromGeoJSON($2), 4326) WHERE id = $1`,
+          [contentId, JSON.stringify({ type: 'LineString', coordinates: rec.routeLine })],
         );
       }
 

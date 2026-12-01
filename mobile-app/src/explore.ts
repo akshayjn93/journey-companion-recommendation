@@ -7,11 +7,14 @@ import {
   findNearby,
   HeadingTracker,
   isFood,
+  isRoad,
   PaceTracker,
+  ROAD_QUIET_MS,
   WALK_GAP_MS,
   WALK_RADIUS_METERS,
 } from './ahead';
 import { fetchNearbyStories } from './api';
+import { keepVoiceWarm } from './narration';
 import { markStep, recordError } from './diagnostics';
 import { haversineMeters } from './geo';
 import type { StoryLanguage } from './types';
@@ -59,6 +62,13 @@ let lastRefreshAttemptAt = 0;
 
 /** The place the listener said they are heading to, if any. Kept for this drive only. */
 let destination: Place | null = null;
+
+/** How many unplayed stories were close enough to tell at the last step. */
+let lastTellableCount: number | undefined;
+let lastHeading: number | null = null;
+export function lastExploreInfo() {
+  return { tellable: lastTellableCount, heading: lastHeading };
+}
 
 export function setDestination(place: Place | null) {
   destination = place;
@@ -178,6 +188,8 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
   refreshIfNeeded(position);
 
   const headingDeg = heading.update(position, gpsHeadingDeg, position.speedKmh);
+  lastHeading = headingDeg;
+  lastTellableCount = undefined;
   const walkingPace = pace.update(position, Date.now(), position.speedKmh);
   const state = getState();
 
@@ -187,6 +199,7 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
   }
 
   const settings = getSettings();
+  keepVoiceWarm(settings.storyLanguage);
   // A vegetarian is never told about a place that serves meat.
   const stories = state.stories.filter(item => fitsDiet(item, settings.diet));
 
@@ -218,16 +231,19 @@ export function exploreStep(position: Position, gpsHeadingDeg: number | null | u
       return;
     }
     const ahead = findAhead(stories, state.triggeredIds, position, headingDeg);
+    lastTellableCount = ahead.tellable.length;
     next = chooseNext(ahead.tellable, choice);
     upcoming = ahead.upcoming;
   }
 
   // Stories that are right beside the listener can follow each other sooner.
-  const gapMs = closeBy
+  let gapMs = closeBy
     ? Math.min(WALK_GAP_MS, currentGapMs())
     : atDestination
       ? Math.min(DESTINATION_GAP_MS, currentGapMs())
       : currentGapMs();
+  // A road story fills a long silence only.
+  if (next && isRoad(next.story)) gapMs = Math.max(gapMs, ROAD_QUIET_MS);
 
   try {
     // The story is picked only at the moment it can play, so it is always

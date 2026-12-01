@@ -29,7 +29,20 @@ export const PLACES: Place[] = [
   { id: 'haridwar', name: 'Haridwar', lng: 78.1642, lat: 29.9457, radiusMeters: 6000 },
   { id: 'rishikesh', name: 'Rishikesh', lng: 78.2676, lat: 30.0869, radiusMeters: 6000 },
   { id: 'nainital', name: 'Nainital', lng: 79.4542, lat: 29.3919, radiusMeters: 6000 },
+  { id: 'muzaffarnagar', name: 'Muzaffarnagar', lng: 77.7085, lat: 29.4727, radiusMeters: 6000 },
+  { id: 'roorkee', name: 'Roorkee', lng: 77.888, lat: 29.8543, radiusMeters: 6000 },
+  { id: 'moradabad', name: 'Moradabad', lng: 78.7733, lat: 28.8386, radiusMeters: 6000 },
+  { id: 'rampur', name: 'Rampur', lng: 79.0325, lat: 28.8052, radiusMeters: 5000 },
+  { id: 'kashipur', name: 'Kashipur', lng: 78.9619, lat: 29.2104, radiusMeters: 8000 },
+  { id: 'haldwani', name: 'Haldwani', lng: 79.513, lat: 29.2183, radiusMeters: 6000 },
+  { id: 'modinagar', name: 'Modinagar', lng: 77.5833, lat: 28.8333, radiusMeters: 5000 },
+  { id: 'kurukshetra', name: 'Kurukshetra', lng: 76.8783, lat: 29.9695, radiusMeters: 7000 },
+  { id: 'vrindavan', name: 'Vrindavan', lng: 77.7006, lat: 27.5806, radiusMeters: 5000 },
+  { id: 'jaipur', name: 'Jaipur', lng: 75.7873, lat: 26.9124, radiusMeters: 14000 },
+  { id: 'alwar', name: 'Alwar', lng: 76.6, lat: 27.5666, radiusMeters: 8000 },
 ];
+
+PLACES.sort((a, b) => a.name.localeCompare(b.name));
 
 export function findPlace(id: string | null | undefined): Place | null {
   return PLACES.find(place => place.id === id) ?? null;

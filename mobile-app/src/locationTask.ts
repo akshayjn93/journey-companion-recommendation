@@ -3,11 +3,15 @@ import { Platform } from 'react-native';
 import * as TaskManager from 'expo-task-manager';
 import { haversineMeters } from './geo';
 import { exploreStep, resetExplore } from './explore';
+import { keepVoiceWarm } from './narration';
+import { getSettings } from './settings';
 import { playNext, queueStory, resetPlayback, type Position } from './playback';
 import { markStep, recordError } from './diagnostics';
 import { getState, hydrate, setState } from './store';
 import { loadSettings } from './settings';
 import { loadVoiceSettings } from './voice';
+import { lastExploreInfo } from './explore';
+import { logPlay } from './playLog';
 
 export const LOCATION_TASK_NAME = 'journey-companion-location-task';
 
@@ -34,6 +38,31 @@ TaskManager.defineTask(LOCATION_TASK_NAME, async ({ data, error }) => {
 });
 
 let firstFixMarked = false;
+
+/** Saves where the phone is every couple of minutes, so a silent stretch can be explained later. */
+const TRACK_EVERY_MS = 2 * 60 * 1000;
+let lastTrackAt = 0;
+
+function trackPosition(position: Position, headingDeg: number | null | undefined, mode: string) {
+  const now = Date.now();
+  if (now - lastTrackAt < TRACK_EVERY_MS) return;
+  lastTrackAt = now;
+  const info = mode === 'explore' ? lastExploreInfo() : { tellable: undefined, heading: null };
+  logPlay({
+    event: 'position',
+    journeyId: getState().journeyId,
+    lng: Math.round(position.lng * 10000) / 10000,
+    lat: Math.round(position.lat * 10000) / 10000,
+    speedKmh: position.speedKmh,
+    accuracyMeters: position.accuracyMeters,
+    headingDegrees:
+      typeof (info.heading ?? headingDeg) === 'number'
+        ? Math.round((info.heading ?? headingDeg) as number)
+        : undefined,
+    tellableNow: info.tellable,
+    note: mode,
+  });
+}
 
 // Set when we fall back to tracking only while the app is open (see
 // startDriving), so stopDriving knows to tear it down.
@@ -66,8 +95,12 @@ async function handleFix(latest: Location.LocationObject) {
   // No route: pick stories from location and heading.
   if (mode === 'explore') {
     exploreStep(position, latest.coords.heading);
+    trackPosition(position, latest.coords.heading, mode);
     return;
   }
+
+  keepVoiceWarm(getSettings().storyLanguage);
+  trackPosition(position, latest.coords.heading, mode);
 
   // Stories still waiting to reach their trigger point.
   const untriggered = stories.filter(
@@ -155,6 +188,8 @@ export async function startDriving(): Promise<{ ok: boolean; message: string }> 
       },
     });
     await markStep('Tracking started, waiting for first GPS fix');
+    lastTrackAt = 0;
+    logPlay({ event: 'drive_started', journeyId: getState().journeyId });
     setState({
       isDriving: true,
       driveStartedAt: new Date().toISOString(),
@@ -177,6 +212,8 @@ export async function startDriving(): Promise<{ ok: boolean; message: string }> 
   );
 
   await markStep('Tracking started (app open only), waiting for first GPS fix');
+  lastTrackAt = 0;
+  logPlay({ event: 'drive_started', journeyId: getState().journeyId, note: 'app open only' });
   setState({
     isDriving: true,
     driveStartedAt: new Date().toISOString(),
@@ -207,6 +244,7 @@ export async function stopDriving(): Promise<void> {
     foregroundSubscription.remove();
     foregroundSubscription = null;
   }
+  logPlay({ event: 'drive_stopped', journeyId: getState().journeyId });
   resetPlayback();
   resetExplore();
   setState({ isDriving: false, statusMessage: 'Drive ended.' });
