@@ -38,6 +38,8 @@ export const PLACES: Place[] = [
   { id: 'modinagar', name: 'Modinagar', lng: 77.5833, lat: 28.8333, radiusMeters: 5000 },
   { id: 'kurukshetra', name: 'Kurukshetra', lng: 76.8783, lat: 29.9695, radiusMeters: 7000 },
   { id: 'vrindavan', name: 'Vrindavan', lng: 77.7006, lat: 27.5806, radiusMeters: 5000 },
+  { id: 'jaipur', name: 'Jaipur', lng: 75.7873, lat: 26.9124, radiusMeters: 14000 },
+  { id: 'alwar', name: 'Alwar', lng: 76.6, lat: 27.5666, radiusMeters: 8000 },
 ];
 
 PLACES.sort((a, b) => a.name.localeCompare(b.name));

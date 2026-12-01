@@ -1,0 +1,2044 @@
+[
+  {
+    "category": "history",
+    "tags": [
+      "manesar",
+      "nsg",
+      "black-cats",
+      "area"
+    ],
+    "location": {
+      "lng": 76.9585,
+      "lat": 28.3385
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for National Security Guard, Manesar",
+    "confidence": 0.88,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/National_Security_Guard",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Black Cats Are Based in Manesar",
+        "shortDescription": "Manesar is the operations base of the National Security Guard, the commando force called the Black Cats. The force was raised in 1984.",
+        "longDescription": "Near Manesar is the main operations base of the National Security Guard, the commandos people call the Black Cats. The force was raised on 16 October 1984. The NSG academy is here, where selection and three months of basic training take place. The base also holds the National Bomb Data Centre. Army generals on loan to the force oversee operations and training from this base.",
+        "narrationHint": "Told as the highway passes Manesar. Keep the tone calm and factual."
+      },
+      "hi": {
+        "title": "मानेसर में है ब्लैक कैट्स का ठिकाना",
+        "shortDescription": "मानेसर राष्ट्रीय सुरक्षा गार्ड का ऑपरेशन अड्डा है। इस कमांडो फ़ोर्स को ब्लैक कैट्स कहा जाता है। इसे 1984 में बनाया गया था।",
+        "longDescription": "मानेसर के पास राष्ट्रीय सुरक्षा गार्ड का मुख्य ऑपरेशन अड्डा है। इसके कमांडो को लोग ब्लैक कैट्स कहते हैं। इस फ़ोर्स को 16 अक्टूबर 1984 को बनाया गया था। यहीं एनएसजी की अकादमी है, जहाँ जवानों का चयन होता है और तीन महीने की बुनियादी ट्रेनिंग दी जाती है। यहाँ राष्ट्रीय बम डेटा केंद्र भी है। सेना से आए जनरल यहीं से ऑपरेशन और ट्रेनिंग देखते हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "NSG was formed on 16 October 1984 after Operation Blue Star; the NSG Act 1986 formalised it.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/National_Security_Guard"
+      },
+      {
+        "fact": "Manesar is the operational headquarters; it hosts the NSG Academy with selection and three months of basic training, and the National Bomb Data Centre.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/National_Security_Guard"
+      },
+      {
+        "fact": "Army major generals on deputation oversee operations and training from Manesar.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/National_Security_Guard"
+      },
+      {
+        "fact": "NSG celebrated its Raising Day at the NSG garrison, Manesar, in October 2025.",
+        "sourceUrl": "https://theprint.in/india/counter-terror-force-nsg-celebrates-raising-day/2764026"
+      }
+    ],
+    "note": "Base is a few km east of National Highway 48, so tagged area to be told from 5 km. Origin of the nickname Black Cats is not explained by the source, so the story does not explain it. Newest source October 2025.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "industry",
+    "tags": [
+      "manesar",
+      "maruti-suzuki",
+      "imt-manesar",
+      "area"
+    ],
+    "location": {
+      "lng": 76.8915,
+      "lat": 28.3682
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Maruti Suzuki India, Sector 3A, Manesar",
+    "confidence": 0.87,
+    "sourceName": "Maruti Suzuki India press release",
+    "sourceUrl": "https://www.marutisuzuki.com/corporate/media/press-releases/2014/september/maruti-suzukis-manesar-facility-crosses-25-lakh-production-milestone",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Manesar Was a Village Before the Car Plants",
+        "shortDescription": "Manesar was a village of about 1,000 homes before an industrial township grew here. Maruti Suzuki's first line here started in February 2007.",
+        "longDescription": "Until the late 1990s, Manesar was a village of about 1,000 homes on this highway. Then came an industrial township. Maruti Suzuki started its first Manesar line in February 2007. By 2014 there were three plants here, able to build 800,000 cars a year. In September 2014 the 2.5 millionth car from Manesar rolled out, a grey Swift.",
+        "narrationHint": "Say it as a before and after picture of the highway."
+      },
+      "hi": {
+        "title": "मानेसर कार कारख़ानों से पहले एक गाँव था",
+        "shortDescription": "मानेसर में औद्योगिक टाउनशिप बनने से पहले करीब 1,000 घरों का गाँव था। मारुति सुज़ुकी की पहली लाइन यहाँ फ़रवरी 2007 में शुरू हुई।",
+        "longDescription": "90 के दशक के आख़िर तक मानेसर इसी हाईवे पर करीब 1,000 घरों का एक गाँव था। फिर यहाँ औद्योगिक टाउनशिप बनी। मारुति सुज़ुकी ने अपनी पहली लाइन फ़रवरी 2007 में शुरू की। 2014 तक यहाँ तीन प्लांट थे, जो साल में 8 लाख कारें बना सकते थे। सितंबर 2014 में मानेसर से 25 लाखवीं कार निकली, एक ग्रे स्विफ़्ट।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Before the late 1990s Manesar was a village of about 1,000 dwellings on the Delhi-Jaipur highway; land acquisition for IMT Manesar began in 1994-95.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Manesar"
+      },
+      {
+        "fact": "Maruti's A Line at Manesar was commissioned in February 2007; capacity 800,000 a year across three plants (September 2014).",
+        "sourceUrl": "https://www.marutisuzuki.com/corporate/media/press-releases/2014/september/maruti-suzukis-manesar-facility-crosses-25-lakh-production-milestone"
+      },
+      {
+        "fact": "The 2.5 million (25 lakh) vehicle from Manesar, a grey Swift ZXi, came in 7 years and 8 months.",
+        "sourceUrl": "https://www.marutisuzuki.com/corporate/media/press-releases/2014/september/maruti-suzukis-manesar-facility-crosses-25-lakh-production-milestone"
+      }
+    ],
+    "note": "Plant is about 4 km off the highway, tagged area. Newest source is September 2014 (Maruti press release); capacity figures are from then.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "masani-barrage",
+      "sahibi-river",
+      "rewari",
+      "dharuhera",
+      "area"
+    ],
+    "location": {
+      "lng": 76.7449,
+      "lat": 28.1992
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Masani Barrage",
+    "confidence": 0.85,
+    "sourceName": "Down To Earth",
+    "sourceUrl": "https://www.downtoearth.org.in/blog/pollution/sahibi-nadi-how-a-river-was-killed-74254",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Barrage Built for a River That Dried Up",
+        "shortDescription": "Masani barrage near Rewari was built after the Sahibi river flooded in 1977. Today very little water reaches it.",
+        "longDescription": "Off the highway near Dharuhera is Masani barrage. It was built after the Sahibi river flooded in 1977, a flood that reached as far as Janakpuri in Delhi. The Sahibi starts in the Aravalli hills of Rajasthan. Dams upstream now hold much of its monsoon water. Haryana's own irrigation department says the basin behind the barrage has stayed dry since the late 1980s.",
+        "narrationHint": "Point out the contrast between the big flood and the dry basin."
+      },
+      "hi": {
+        "title": "उस नदी के लिए बना बैराज, जो सूख गई",
+        "shortDescription": "रेवाड़ी के पास मासनी बैराज 1977 में साहिबी नदी की बाढ़ के बाद बना था। आज यहाँ बहुत कम पानी पहुँचता है।",
+        "longDescription": "धारूहेड़ा के पास हाईवे से हटकर मासनी बैराज है। यह साहिबी नदी की 1977 की बाढ़ के बाद बना, जिसकी मार दिल्ली के जनकपुरी तक पहुँची थी। साहिबी राजस्थान की अरावली पहाड़ियों से निकलती है। ऊपर बने बाँध अब इसका ज़्यादातर बरसाती पानी रोक लेते हैं। हरियाणा का सिंचाई विभाग ख़ुद कहता है कि बैराज के पीछे का बेसिन 80 के दशक के आख़िर से सूखा पड़ा है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Masani barrage was built after the 1977 flood on the Delhi-Jaipur highway near Masani village, Rewari; monsoon overflow now rarely reaches it.",
+        "sourceUrl": "https://www.downtoearth.org.in/blog/pollution/sahibi-nadi-how-a-river-was-killed-74254"
+      },
+      {
+        "fact": "The Sahibi rises in the Saiwar hills of the Aravalli range in Rajasthan.",
+        "sourceUrl": "https://www.downtoearth.org.in/blog/pollution/sahibi-nadi-how-a-river-was-killed-74254"
+      },
+      {
+        "fact": "The 1977 flood affected far places including Janakpuri in Delhi.",
+        "sourceUrl": "https://www.downtoearth.org.in/blog/pollution/sahibi-nadi-how-a-river-was-killed-74254"
+      },
+      {
+        "fact": "Haryana irrigation department report says the Masani barrage basin has remained dry since the late 1980s.",
+        "sourceUrl": "https://www.greentribunal.gov.in/sites/default/files/news_updates/REPORT BY IRRIGATION AND WATER RESOURCES DEPT, HARYANA IN OA 627 of 2022 (PRAKASH YADAV VS. STATE OF HARYANA & ORS. ).pdf"
+      },
+      {
+        "fact": "The Sahibi flooded in 1977 and Masani barrage was built in response.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sahibi_River"
+      }
+    ],
+    "note": "About 3.5 km west of the highway, tagged area. The Haryana irrigation claim came from a search summary of a National Green Tribunal filing and was not opened in full; construction dates conflict between sources so none are given. Newest source November 2020 (Down To Earth).",
+    "interestingness": 8.0
+  },
+  {
+    "category": "industry",
+    "tags": [
+      "dharuhera",
+      "hero-motocorp",
+      "motorcycles",
+      "area"
+    ],
+    "location": {
+      "lng": 76.7953,
+      "lat": 28.2055
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Dharuhera town centre; the plant is on the edge of the town",
+    "confidence": 0.85,
+    "sourceName": "Honda Global",
+    "sourceUrl": "https://global.honda/en/about/history-digest/75years-history/chapter2/section5_2/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Dharuhera Is Where Hero Honda Began Making Bikes",
+        "shortDescription": "Hero Honda built a new plant in the Dharuhera area and began making the CD 100 motorcycle in 1985.",
+        "longDescription": "The town ahead is Dharuhera. In 1985, the Hero Honda company began making the CD 100 motorcycle at a new plant in this area. Nine years later, in 1994, it had built its first million motorcycles. The company is now called Hero MotoCorp. The CD 100 was developed together with Honda.",
+        "narrationHint": "Plain and quick."
+      },
+      "hi": {
+        "title": "धारूहेड़ा, जहाँ हीरो होंडा ने बाइक बनाना शुरू किया",
+        "shortDescription": "हीरो होंडा ने धारूहेड़ा इलाक़े में नया प्लांट बनाया और 1985 में सीडी 100 मोटरसाइकिल बनाना शुरू किया।",
+        "longDescription": "आगे धारूहेड़ा कस्बा है। 1985 में हीरो होंडा कंपनी ने इस इलाक़े में बने नए प्लांट में सीडी 100 मोटरसाइकिल बनाना शुरू किया। नौ साल बाद, 1994 में, कंपनी पहली 10 लाख मोटरसाइकिलें बना चुकी थी। अब यह कंपनी हीरो मोटोकॉर्प कहलाती है। सीडी 100 को होंडा के साथ मिलकर बनाया गया था।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Hero Honda Motors built a new plant in the Dharuhera area and began production of the CD100 in 1985.",
+        "sourceUrl": "https://global.honda/en/about/history-digest/75years-history/chapter2/section5_2/"
+      },
+      {
+        "fact": "Hero produced its first million motorcycles in 1994, nine years after setting up in Dharuhera, Haryana.",
+        "sourceUrl": "https://autocarindia.com/auto-blogs/hero-motocorp-turns-100-million-strong-419730"
+      },
+      {
+        "fact": "Dharuhera gained prominence after Hero Honda started production of motorcycles there.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dharuhera"
+      }
+    ],
+    "note": "Coordinates are the town centre, not the plant. The line on joint development with Honda comes from an Autocar India photo caption. Newest source January 2021 (Autocar India).",
+    "interestingness": 8.0
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "rewari",
+      "steam-locomotive",
+      "railway-museum",
+      "area"
+    ],
+    "location": {
+      "lng": 76.612,
+      "lat": 28.2085
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Rewari Railway Heritage Museum",
+    "confidence": 0.9,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Rewari Still Keeps Steam Engines in Working Order",
+        "shortDescription": "Rewari has a steam engine shed built in 1893, about 400 metres from the railway station. The district lists it as a place to visit.",
+        "longDescription": "In Rewari city, about 400 metres from the railway station, stands a steam engine shed built in 1893. The district lists it as a place for visitors to see. The Fairy Queen, built in 1855, is kept here. It is counted among the oldest steam engines in the world that can still run. Look for the shed if you stop in Rewari.",
+        "narrationHint": "Say the film names plainly. The Fairy Queen claim is a description, not an official ranking."
+      },
+      "hi": {
+        "title": "रेवाड़ी में आज भी चलते हैं भाप के इंजन",
+        "shortDescription": "रेवाड़ी में रेलवे स्टेशन से लगभग 400 मीटर दूर 1893 में बना भाप इंजन का शेड है। ज़िला इसे घूमने की जगह के तौर पर बताता है।",
+        "longDescription": "रेवाड़ी शहर में रेलवे स्टेशन से लगभग 400 मीटर दूर भाप इंजन का एक शेड है, जो 1893 में बना था। ज़िला इसे देखने लायक जगह बताता है। 1855 में बना फ़ेयरी क्वीन इंजन यहीं रखा है। उसे दुनिया के सबसे पुराने उन भाप इंजनों में गिना जाता है जो आज भी चल सकते हैं। रेवाड़ी में रुकें तो इस शेड को देख लीजिए।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "The shed was built in 1893 and was the only locomotive shed in North India for many years.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum"
+      },
+      {
+        "fact": "The museum is about 400 m north of Rewari railway station entrance.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum"
+      },
+      {
+        "fact": "Steam traction on metre gauge ended in January 1994 and the shed was neglected; it was revived in 2002.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum"
+      },
+      {
+        "fact": "Locomotive Akbar appeared in Gadar: Ek Prem Katha and other films; Shahanshah is rented for shoots.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum"
+      },
+      {
+        "fact": "Fairy Queen, built 1855, is described as the world's oldest still-functional steam locomotive.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari_Railway_Heritage_Museum"
+      },
+      {
+        "fact": "Second source: Rewari district administration (rewari.gov.in), Loco Shed page; also Google Arts & Culture Rewari Steam Locomotive Shed asset and Fairy Queen page",
+        "sourceUrl": "https://rewari.gov.in/tourist-place/loco-shed/"
+      }
+    ],
+    "note": "Museum is about 6 km from the highway, tagged area. Sources differ on the museum opening date (2002 or 2010) so no year is given for it. Wikipedia and a search summary of Indian Railways and Business Standard pages; the Business Standard page was blocked, so the main source is Wikipedia. Newest source is recent Wikipedia text. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "history",
+    "tags": [
+      "rewari",
+      "hemu",
+      "haveli",
+      "qutubpur",
+      "area"
+    ],
+    "location": {
+      "lng": 76.6005,
+      "lat": 28.1973
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Qutubpur, Rewari (UPHC Qutubpur); the haveli itself was not found",
+    "confidence": 0.82,
+    "sourceName": "The Tribune",
+    "sourceUrl": "https://www.tribuneindia.com/news/archive/haryanatribune/king-hemus-haveli-set-to-get-a-facelift-788283",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Haveli of the Trader Who Became a King",
+        "shortDescription": "Rewari has an old haveli linked to Hemu, a saltpetre trader raised here who took the title Vikramaditya in Delhi in 1556.",
+        "longDescription": "In Qutubpur, part of Rewari, stands a very old haveli that people call Hemu's haveli. Hemu was a saltpetre trader raised in Rewari. In October 1556 he won at Tughlaqabad near Delhi and took the title Vikramaditya. Less than a month later, he lost the Second Battle of Panipat. The haveli has been in poor shape for years, and the heritage group INTACH has been working to renovate it.",
+        "narrationHint": "Say it as a rise and fall story."
+      },
+      "hi": {
+        "title": "उस व्यापारी की हवेली, जो राजा बना",
+        "shortDescription": "रेवाड़ी में एक पुरानी हवेली है, जिसे हेमू से जोड़ा जाता है। हेमू यहीं पले-बढ़े थे और 1556 में दिल्ली में विक्रमादित्य की उपाधि ली।",
+        "longDescription": "रेवाड़ी के कुतुबपुर इलाक़े में एक बहुत पुरानी हवेली है, जिसे लोग हेमू की हवेली कहते हैं। हेमू शोरे के व्यापारी थे और रेवाड़ी में पले-बढ़े। अक्टूबर 1556 में उन्होंने दिल्ली के पास तुग़लक़ाबाद में जीत हासिल की और विक्रमादित्य की उपाधि ली। एक महीने से कम समय बाद वे पानीपत की दूसरी लड़ाई हार गए। हवेली कई साल से खस्ता हालत में है, और इंटैक संस्था इसे सँवारने का काम करती रही है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Hemu's haveli is in Qutabpur village, Rewari district; it has been dilapidated for decades and INTACH is renovating it.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/haryanatribune/king-hemus-haveli-set-to-get-a-facelift-788283"
+      },
+      {
+        "fact": "Hemu was born in Machari, Alwar, raised in Rewari, worked as a saltpetre trader.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hemu"
+      },
+      {
+        "fact": "After victory at Tughlaqabad on 7 October 1556 he took the title Vikramaditya; he lost the Second Battle of Panipat on 5 November 1556.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hemu"
+      },
+      {
+        "fact": "His haveli still stands in the Qutubpur area of Rewari.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari"
+      }
+    ],
+    "note": "Haveli position is approximate: pinned at Qutubpur, Rewari. The Tribune article is from June 2019 and its renovation status may have changed; the story says only that INTACH has been working on it. The Tribune claim that the haveli is over 1,000 years old is left out.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "rewari",
+      "rezang-la",
+      "13-kumaon",
+      "ahirwal",
+      "area"
+    ],
+    "location": {
+      "lng": 76.6109,
+      "lat": 28.2025
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Rewari Junction station; Rezang La Park location not found",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rezang_La",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Rewari Sent the Men Who Held Rezang La",
+        "shortDescription": "Charlie Company of 13 Kumaon, made up mostly of men from the Rewari region, fought at Rezang La in 1962. Rewari has a memorial to them.",
+        "longDescription": "Rewari has a memorial to a battle fought far away. On 18 November 1962, Charlie Company of 13 Kumaon held Rezang La in Ladakh. Its men came almost entirely from this Rewari region. Of about 120 soldiers, 114 died. Major Shaitan Singh, who led them, received the Param Vir Chakra. A memorial stands in Rezang La Park in Rewari city.",
+        "narrationHint": "Slow down on the numbers. Respectful tone."
+      },
+      "hi": {
+        "title": "रेवाड़ी के जवान, जिन्होंने रेज़ांग ला संभाला",
+        "shortDescription": "13 कुमाऊँ की चार्ली कंपनी में ज़्यादातर जवान रेवाड़ी इलाक़े के थे। उन्होंने 1962 में रेज़ांग ला पर लड़ाई लड़ी। रेवाड़ी में उनका स्मारक है।",
+        "longDescription": "रेवाड़ी में एक ऐसी लड़ाई का स्मारक है जो बहुत दूर लड़ी गई। 18 नवंबर 1962 को 13 कुमाऊँ की चार्ली कंपनी ने लद्दाख में रेज़ांग ला को संभाला। इसके जवान लगभग पूरी तरह इसी रेवाड़ी इलाक़े से थे। करीब 120 जवानों में से 114 शहीद हुए। उनका नेतृत्व करने वाले मेजर शैतान सिंह को परमवीर चक्र मिला। रेवाड़ी शहर के रेज़ांग ला पार्क में उनका स्मारक है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "C Company of 13 Kumaon, composed almost entirely of men from the Rewari region, made its last stand at Rezang La; 114 of 120 died; Major Shaitan Singh received the Param Vir Chakra.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari"
+      },
+      {
+        "fact": "Plaque date 18 November 1962; the article says 114 of 120 lost their lives; the company is described as all-Ahir.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rezang_La"
+      },
+      {
+        "fact": "Rezangla Shaurya Samiti built a memorial inside Rezang La Park near Dharuhera Chowk in Rewari city, after General Thimayya wished for one in Haryana.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rezang_La"
+      },
+      {
+        "fact": "Tribune: Rezang La battle date 18 November 1962, C Company 13 Kumaon, Major Shaitan Singh Param Vir Chakra (112 deployed, 14 survived in that account).",
+        "sourceUrl": "https://tribuneindia.com/news/saga-of-last-man-last-round-at-rezang-la"
+      }
+    ],
+    "note": "Pinned at Rewari station (approximate) because the exact spot of Rezang La Park could not be found. Sources differ on numbers: Wikipedia says 114 of 120 died, Tribune says 112 deployed and 14 survived; the story says about 120 and 114. Chinese casualty claims were left out because they are disputed.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "rewari",
+      "rao-tula-ram",
+      "1857",
+      "area"
+    ],
+    "location": {
+      "lng": 76.6109,
+      "lat": 28.2025
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Rewari Junction station; Rampura suburb not found",
+    "confidence": 0.8,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rao_Tula_Ram",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Rewari's Rao Tula Ram Fought the British in 1857",
+        "shortDescription": "Rao Tula Ram and Rao Gopal Dev led the 1857 revolt in the Rewari area. They were beaten at Nasibpur on 16 November 1857.",
+        "longDescription": "Rao Tula Ram was a leader of the 1857 revolt in the Rewari area. With Rao Gopal Dev and a few hundred followers, he took over the tehsil in Rewari from the British. On 16 November 1857, their forces fought the British at Nasibpur and were beaten. Every year, people visit the Nasibpur memorial to remember the battle.",
+        "narrationHint": "Say it as a local hero story. Sources differ on details."
+      },
+      "hi": {
+        "title": "रेवाड़ी के राव तुलाराम, जिन्होंने 1857 में अंग्रेज़ों से लड़ाई लड़ी",
+        "shortDescription": "राव तुला राम और राव गोपाल देव ने 1857 में रेवाड़ी इलाक़े में बग़ावत की अगुवाई की। 16 नवंबर 1857 को नसीबपुर में वे हार गए।",
+        "longDescription": "राव तुला राम 1857 की बग़ावत में रेवाड़ी इलाक़े के एक बड़े नेता थे। राव गोपाल देव और कुछ सौ साथियों के साथ उन्होंने रेवाड़ी की तहसील अंग्रेज़ों से अपने हाथ में ले ली। 16 नवंबर 1857 को नसीबपुर में उनकी फ़ौज अंग्रेज़ों से लड़ी और हार गई। हर साल लोग नसीबपुर के स्मारक पर जाकर उस लड़ाई को याद करते हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Born in Rampura suburb of Rewari around 9 December 1825.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rao_Tula_Ram"
+      },
+      {
+        "fact": "On 17 May 1857 he and cousin Rao Gopal Dev occupied Rewari and raised about 5,000 soldiers.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rao_Tula_Ram"
+      },
+      {
+        "fact": "Battle of Narnaul (Nasibpur) was fought on 16 November 1857 and his forces were defeated.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rao_Tula_Ram"
+      },
+      {
+        "fact": "He died on 23 September 1863 in Kabul; a two-day martyrs' fair is held each September at Rampura.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rao_Tula_Ram"
+      },
+      {
+        "fact": "Second source: The Tribune (Haryana page, Nasibpur battle article, Rewari dateline); also Tribune 'Haryana Tribune' 1857 article tribuneindia.com/news/archive/haryana-tribune/1857-uprising-sparked-at-ambala-engulfed-entire-state-587901",
+        "sourceUrl": "https://www.tribuneindia.com/2007/20071204/haryana.htm"
+      }
+    ],
+    "note": "Pinned at Rewari station (approximate). Wikipedia text on 1857 has some verification flags and his age at death is given as 37 and 38 in different places; the story avoids age. A Tribune search result says a memorial exists at Nasibpur, which is near Narnaul, not on this road. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "culture",
+    "tags": [
+      "rewari",
+      "legend",
+      "balarama",
+      "area"
+    ],
+    "location": {
+      "lng": 76.6109,
+      "lat": 28.2025
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Rewari Junction station (town centre)",
+    "confidence": 0.78,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Rewari",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "Rewari Is Named for a Princess Who Married Balarama",
+        "shortDescription": "A legend says Rewari is named after Rewati, daughter of a king called Rewat, who married Balarama, Krishna's elder brother.",
+        "longDescription": "The city of Rewari has a legend about its name. Tradition says a king called Rewat had a daughter named Rewati. He called her Rewa and founded a village, Rewa Wadi, for her. When she married Balarama, Krishna's elder brother, the village was given to her. Over time Rewa Wadi became Rewari. This is a tradition from the age of the Mahabharata, not recorded history.",
+        "narrationHint": "Tell it as a legend, in a storytelling voice."
+      },
+      "hi": {
+        "title": "रेवाड़ी का नाम एक राजकुमारी से पड़ा, जिसने बलराम से शादी की",
+        "shortDescription": "एक कथा के अनुसार रेवाड़ी का नाम राजा रेवत की बेटी रेवती के नाम पर पड़ा, जिसकी शादी कृष्ण के बड़े भाई बलराम से हुई।",
+        "longDescription": "रेवाड़ी शहर के नाम की एक पुरानी कथा है। परंपरा के अनुसार राजा रेवत की एक बेटी थी, रेवती। वे उसे रेवा कहकर बुलाते थे और उसके लिए उन्होंने एक गाँव बसाया, रेवा वाड़ी। जब रेवती की शादी कृष्ण के बड़े भाई बलराम से हुई, तो वह गाँव उसे दे दिया गया। समय के साथ रेवा वाड़ी बदलकर रेवाड़ी हो गया। यह महाभारत के ज़माने की परंपरा है, दर्ज इतिहास नहीं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Legend: King Rewat's daughter Rewati, called Rewa; he founded Rewa Wadi; she married Balarama and the village was given to her; the name became Rewari.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rewari"
+      },
+      {
+        "fact": "Second source: Rewari district administration (rewari.gov.in), History page",
+        "sourceUrl": "https://rewari.gov.in/history/"
+      }
+    ],
+    "note": "Pure legend and marked so. Only Wikipedia backs it, so confidence is lower. Pinned at Rewari station (town centre). Second-source check 2026-12-01: CONFIRMED; unconfirmed claims removed or softened.",
+    "interestingness": 7.8
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "neemrana",
+      "fort",
+      "heritage-hotel",
+      "area"
+    ],
+    "location": {
+      "lng": 76.3884,
+      "lat": 27.9938
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Neemrana Fort-Palace",
+    "confidence": 0.88,
+    "sourceName": "Outlook Traveller",
+    "sourceUrl": "https://site.outlookindia.com/traveller/destinations/quick-guide-neemrana-fort-palace-rajasthan/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Neemrana Fort Was Left Empty in 1947, Then Revived",
+        "shortDescription": "Neemrana Fort-Palace is said to date from 1464. It was abandoned in 1947 and opened as a heritage hotel in 1991.",
+        "longDescription": "On the hill by Neemrana stands a fort said to have been built in 1464 by descendants of the Rajput king Prithviraj Chauhan. The royal family moved out in 1947, and the building began to fall apart. Restoration started in 1986. In 1991 it opened as a heritage hotel. The fort rises in 11 levels up the hillside, with terraces at different heights.",
+        "narrationHint": "Say 'said to' about the 1464 date."
+      },
+      "hi": {
+        "title": "1947 में खाली हुआ नीमराणा क़िला, फिर नई ज़िंदगी मिली",
+        "shortDescription": "माना जाता है कि नीमराणा क़िला-महल 1464 का है। 1947 में यह ख़ाली हो गया और 1991 में हेरिटेज होटल बना।",
+        "longDescription": "नीमराणा की पहाड़ी पर एक क़िला है, जिसे माना जाता है कि 1464 में राजपूत राजा पृथ्वीराज चौहान के वंशजों ने बनवाया था। 1947 में राज परिवार यहाँ से चला गया और इमारत तेज़ी से बिगड़ने लगी। 1986 में मरम्मत शुरू हुई। 1991 में यह हेरिटेज होटल के रूप में खुला। क़िला पहाड़ी पर 11 मंज़िलों में ऊपर चढ़ता है, जिनमें अलग-अलग ऊँचाई पर छतें हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built in 1464 by descendants of Prithviraj Chauhan; family left in 1947; restoration began 1986; opened as hotel 1991; 11 levels on a hillside.",
+        "sourceUrl": "https://site.outlookindia.com/traveller/destinations/quick-guide-neemrana-fort-palace-rajasthan/"
+      },
+      {
+        "fact": "Neemrana is on the Delhi-Jaipur highway, 117 km from New Delhi.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Neemrana"
+      },
+      {
+        "fact": "The fort is dated to the 16th century in Wikipedia's Kotputli-Behror page, flagged citation needed.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kotputli-Behror_district"
+      }
+    ],
+    "note": "Fort is about 2 km west of the highway, tagged area. Sources differ on date and builder (1464 in Outlook Traveller, 16th century in Wikipedia), so the story says 'said to'. Outlook Traveller article is July 2015.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "neemrana",
+      "stepwell",
+      "baori",
+      "area"
+    ],
+    "location": {
+      "lng": 76.3883,
+      "lat": 27.9889
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia coordinates for Neemrana town; the stepwell lies in the town near the fort",
+    "confidence": 0.8,
+    "sourceName": "Outlook Traveller",
+    "sourceUrl": "https://www.outlooktraveller.com/destinations/india/all-about-alwars-ancient-stepwells",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A Stepwell That Looks Like a Fortress in Neemrana",
+        "shortDescription": "Neemrana's stepwell is huge and looks more like a fortress. About 170 steps lead down to the deepest water.",
+        "longDescription": "In Neemrana town is a stepwell that looks more like a fortress. About 170 steps lead down to the deepest water. At ground level there are about 86 pillared openings, and each floor is about 20 feet high. Accounts say local rulers built it in the early 18th century, but nobody agrees on who. It is described as nine storeys deep, and it still holds groundwater.",
+        "narrationHint": "Say the date and builder are not settled."
+      },
+      "hi": {
+        "title": "नीमराणा की बावड़ी, जो क़िले जैसी दिखती है",
+        "shortDescription": "नीमराणा की बावड़ी बहुत बड़ी है और क़िले जैसी लगती है। सबसे गहरे पानी तक करीब 170 सीढ़ियाँ जाती हैं।",
+        "longDescription": "नीमराणा कस्बे में एक बावड़ी है, जो बावड़ी से ज़्यादा क़िले जैसी दिखती है। सबसे गहरे पानी तक करीब 170 सीढ़ियाँ उतरती हैं। ज़मीन के स्तर पर करीब 86 खंभों वाले खुले हिस्से हैं और हर मंज़िल करीब 20 फ़ीट ऊँची है। कहा जाता है कि स्थानीय राजाओं ने इसे 18वीं सदी की शुरुआत में बनवाया, पर किसने बनवाया, इस पर एक राय नहीं है। इसे नौ मंज़िल गहरा बताया जाता है, और इसमें आज भी भूजल जमा रहता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "About 170 steps to the deepest water, about 86 colonnaded openings, about 20 ft per floor; some accounts say commissioned in the early 18th century; builder unclear.",
+        "sourceUrl": "https://www.outlooktraveller.com/destinations/india/all-about-alwars-ancient-stepwells"
+      },
+      {
+        "fact": "Stepwell about 1 km from the fort, descending nine storeys underground; 18th-century.",
+        "sourceUrl": "https://site.outlookindia.com/traveller/destinations/quick-guide-neemrana-fort-palace-rajasthan/"
+      },
+      {
+        "fact": "Official page: nearly 200 steps lead to groundwater in dry seasons; still used to store groundwater.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/neemrana-baori"
+      }
+    ],
+    "note": "Position is approximate (Neemrana town centre) because the stepwell itself was not found on a map source. Sources disagree on date and builder (Wikipedia names Raja Todarmal, an unsupported claim left out) and on steps (170 vs nearly 200). Outlook Traveller updated February 2025.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "manoharpur",
+      "bishangarh",
+      "fort",
+      "shahpura",
+      "area"
+    ],
+    "location": {
+      "lng": 75.8945,
+      "lat": 27.3214
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Alila Fort Bishangarh",
+    "confidence": 0.82,
+    "sourceName": "The Week",
+    "sourceUrl": "https://theweek.com/89276/alila-fort-bishangarh-review-a-heritage-fortress-transformed-into-a-luxury-resort",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A 230-Year-Old Fort Reborn on a Granite Hill",
+        "shortDescription": "Fort Bishangarh, near Manoharpur, is about 230 years old. It opened in 2017 as a hotel with 59 suites.",
+        "longDescription": "On a granite hillock in the Aravalli hills near Manoharpur stands Fort Bishangarh. It is about 230 years old. Rao Rajendra Singh, the ruler of Shahpura, inherited the fort and handed it to a Jaipur architect couple. A ten-year restoration followed, and workers carried material up the hill on donkeys. Since 2017 it has been a hotel with 59 suites.",
+        "narrationHint": "Say 'about 230 years' as given by the source."
+      },
+      "hi": {
+        "title": "ग्रेनाइट की पहाड़ी पर 230 साल पुराना क़िला",
+        "shortDescription": "मनोहरपुर के पास बिशनगढ़ क़िला करीब 230 साल पुराना है। 2017 में यह 59 सुइट वाला होटल बना।",
+        "longDescription": "मनोहरपुर के पास अरावली की पहाड़ियों में ग्रेनाइट की एक पहाड़ी पर बिशनगढ़ क़िला है। यह करीब 230 साल पुराना है। शाहपुरा के शासक राव राजेंद्र सिंह को यह क़िला विरासत में मिला और उन्होंने इसे जयपुर के एक पति-पत्नी आर्किटेक्ट को सौंपा। दस साल की मरम्मत चली, और सामान गधों पर लादकर पहाड़ी पर पहुँचाया गया। 2017 से यह 59 सुइट वाला होटल है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Called a 230-year-old warrior fortress; ten-year restoration; Rao Rajendra Singh, ruler of Shahpura, inherited it; 59 suites; granite hillock; materials carried up on donkeys.",
+        "sourceUrl": "https://theweek.com/89276/alila-fort-bishangarh-review-a-heritage-fortress-transformed-into-a-luxury-resort"
+      },
+      {
+        "fact": "Fort Beshangarh in Manoharpur, built in the 18th century on a single granite hill; five-star hotel since 2017.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Fort_Beshangarh"
+      }
+    ],
+    "note": "About 6 km west of the highway at Manoharpur, tagged area. Builder is not named by the sources. Spelling differs (Bishangarh and Beshangarh). The Week article is October 2017.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "abhaneri",
+      "stepwell",
+      "chand-baori",
+      "bandikui"
+    ],
+    "location": {
+      "lng": 76.6065,
+      "lat": 27.0073
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Chand Baori (27.0073, 76.6065); OpenStreetMap point agrees",
+    "confidence": 0.9,
+    "sourceName": "Outlook Traveller",
+    "sourceUrl": "https://www.outlooktraveller.com/amp/story/destinations/india/architectural-marvel-of-chand-baori-geometry-design-and-highlights-for-visitors",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A stepwell that goes down thirteen floors",
+        "shortDescription": "Chand Baori in Abhaneri is a huge stepwell with about 3,500 steps over 13 levels. It dates from the eighth or ninth century.",
+        "longDescription": "A few kilometres off the road near Bandikui, the village of Abhaneri has a giant stepwell called Chand Baori. Its steps go down thirteen levels, nearly a hundred feet, in the shape of an upside-down pyramid. People count about 3,500 steps in all. Experts date it to the eighth or ninth century. The air at the bottom is said to be several degrees cooler than above.",
+        "narrationHint": "Say clearly that the stepwell is a short detour off the expressway, in Abhaneri village."
+      },
+      "hi": {
+        "title": "तेरह मंज़िल नीचे उतरती बावड़ी",
+        "shortDescription": "अभानेरी की चाँद बावड़ी में 13 मंज़िलों पर क़रीब 3,500 सीढ़ियाँ हैं। यह आठवीं या नौवीं सदी की मानी जाती है।",
+        "longDescription": "बांदीकुई के पास सड़क से कुछ किलोमीटर हटकर अभानेरी गाँव में चाँद बावड़ी नाम की एक विशाल बावड़ी है। इसकी सीढ़ियाँ उल्टे पिरामिड की शक्ल में तेरह मंज़िल, यानी क़रीब सौ फ़ुट नीचे तक जाती हैं। कुल मिलाकर क़रीब 3,500 सीढ़ियाँ गिनी जाती हैं। जानकार इसे आठवीं या नौवीं सदी का मानते हैं। कहा जाता है कि नीचे की हवा ऊपर से कई डिग्री ठंडी रहती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "About 3,500 steps across 13 levels, nearly 100 feet deep, built in the 9th century, attributed to King Chanda of the Nikumbha dynasty; article dated 27 January 2026.",
+        "sourceUrl": "https://www.outlooktraveller.com/amp/story/destinations/india/architectural-marvel-of-chand-baori-geometry-design-and-highlights-for-visitors"
+      },
+      {
+        "fact": "Dated by style to about 800-900 CE, no inscription; named after King Chanda by tradition; inverted pyramid shape; air at the bottom 5-6 degrees C cooler than the surface.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Chand_Baori"
+      },
+      {
+        "fact": "Stepwell built in the 8th-9th century with 13 stories; Down To Earth article dated 29 May 2026.",
+        "sourceUrl": "https://www.downtoearth.org.in/water/chand-baori-a-stepwell-marvel-of-india"
+      },
+      {
+        "fact": "Incredible India lists Chand Baori at Abhaneri, 8th-9th century, about 3,500 steps over 13 stories.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/dausa"
+      }
+    ],
+    "note": "Newest source May 2026. Abhaneri is about 4 km from the expressway near Peechupara Khurd and Bandikui, so the story says it is a detour. The 3,500 step count is a common claim; the Wikipedia page itself is inconsistent on levels. The cooler-air figure is from Wikipedia only, so it is worded as 'said to be'.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "abhaneri",
+      "harshat-mata",
+      "temple",
+      "bandikui"
+    ],
+    "location": {
+      "lng": 76.6053,
+      "lat": 27.0075
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Harshat Mata Temple (27.0075, 76.60528); OpenStreetMap point agrees",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Harshat_Mata_Temple",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A ruined temple whose carvings now sit in Jaipur",
+        "shortDescription": "The Harshat Mata temple beside Chand Baori dates from about 800 CE. Much of its carving was moved to museums in Amber and Jaipur.",
+        "longDescription": "In Abhaneri village, a short way off the expressway near Bandikui, the Harshat Mata temple stands right beside Chand Baori. From its style, experts date it to about the year 800. No inscription survives. Much of its fine carving, including Vishnu and heavenly dancers, was moved to museums in Amber and Jaipur. A Durga idol was stolen in the twentieth century, and Lakshmi is now worshipped here as Harshat Mata.",
+        "narrationHint": "Keep it calm and clear. Mention it is next to the stepwell."
+      },
+      "hi": {
+        "title": "खंडहर मंदिर, जिसकी नक़्क़ाशी अब जयपुर में है",
+        "shortDescription": "चाँद बावड़ी के पास हर्षद माता मंदिर क़रीब 800 ईस्वी का माना जाता है। इसकी बहुत सी नक़्क़ाशी आमेर और जयपुर के संग्रहालयों में रखी गई।",
+        "longDescription": "बांदीकुई के पास एक्सप्रेसवे से थोड़ा हटकर अभानेरी गाँव में हर्षद माता का मंदिर चाँद बावड़ी के ठीक बग़ल में है। बनावट देखकर जानकार इसे क़रीब सन 800 का मानते हैं। कोई शिलालेख नहीं बचा है। इसकी बहुत सी बारीक नक़्क़ाशी, जिसमें विष्णु और अप्सराएँ हैं, आमेर और जयपुर के संग्रहालयों में ले जाई गई। बीसवीं सदी में यहाँ की दुर्गा की मूर्ति चोरी हो गई, और अब यहाँ लक्ष्मी की हर्षद माता के रूप में पूजा होती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Dated by style to c. 800-825 CE (Michael Meister); no inscription; builder unknown.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Harshat_Mata_Temple"
+      },
+      {
+        "fact": "Most sculptures were moved to museums in Amber and Jaipur; surviving carvings include Vishnu, Garuda, Balarama, apsaras and Agni.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Harshat_Mata_Temple"
+      },
+      {
+        "fact": "A Durga idol was stolen in the 20th century; the sanctum now has Lakshmi worshipped as Harshat-Mata; ASI-protected since 1951.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Harshat_Mata_Temple"
+      },
+      {
+        "fact": "Harshat Mata Temple, partly in ruins, lies beside Chand Baori at Abhaneri.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/dausa"
+      }
+    ],
+    "note": "Wikipedia is the main source (it cites art-historian Michael Meister); Incredible India confirms the temple and its ruined state. Other websites say Mahmud of Ghazni damaged it; Wikipedia does not say this, so it is left out. Hindi uses the common spelling Harshad Mata.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "bandikui",
+      "railway",
+      "first-train",
+      "junction"
+    ],
+    "location": {
+      "lng": 76.5667,
+      "lat": 27.04
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Bandikui Junction railway station",
+    "confidence": 0.8,
+    "sourceName": "Patrika",
+    "sourceUrl": "https://www.patrika.com/dausa-news/rajasthan-first-train-ran-at-35-kilometre-per-hour-speed-152-years-ago-20514638",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Rajasthan's first train ran to Bandikui",
+        "shortDescription": "Local reports say the first train in Rajasthan ran from Agra to Bandikui on 20 April 1874. Bandikui became a junction for Delhi, Jaipur and Agra.",
+        "longDescription": "Bandikui is called a railway town, and its junction station is where Rajasthan's train story is said to begin. A Patrika report says the first train in the state ran from Agra to Bandikui on 20 April 1874. Early trains moved at only 35 to 40 kilometres an hour. Today the junction still joins the lines to Delhi, Jaipur and Agra, and a steam engine is being kept near the station for display.",
+        "narrationHint": "Say 'is said to' for the first train claim."
+      },
+      "hi": {
+        "title": "राजस्थान की पहली रेल बांदीकुई तक चली थी",
+        "shortDescription": "स्थानीय रिपोर्टों के अनुसार राजस्थान की पहली रेल 20 अप्रैल 1874 को आगरा से बांदीकुई तक चली थी। बांदीकुई दिल्ली, जयपुर और आगरा का जंक्शन बन गया।",
+        "longDescription": "बांदीकुई को रेल नगरी कहा जाता है, और माना जाता है कि राजस्थान की रेल की कहानी इसी जंक्शन से शुरू हुई। पत्रिका की एक रिपोर्ट के अनुसार प्रदेश की पहली रेल 20 अप्रैल 1874 को आगरा से बांदीकुई तक चली थी। शुरू की गाड़ियाँ सिर्फ़ 35 से 40 किलोमीटर प्रति घंटे की रफ़्तार से चलती थीं। आज भी यह जंक्शन दिल्ली, जयपुर और आगरा की लाइनों को जोड़ता है, और स्टेशन के पास एक भाप इंजन प्रदर्शन के लिए रखा जा रहा है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Service began on 20 April 1874 on the Agra-Bandikui metre-gauge route; early trains ran at 35-40 km/h; Bandikui is a transit point between Delhi, Jaipur and Agra; a steam engine arrived on 24 February 2026 to be displayed outside the station (Patrika, 20 April 2026).",
+        "sourceUrl": "https://www.patrika.com/dausa-news/rajasthan-first-train-ran-at-35-kilometre-per-hour-speed-152-years-ago-20514638"
+      },
+      {
+        "fact": "Patrika (3 July 2023) also says the first train ran from Agra to Bandikui on 20 April 1874.",
+        "sourceUrl": "https://www.patrika.com/dausa-news/rajasthan-assembly-election-2023-special-story-ground-report-jaipur-to-dausa-with-bandikui-and-mahwa-assembly-constituencies-8349219/"
+      },
+      {
+        "fact": "Bandikui is nicknamed Rail Nagari; station opened 1874; junction of the Agra-Jaipur and Delhi-Jaipur lines.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bandikui"
+      }
+    ],
+    "note": "Rests mainly on a Hindi newspaper (Patrika, April 2026, plus a 2023 Patrika piece); Wikipedia repeats the claim but tags it 'citation needed'. The story therefore says 'is said to' and 'a report says'. Newest source April 2026.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "dausa",
+      "kachwaha",
+      "dhundhar",
+      "area"
+    ],
+    "location": {
+      "lng": 76.3375,
+      "lat": 26.8932
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia coordinates for Dausa town centre",
+    "confidence": 0.82,
+    "sourceName": "Incredible India (Ministry of Tourism)",
+    "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/dausa",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Jaipur's royal family began its rule in Dausa",
+        "shortDescription": "Dausa was the first capital of the Dhundhar region. The Kachwaha rulers who started here later moved on to Amber and Jaipur.",
+        "longDescription": "The town of Dausa was the first capital of Dhundhar, the land that later became the kingdom of Jaipur. About a thousand years ago the Kachwaha ruler Sodh Dev and his son Dulha Rai held the town. Dulha Rai later moved the family to Khoh. In time the Kachwahas settled at Amber, and later at Jaipur. So one of India's best-known royal houses began its story here.",
+        "narrationHint": "Tell it as a story of a family moving step by step toward Jaipur."
+      },
+      "hi": {
+        "title": "जयपुर के राजघराने की शुरुआत दौसा से हुई",
+        "shortDescription": "दौसा ढूँढाड़ इलाक़े की पहली राजधानी था। यहाँ से शुरू हुए कछवाहा शासक आगे चलकर आमेर और जयपुर पहुँचे।",
+        "longDescription": "दौसा शहर ढूँढाड़ की पहली राजधानी था, वही इलाक़ा जो आगे चलकर जयपुर रियासत बना। क़रीब एक हज़ार साल पहले कछवाहा राजा सोढ़देव और उनके बेटे दूल्हाराय के पास यह शहर था। दूल्हाराय ने बाद में परिवार को खोह में बसाया। समय के साथ कछवाहा आमेर में बसे, और फिर जयपुर में। इस तरह देश के मशहूर राजघरानों में से एक की कहानी यहीं से शुरू हुई।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Dausa was the first capital of the Dhundhar region; Raja Sodh Dev and his son Dulha Rai founded the kingdom that led to Amber and Jaipur.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/dausa"
+      },
+      {
+        "fact": "Dausa was the first capital of Dhundhar; Kachhwaha Raja Sodh Dev (r. 996-1006); his son Dulha Rai ruled from Dausa for about three decades before moving to Khoh.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Dausa"
+      },
+      {
+        "fact": "Dulha Rai won Dausa from the Badgujars in the 11th century and chose Khoh as his next capital; his son Kokil Deo made Amer the capital.",
+        "sourceUrl": "https://en.wikipedia.com/wiki/Dulha_Rai"
+      }
+    ],
+    "note": "Exact reign dates differ between sources (996-1006 vs 1036 and others), so the story says 'about a thousand years ago'. Name origin of Dausa is also disputed (a Sanskrit phrase for 'beautiful like heaven' vs the Devgiri hill), so it is left out. Dausa town is about 10 km from the expressway; it is on the old Dausa exit route to Jaipur via NH-21. Newest source is a tourism page with no date; Wikipedia 2026.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "ghasera",
+      "fort",
+      "nuh",
+      "surajmal",
+      "bargujar"
+    ],
+    "location": {
+      "lng": 77.0767,
+      "lat": 28.1361
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Ghasera Fort (28 08 10 N, 77 04 36 E)",
+    "confidence": 0.82,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ghasera_Fort",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The ruined fort where Jats beat Rajputs in 1753",
+        "shortDescription": "Ghasera Fort in Nuh district was the scene of a battle in 1753, when Maharaja Surajmal of Bharatpur defeated the Bargujar Rajputs.",
+        "longDescription": "In Ghasera village, on the Nuh to Sohna road, stands a ruined fort with only one of its four gates left. In 1753 Maharaja Surajmal of Bharatpur and his Jat forces won a battle here against the Bargujar Rajputs. Their chief, Bahadur Singh, was killed, and the women of the fort are said to have chosen jauhar. Haryana now protects the fort as a state monument.",
+        "narrationHint": "Serious tone. Say that the exact numbers of the dead differ by account."
+      },
+      "hi": {
+        "title": "वह खंडहर क़िला जहाँ 1753 में जाटों ने राजपूतों को हराया",
+        "shortDescription": "नूंह ज़िले का घासेड़ा क़िला 1753 की एक लड़ाई की जगह है, जब भरतपुर के महाराजा सूरजमल ने बड़गूजर राजपूतों को हराया।",
+        "longDescription": "नूंह से सोहना जाने वाली सड़क पर घासेड़ा गाँव में एक खंडहर क़िला है, जिसके चार दरवाज़ों में से सिर्फ़ एक बचा है। 1753 में भरतपुर के महाराजा सूरजमल और उनकी जाट सेना ने यहाँ बड़गूजर राजपूतों को हराया। उनके सरदार बहादुर सिंह मारे गए, और कहा जाता है कि क़िले की औरतों ने जौहर किया। अब हरियाणा सरकार इस क़िले को राज्य का संरक्षित स्मारक मानती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Ruined fort at Ghasera village, about 14 km from Nuh on the Nuh-Sohna road; state-protected monument; only one of four entrances remains.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ghasera_Fort"
+      },
+      {
+        "fact": "Battle of Ghasera, 1753: Jats of Bharatpur under Maharaja Surajmal defeated the Bargujar Rajputs; Bahadur Singh Bargujar was killed; Rajput women committed jauhar.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ghasera_Fort"
+      },
+      {
+        "fact": "Haryana notified the fort as a state-protected monument in 2018 along with other Nuh sites; Hindustan Times June 2018 said restoration was likely to begin.",
+        "sourceUrl": "https://www.pressreader.com/india/hindustan-times-chandigarh/20180623/281775629885962"
+      }
+    ],
+    "note": "Main source is Wikipedia; casualty numbers conflict between pages, so none are used. The jauhar detail is marked 'said to'. The fort is about 14 km from Nuh and likely within a few km of the expressway between Sohna and Ujina, but I could not pull the road line from OpenStreetMap, so the distance to the expressway is estimated, not measured. Newest source 2018 (HT) plus Wikipedia. Not the same as the Mewat Diwas/Gandhi story at Ghasera.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "bandikui",
+      "jaipur-link",
+      "expressway",
+      "bandikui-jaipur"
+    ],
+    "location": {
+      "lng": 76.5664,
+      "lat": 27.0078
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Peechupara Khurd village near Bandikui, where the expressway meets the Bandikui-Jaipur link (junction itself not pinned)",
+    "confidence": 0.8,
+    "sourceName": "Gulf News",
+    "sourceUrl": "https://gulfnews.com/world/asia/india/delhi-to-jaipur-in-three-hours-trial-run-begins-on-new-expressway-link-1.500184325",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The new road that skips the Dausa jams",
+        "shortDescription": "A 67 kilometre four-lane link from Bandikui to Jaipur joins the Delhi-Mumbai Expressway. It cost 1,368 crore rupees.",
+        "longDescription": "Near Bandikui, a four-lane road leaves the Delhi–Mumbai Expressway and runs straight to Jaipur. It is about 67 kilometres long and cost 1,368 crore rupees. Before it opened, drivers left at Dausa and crawled along the old Jaipur–Agra road through towns and villages. Officials said the new link would bring the Bandikui to Jaipur drive down to about 30 minutes, at up to 120 kilometres an hour.",
+        "narrationHint": "Practical tone. Tell the driver this is the link to Jaipur."
+      },
+      "hi": {
+        "title": "नई सड़क जो दौसा के जाम से बचाती है",
+        "shortDescription": "बांदीकुई से जयपुर तक 67 किलोमीटर लंबा चार लेन का लिंक दिल्ली मुंबई एक्सप्रेसवे से जुड़ता है। इसकी लागत 1,368 करोड़ रुपये रही।",
+        "longDescription": "बांदीकुई के पास चार लेन की एक सड़क दिल्ली मुंबई एक्सप्रेसवे से निकलकर सीधी जयपुर जाती है। यह क़रीब 67 किलोमीटर लंबी है और इस पर 1,368 करोड़ रुपये लगे। इसके खुलने से पहले गाड़ियाँ दौसा पर उतरकर पुरानी जयपुर आगरा सड़क पर कस्बों और गाँवों से रेंगते हुए जाती थीं। अफ़सरों ने कहा कि नए लिंक से बांदीकुई से जयपुर का सफ़र क़रीब 30 मिनट का रह जाएगा, और रफ़्तार 120 किलोमीटर प्रति घंटे तक हो सकती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "66.91 km four-lane access-controlled link from Bandikui to Jaipur; cost Rs 1,368 crore; trial run began 2 July 2025; up to 120 km/h; Bandikui to Jaipur expected in 25-30 minutes (Gulf News, 2 July 2025).",
+        "sourceUrl": "https://gulfnews.com/world/asia/india/delhi-to-jaipur-in-three-hours-trial-run-begins-on-new-expressway-link-1.500184325"
+      },
+      {
+        "fact": "Jaipur-Bandikui Expressway was open as of 27 February 2026 and links Jaipur to the Delhi-Mumbai Expressway.",
+        "sourceUrl": "https://www.gktoday.in/expressway-sections-open-to-traffic-in-rajasthan/"
+      },
+      {
+        "fact": "Before the link, vehicles exited at Dausa (Bandhrej) and continued on NH-21 through several towns and villages; Jaipur-side entry is at Bagrana.",
+        "sourceUrl": "https://www.outlooktraveller.com/News/delhi-to-jaipur-in-3-hours-all-you-need-to-know-about-the-new-expressway-route"
+      }
+    ],
+    "note": "Not a repeat of the 'road built to reach Mumbai' story: this is only about the Jaipur link. Newest source is GKToday, February 2026, page modified November 2026. Coordinates approximate: the link starts at a junction near Bandikui (called NE 4C in Wikipedia) that I could not pin exactly. Newspapers differ on length (65, 67, 69 km); 67 is used. Sources give 25-30 minutes as an expectation, so it is worded as what officials said.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "culture",
+    "tags": [
+      "tauru",
+      "museum",
+      "vehicles",
+      "heritage-transport-museum"
+    ],
+    "location": {
+      "lng": 76.9243,
+      "lat": 28.253
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Coordinates on the Wikipedia page for Heritage Transport Museum, Gurgaon (Taoru)",
+    "confidence": 0.88,
+    "sourceName": "Outlook Traveller",
+    "sourceUrl": "https://www.outlooktraveller.com/experiences/heritage/inside-the-heritage-transport-museum-in-gurugram",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A museum of cars, trains and planes near Tauru",
+        "shortDescription": "The Heritage Transport Museum near Tauru opened in 2013. It shows about 75 restored cars, plus trains, aircraft and carts.",
+        "longDescription": "Look for the Heritage Transport Museum on the road to Tauru. It opened in 2013 and is often called India's largest private museum. Collector Tarun Thakral started it, and he began collecting in 1994. It has about 75 restored cars, including the Reva, described as India's first electric car. There are also scooters, a railway coach, aircraft and bullock carts. It is closed on Mondays.",
+        "narrationHint": "Friendly and curious. Say it is worth a stop with children."
+      },
+      "hi": {
+        "title": "तौरू के पास कारों, रेल और विमानों का संग्रहालय",
+        "shortDescription": "तौरू के पास हेरिटेज ट्रांसपोर्ट म्यूज़ियम 2013 में खुला। यहाँ लगभग 75 पुरानी कारें, रेल, विमान और बैलगाड़ियाँ रखी हैं।",
+        "longDescription": "तौरू जाने वाली सड़क पर हेरिटेज ट्रांसपोर्ट म्यूज़ियम देखिए। यह 2013 में खुला और इसे अक्सर भारत का सबसे बड़ा निजी संग्रहालय कहा जाता है। इसे संग्राहक तरुण थकराल ने शुरू किया, जो 1994 से चीज़ें जमा कर रहे थे। यहाँ लगभग 75 पुरानी कारें हैं, जिनमें रेवा भी है, जिसे भारत की पहली बिजली वाली कार बताया जाता है। स्कूटर, रेल का डिब्बा, विमान और बैलगाड़ियाँ भी हैं। संग्रहालय सोमवार को बंद रहता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Museum opened in 2013; collection began in 1994; founder Tarun Thakral; about 75 restored cars; Reva exhibit; closed Mondays (Outlook Traveller, updated 4 May 2025)",
+        "sourceUrl": "https://www.outlooktraveller.com/experiences/heritage/inside-the-heritage-transport-museum-in-gurugram"
+      },
+      {
+        "fact": "Museum is at Tauru, opened in 2013, described as India's largest private museum; coordinates 28.2530, 76.9243",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Heritage_Transport_Museum,_Gurgaon"
+      },
+      {
+        "fact": "Exhibits include bullock carts, palanquins, a replica train coach, vintage cars and motorcycles; closed on Mondays",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/haryana/gurugram/heritage-transport-museum"
+      }
+    ],
+    "note": "Newest source May 2025. The claim 'largest private museum' comes from Wikipedia and is worded as 'often called'. Reva being India's first electric car is Outlook Traveller's wording. Object counts differ between sources (2,500 to over 5,000), so none is used. The museum is a few kilometres off the Sohna to Tauru road, near Tauru.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "tauru",
+      "tombs",
+      "mewat",
+      "lodhi",
+      "tughlaq"
+    ],
+    "location": {
+      "lng": 76.9506,
+      "lat": 28.2109
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Tauru town; the exact tomb complex could not be found in OpenStreetMap or Wikipedia",
+    "confidence": 0.82,
+    "sourceName": "The Tribune",
+    "sourceUrl": "https://www.tribuneindia.com/news/archive/haryana/archaeology-dept-to-protect-7-tombs-in-mewat-619492",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Seven old tombs stand in Tauru town",
+        "shortDescription": "Tauru has a walled complex of seven tombs from the 14th and 15th centuries, added one after another over time.",
+        "longDescription": "Tauru has a walled complex of seven old tombs from the 14th and 15th centuries. They were not built together. They were added one after another over the years, so you can see Tughlaq, Lodhi and Mughal styles. The largest is said to be the tomb of a Baloch. When the state surveyed them in 2018, some walls had cracks and one canopy had fallen. The state has since announced plans to repair them.",
+        "narrationHint": "Calm and curious. Do not claim names of who is buried."
+      },
+      "hi": {
+        "title": "तौरू में सात पुराने मक़बरे खड़े हैं",
+        "shortDescription": "तौरू में 14वीं और 15वीं सदी के सात मक़बरों का एक घिरा हुआ परिसर है। ये एक के बाद एक बनते गए।",
+        "longDescription": "तौरू में चारदीवारी के अंदर सात पुराने मक़बरों का एक परिसर है। ये 14वीं और 15वीं सदी के हैं। इन्हें एक साथ नहीं बनाया गया। ये बरसों में एक के बाद एक जुड़ते गए, इसलिए तुग़लक़, लोदी और मुग़ल, तीनों शैलियाँ दिखती हैं। सबसे बड़ा मक़बरा एक बलोच का बताया जाता है। 2018 में सर्वे के समय कुछ दीवारों में दरारें थीं और एक छतरी गिर चुकी थी। राज्य सरकार मरम्मत की योजना बता चुकी है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Seven tombs of the 14th to 15th century at Tauru; built one after another; one has cracks and a chhattri has collapsed (The Tribune, updated 13 July 2018)",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/haryana/archaeology-dept-to-protect-7-tombs-in-mewat-619492"
+      },
+      {
+        "fact": "Walled complex of about 3.5 acres with 7 tombs in Tughlaq, Lodhi and Mughal styles; largest belongs to a Baloch; Haryana announced a restoration plan in 2025",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Taoru"
+      }
+    ],
+    "note": "Coordinate is the Tauru town point, so approximate. Style names, the Baloch tomb and the 2025 repair plan come from Wikipedia only; the 14th to 15th century dating and the 2018 condition come from The Tribune. Tribune says the tombs sit in an area linked to Power Grid; exact spot not confirmed. Tauru town is on the Sohna to Nuh road.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "nuh",
+      "nalhar",
+      "shiva",
+      "pandavas",
+      "aravalli"
+    ],
+    "location": {
+      "lng": 76.9804,
+      "lat": 28.0927
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap 'Nalhar Road' point near Nuh; the temple gate itself was not found",
+    "confidence": 0.8,
+    "sourceName": "Nuh district administration",
+    "sourceUrl": "https://nuh.gov.in/?p=25015",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "Nalhar, where the Pandavas are said to have stayed",
+        "shortDescription": "At the foot of the Aravallis near Nuh is Nalhar Mahadev, a Shiva temple linked by local belief to the Pandavas.",
+        "longDescription": "Look towards the Aravalli hills near Nuh. At their foot is Nalhar Mahadev, a Shiva temple. Local belief says the Pandavas stayed here during their 14 years in exile and drank the water. Over 250 steep steps climb to a spring-fed hollow in a tree, where water is said to flow all year. A big fair is held here on Maha Shivaratri.",
+        "narrationHint": "Make clear that the Pandava link is a local belief."
+      },
+      "hi": {
+        "title": "नलहर, जहाँ पांडवों के ठहरने की मान्यता है",
+        "shortDescription": "नूह के पास अरावली की तलहटी में नलहर महादेव का शिव मंदिर है। मान्यता है कि पांडव यहाँ ठहरे थे।",
+        "longDescription": "नूह के पास अरावली की पहाड़ियों की तरफ़ देखिए। इनकी तलहटी में नलहर महादेव का शिव मंदिर है। स्थानीय मान्यता है कि पांडव अपने 14 साल के वनवास में यहाँ ठहरे थे और यहाँ का पानी पिया था। ऊपर जाने के लिए 250 से ज़्यादा खड़ी सीढ़ियाँ हैं। वहाँ एक पेड़ के गड्ढे में पानी साल भर बहता बताया जाता है। महाशिवरात्रि पर यहाँ बड़ा मेला लगता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Shiva temple at the foot of the Aravallis; more than 250 steps to a reservoir; water flows year-round into a hollow in a tree; locals believe the Pandavas stayed and drank here in their 14-year exile",
+        "sourceUrl": "https://nuh.gov.in/?p=25015"
+      },
+      {
+        "fact": "Nalhar is about 2 km from Nuh; large fair on Maha Shivaratri",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nuh_(city)"
+      }
+    ],
+    "note": "Rests on the Nuh district website and Wikipedia; the Pandava link is oral tradition. Coordinate is a nearby road point, approximate. Age of the temple not stated by any source, so none is given. The 2023 events at the temple are deliberately not mentioned.",
+    "interestingness": 7.8
+  },
+  {
+    "category": "history",
+    "tags": [
+      "alwar",
+      "bala-quila",
+      "fort",
+      "aravalli"
+    ],
+    "location": {
+      "lng": 76.5877,
+      "lat": 27.5746
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Bala Quila; matches Wikipedia coordinates 27.5744, 76.5878",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Bala_Quila",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The hill fort above Alwar has 446 gun openings",
+        "shortDescription": "Bala Quila crowns the ridge above Alwar. It has 15 large towers, 52 small ones and 446 openings for musket fire.",
+        "longDescription": "Look up at the long ridge above Alwar. That is Bala Quila. It stands more than 300 metres above the city and runs about 5 kilometres. It has 15 big towers, 52 small ones and 446 openings for musket fire. The Nikumbh Rajputs built it first. Later Hasan Khan Mewati, the Mewat ruler, rebuilt it. It is said to have hosted Babur and Jahangir. Visitors should check the entry rules at the gate.",
+        "narrationHint": "Slow and vivid. Point the listener to the ridge."
+      },
+      "hi": {
+        "title": "अलवर के ऊपर का क़िला, जिसमें 446 बंदूक़ के छेद हैं",
+        "shortDescription": "बाला क़िला अलवर के ऊपर पहाड़ी पर है। इसमें 15 बड़ी बुर्जें, 52 छोटी बुर्जें और बंदूक़ चलाने के 446 छेद हैं।",
+        "longDescription": "अलवर के ऊपर पहाड़ी की लंबी कतार को देखिए। यही बाला क़िला है। यह शहर से 300 मीटर से ज़्यादा ऊँचा है और लगभग 5 किलोमीटर लंबा है। इसमें 15 बड़ी और 52 छोटी बुर्जें हैं, और बंदूक़ चलाने के 446 छेद हैं। इसे पहले निकुंभ राजपूतों ने बनवाया था। बाद में मेवात के शासक हसन ख़ान मेवाती ने इसे दोबारा बनवाया। कहा जाता है कि बाबर और जहाँगीर यहाँ रुके थे। अंदर जाने से पहले गेट पर नियम पूछ लें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Fort about 340 m above the city, 5 km long, 1.5 km wide; 15 large and 52 small towers, 8 bastions, 446 musketry openings; reconstructed by Hasan Khan Mewati; built by Nikumbh Rajputs",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Bala_Quila"
+      },
+      {
+        "fact": "Bala Quila hosted Babur and Jahangir; stands on a cliff at about 1,000 feet; visitors need permission",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/rajasthan-a-quick-guide-to-alwar"
+      }
+    ],
+    "note": "Height differs between sources (340 m and about 1,000 feet), so the story says 'more than 300 metres'. Date of rebuilding is left out because sources give 1492 and 1521. Date of first building is also left out (928 CE is disputed). Entry rules vary by source.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "culture",
+    "tags": [
+      "alwar",
+      "city-palace",
+      "museum",
+      "manuscripts",
+      "babur"
+    ],
+    "location": {
+      "lng": 76.5937,
+      "lat": 27.5696
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for the Government Museum, Alwar (Vinay Vilas Mahal)",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Alwar",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Alwar's palace museum keeps nearly 6,000 old manuscripts",
+        "shortDescription": "The museum in Alwar's City Palace holds about 6,000 manuscripts, including an illustrated Baburnama and an illustrated Gulistan.",
+        "longDescription": "Look for the City Palace beside Alwar's old town. Its upper floor is a museum, formally opened in 1940. It keeps nearly 6,000 manuscripts in Sanskrit, Persian, Hindi and Urdu. One is an illustrated copy of the Baburnama. Another is the Gulistan of Sadi, illustrated on the order of Maharao Raja Vinay Singh. The museum also has swords, nearly 10,000 old coins and a dancing Ganesha from 1044.",
+        "narrationHint": "Warm tone. Mention that it is inside a working government building."
+      },
+      "hi": {
+        "title": "अलवर का महल-संग्रहालय, लगभग 6,000 पांडुलिपियाँ",
+        "shortDescription": "अलवर के सिटी पैलेस के संग्रहालय में लगभग 6,000 पांडुलिपियाँ हैं, जिनमें चित्रों वाला बाबरनामा और गुलिस्ताँ भी हैं।",
+        "longDescription": "अलवर के पुराने शहर के पास सिटी पैलेस को देखिए। इसकी ऊपरी मंज़िल पर संग्रहालय है, जो 1940 में औपचारिक रूप से खुला। यहाँ संस्कृत, फ़ारसी, हिंदी और उर्दू की लगभग 6,000 पांडुलिपियाँ रखी हैं। एक पांडुलिपि बाबरनामा की चित्रों वाली प्रति है। एक और गुलिस्ताँ है, जिसके चित्र महाराव राजा विनय सिंह के आदेश पर बने। यहाँ तलवारें, लगभग 10,000 पुराने सिक्के और 1044 ईसवी की नाचते गणेश की मूर्ति भी है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "4,863 Sanskrit, 608 Persian, 374 Hindi and 73 Urdu manuscripts; illustrated Baburnama manuscript; Gulistan illustrated on Vinay Singh's order; 9,702 coins; dancing Ganesha of 1044 CE; museum inaugurated November 1940",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Government_Museum,_Alwar"
+      },
+      {
+        "fact": "Museum is at the top of the City Palace, which is largely used by government offices",
+        "sourceUrl": "https://site.outlookindia.com/traveller/ot-getaway-guides/alwar-open-secret/"
+      }
+    ],
+    "note": "Wikipedia and Outlook Traveller (2017). The date the palace was built is left out because sources disagree (1791, 1793, or by Vinay Singh). Details of the Baburnama translation are left out because they could not be confirmed. Opening days and fees not given.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "alwar",
+      "chhatri",
+      "cenotaph",
+      "vinay-singh"
+    ],
+    "location": {
+      "lng": 76.5931,
+      "lat": 27.5694
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikidata point for the cenotaph of Moosi Maharani (Q97119413)",
+    "confidence": 0.82,
+    "sourceName": "Incredible India",
+    "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/moosi-maharani-ki-chhatri",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A two-storey cenotaph beside Alwar's palace",
+        "shortDescription": "Moosi Maharani ki Chhatri in Alwar is a two-storey memorial in red sandstone and white marble, built in 1815.",
+        "longDescription": "Near the City Palace in Alwar stands a two-storey memorial of red sandstone and white marble. It is Moosi Maharani ki Chhatri. Maharaja Vinay Singh built it in 1815 in memory of his father, Maharaja Bakhtawar Singh, and of Moosi, the king's companion. Tradition says Moosi died on his funeral fire in 1814. After that she was given the status of queen.",
+        "narrationHint": "Respectful and calm. Keep it short on the sati."
+      },
+      "hi": {
+        "title": "अलवर के महल के पास दो मंज़िला छतरी",
+        "shortDescription": "अलवर में मूसी महारानी की छतरी लाल बलुआ पत्थर और सफ़ेद संगमरमर की दो मंज़िला इमारत है, जो 1815 में बनी।",
+        "longDescription": "अलवर के सिटी पैलेस के पास लाल बलुआ पत्थर और सफ़ेद संगमरमर की दो मंज़िला छतरी है। इसे मूसी महारानी की छतरी कहते हैं। महाराजा विनय सिंह ने इसे 1815 में अपने पिता महाराजा बख़्तावर सिंह और मूसी की याद में बनवाया, जो राजा के साथ रहती थीं। परंपरा के अनुसार मूसी 1814 में उनकी चिता पर सती हुईं। उसके बाद उन्हें रानी का दर्जा दिया गया।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built in 1815 by Maharaja Vinay Singh in memory of Bakhtawar Singh and Moosi Maharani; two storeys; brownish red sandstone and white marble; Moosi died on the pyre in 1814 and was later given queen status",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/moosi-maharani-ki-chhatri"
+      },
+      {
+        "fact": "Cenotaph stands near the City Palace, behind the Krishna temples and the Sagar tank (Outlook Traveller, 2017)",
+        "sourceUrl": "https://site.outlookindia.com/traveller/ot-getaway-guides/alwar-open-secret/"
+      }
+    ],
+    "note": "Moosi's status is described differently (mistress, queen) in tourism sources, so the story says 'companion' and 'given the status of queen'. Coordinate is a Wikidata point, about the same spot as the museum, so approximate. Official tourism page has no date shown.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "alwar",
+      "siliserh",
+      "lake",
+      "vinay-singh"
+    ],
+    "location": {
+      "lng": 76.5286,
+      "lat": 27.5292
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Siliserh Lake",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Siliserh_Lake",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Siliserh Lake was built in 1845 for Alwar",
+        "shortDescription": "Maharaja Vinay Singh built Siliserh Lake in 1845 to supply water to Alwar, and a palace on its shore for his wife.",
+        "longDescription": "Siliserh Lake lies near the city of Alwar. Maharaja Vinay Singh built it in 1845, mainly to supply water to Alwar. He also built a palace on its shore for his wife, Queen Shila Devi. That palace has since become a hotel, so you can stay beside the water if you wish.",
+        "narrationHint": "Easy and relaxed. Suggest it as a short detour."
+      },
+      "hi": {
+        "title": "सिलीसेढ़ झील 1845 में अलवर के लिए बनी",
+        "shortDescription": "महाराजा विनय सिंह ने 1845 में अलवर को पानी देने के लिए सिलीसेढ़ झील बनवाई और किनारे पर अपनी रानी के लिए महल।",
+        "longDescription": "सिलीसेढ़ झील अलवर शहर के पास है। महाराजा विनय सिंह ने इसे 1845 में बनवाया, मुख्य रूप से अलवर को पानी देने के लिए। झील के किनारे उन्होंने अपनी रानी शीला देवी के लिए एक महल भी बनवाया। वह महल अब होटल बन गया है, इसलिए चाहें तो आप पानी के किनारे ठहर सकते हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built 1845 by Maharaja Vinay Singh for Alwar's water supply; palace built for his wife, now an RTDC hotel; eight miles south-west of Alwar; coordinates 27.5292, 76.5286",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Siliserh_Lake"
+      },
+      {
+        "fact": "Vinay Singh ruled c. 1815 to c. 1857",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Alwar_State"
+      },
+      {
+        "fact": "Second source: Incredible India (Ministry of Tourism, Government of India)",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/siliserh-lake"
+      }
+    ],
+    "note": "Single source (Wikipedia) plus Wikipedia's Alwar State page for the reign dates (approximate). Hotel status 'has become a hotel' follows Wikipedia and was not checked against a current booking page. Second-source check 2026-12-01: CONFIRMED; unconfirmed claims removed or softened.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "nature",
+    "tags": [
+      "sariska",
+      "tiger",
+      "wildlife",
+      "area",
+      "aravalli"
+    ],
+    "location": {
+      "lng": 76.4346,
+      "lat": 27.3785
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap centre point for Sariska Tiger Reserve, about 4 km from the highway; Wikipedia gives 27.318, 76.437",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sariska_Tiger_Reserve",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Sariska lost every tiger, then got some back",
+        "shortDescription": "Sariska had no tigers left by 2005, and tigers from Ranthambore were brought in from 2008. About 30 live there now.",
+        "longDescription": "You are near Sariska Tiger Reserve. Tigers went unseen here in 2004, and by early 2005 reports said none were left. Poachers are blamed. In June 2008 the park brought a male tiger in from Ranthambore by helicopter, the first such flight in India. More followed. The 2023 count was about 30 tigers, and the reserve covers over 1,200 square kilometres.",
+        "narrationHint": "Serious start, hopeful end."
+      },
+      "hi": {
+        "title": "सरिस्का के सारे बाघ ग़ायब हुए, फिर लौटे",
+        "shortDescription": "2005 तक सरिस्का में कोई बाघ नहीं बचा था। 2008 से रणथंभौर के बाघ यहाँ लाए गए। अब यहाँ लगभग 30 बाघ हैं।",
+        "longDescription": "आप सरिस्का टाइगर रिज़र्व के पास हैं। 2004 में यहाँ बाघ दिखना बंद हो गए, और 2005 की शुरुआत तक रिपोर्टों में कहा गया कि कोई नहीं बचा। इसके लिए शिकारियों को ज़िम्मेदार माना जाता है। जून 2008 में रणथंभौर से एक नर बाघ को हेलिकॉप्टर से यहाँ लाया गया, जो भारत में ऐसी पहली उड़ान थी। इसके बाद और बाघ आए। 2023 में लगभग 30 बाघ गिने गए। रिज़र्व 1,200 वर्ग किलोमीटर से बड़ा है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Tigers unsighted in 2004; by January 2005 reports said none remained; first aerial translocation of a male tiger from Ranthambhore on 28 June 2008; 30 tigers as of 2023; area 1,203.34 sq km",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sariska_Tiger_Reserve"
+      },
+      {
+        "fact": "Poachers killed the last Bengal tiger in 2004; three tigers moved in 2008 (Mongabay, 27 Sep 2010)",
+        "sourceUrl": "https://news.mongabay.com/2010/09/tigers-successfully-reintroduced-in-indian-park/"
+      }
+    ],
+    "note": "Area story, point is the reserve centre. 'First such flight in India' follows Wikipedia's 'first aerial translocation'; one search summary could not confirm it independently, so the editor may soften it. Number moved in 2008 differs between sources, so no number is given. Newest source for the 30-tiger count is the 2023 figure on Wikipedia.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "sariska",
+      "bhartrihari",
+      "gorakhnath",
+      "temple",
+      "alwar"
+    ],
+    "location": {
+      "lng": 76.4115,
+      "lat": 27.3959
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Bharthari Mandir, Malakhera Tehsil",
+    "confidence": 0.8,
+    "sourceName": "Incredible India",
+    "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/bhartrihari-temple",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "Bhartrihari, the king who gave up his throne",
+        "shortDescription": "Near Sariska is a temple of Bhartrihari, the king of Ujjain who, by tradition, became a yogi under Gorakhnath.",
+        "longDescription": "Look for the Bhartrihari temple near Sariska. Tradition says Bhartrihari was a king of Ujjain who gave up his kingdom and became a wandering yogi under his guru Gorakhnath. Legend holds that he chose this spot and took samadhi here, and the temple stands over it. A lamp and a fire pit are kept burning. A big fair is held here in the month of Bhadrapad.",
+        "narrationHint": "Storyteller voice. Mark it as tradition."
+      },
+      "hi": {
+        "title": "भर्तृहरि, जिन्होंने राजपाट छोड़ दिया",
+        "shortDescription": "सरिस्का के पास भर्तृहरि का मंदिर है। परंपरा के अनुसार वे उज्जैन के राजा थे, जो गोरखनाथ के शिष्य बनकर योगी हो गए।",
+        "longDescription": "सरिस्का के पास भर्तृहरि का मंदिर देखिए। परंपरा के अनुसार भर्तृहरि उज्जैन के राजा थे। उन्होंने राज छोड़ दिया और गुरु गोरखनाथ के शिष्य बनकर घुमंतू योगी हो गए। मान्यता है कि उन्होंने यही जगह चुनी और यहाँ समाधि ली, और मंदिर उसी के ऊपर बना है। यहाँ एक दीपक और धूनी जलती रहती है। भादों के महीने में यहाँ बड़ा मेला लगता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Bhartrihari, king of Ujjain, renounced his kingdom and became an ascetic under Gorakhnath; samadhi lies beneath the temple; lamp and fire pit; fair in Bhadrapad; about 35 km from Alwar",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/alwar/bhartrihari-temple"
+      }
+    ],
+    "note": "Single official tourism page; it gives no date for the temple and no date for Bhartrihari beyond a 1st century BCE label, so no dates are used. Story is tradition. Other tourism pages say he buried himself alive, left out on purpose. Distance from Alwar is given as 30 to 36 km by different pages.",
+    "interestingness": 7.8
+  },
+  {
+    "category": "science",
+    "tags": [
+      "jantar-mantar",
+      "observatory",
+      "unesco",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8244,
+      "lat": 26.9247
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Jantar Mantar, Jaipur",
+    "confidence": 0.93,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A stone clock whose shadow you can watch move",
+        "shortDescription": "Jaipur's stone observatory has a sundial about 27 metres tall. Its shadow moves about one millimetre every second.",
+        "longDescription": "Near the Hawa Mahal there is an open-air observatory made of stone. It is usually counted as having 19 instruments. The tallest is the Samrat Yantra, a sundial about 27 metres high, believed to be the biggest in the world. Watch its shadow: it creeps about one millimetre every second. Jai Singh the Second built it in the 1700s, and UNESCO listed it in 2010.",
+        "narrationHint": "Slow down on the last line so the shadow speed lands."
+      },
+      "hi": {
+        "title": "पत्थर की घड़ी, जिसका साया आप चलता देख सकते हैं",
+        "shortDescription": "जयपुर की पत्थर की वेधशाला में लगभग 27 मीटर ऊँची एक धूपघड़ी है। उसकी परछाईं हर सेकंड लगभग एक मिलीमीटर खिसकती है।",
+        "longDescription": "हवा महल के पास पत्थर की एक खुली वेधशाला है। आम तौर पर इसमें 19 यंत्र गिने जाते हैं। सबसे ऊँचा सम्राट यंत्र है, लगभग 27 मीटर ऊँची एक धूपघड़ी, जिसे दुनिया की सबसे बड़ी माना जाता है। उसकी परछाईं देखिए: वह हर सेकंड लगभग एक मिलीमीटर खिसकती है। इसे सवाई जय सिंह द्वितीय ने 1700 के दशक में बनवाया, और यूनेस्को ने 2010 में इसे विश्व धरोहर में शामिल किया।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built 1728-1734 by Sawai Jai Singh; 19 instruments; Samrat Yantra 88 ft (27 m) high, described as world's largest sundial; shadow moves about 1 mm per second; UNESCO 2010",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+      },
+      {
+        "fact": "Second source: BBC Sky at Night Magazine; also TimesLife (Times of India group) and Border Sundials",
+        "sourceUrl": "https://skyatnightmagazine.com/space-science/jantar-mantar-jaipur"
+      }
+    ],
+    "note": "Height figures vary by source (73 ft to 90 ft); 27 m/88 ft is the most common. Wikipedia is the main source; the inscription year and 'most significant and best-preserved' line come via Wikipedia quoting UNESCO. 'Stairway' is the gnomon's inclined edge. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "hawa-mahal",
+      "palace",
+      "jaipur",
+      "old-city"
+    ],
+    "location": {
+      "lng": 75.8267,
+      "lat": 26.9239
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Hawa Mahal",
+    "confidence": 0.93,
+    "sourceName": "Britannica",
+    "sourceUrl": "https://www.britannica.com/place/Hawa-Mahal",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Hawa Mahal: 953 windows to watch the street unseen",
+        "shortDescription": "Hawa Mahal was built in 1799 with 953 small windows. Royal women watched street festivals from behind them without being seen.",
+        "longDescription": "Look at the pink front with hundreds of tiny windows, on the main road of the old city. This is Hawa Mahal. Maharaja Sawai Pratap Singh had it built in 1799. The architect was Lal Chand Ustad. It has 953 small windows. Women of the royal family sat behind them and watched street festivals without being seen. It is five storeys but only about 15 metres tall.",
+        "narrationHint": "Say the window number clearly. Point out it is only a thin front."
+      },
+      "hi": {
+        "title": "हवा महल: 953 खिड़कियाँ, ताकि रानियाँ बिना दिखे बाहर देख सकें",
+        "shortDescription": "हवा महल 1799 में बना। इसकी 953 छोटी खिड़कियों के पीछे से शाही महिलाएँ बिना दिखे सड़क के त्योहार देखती थीं।",
+        "longDescription": "पुराने शहर की बड़ी सड़क पर सैकड़ों छोटी खिड़कियों वाला गुलाबी मुखड़ा देखिए। यही हवा महल है। महाराजा सवाई प्रताप सिंह ने इसे 1799 में बनवाया। वास्तुकार लाल चंद उस्ताद थे। इसमें 953 छोटी खिड़कियाँ हैं। शाही परिवार की महिलाएँ इनके पीछे बैठकर बिना किसी के देखे सड़क के त्योहार देखती थीं। यह पाँच मंज़िल का है, पर ऊँचाई सिर्फ़ करीब 15 मीटर है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Completed 1799, designed by Lal Chand Ustad",
+        "sourceUrl": "https://www.britannica.com/place/Hawa-Mahal"
+      },
+      {
+        "fact": "953 jharokhas, built by Maharaja Sawai Pratap Singh, five storeys, about 15 m high, royal women could watch street life unseen",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+      }
+    ],
+    "note": "Window count: 953 is the common figure; Sahapedia mentions 365 at the rear, so counts differ by method. Pink-city-front on Hawa Mahal Road.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "city-palace",
+      "silver-urns",
+      "jaipur",
+      "guinness"
+    ],
+    "location": {
+      "lng": 75.8236,
+      "lat": 26.9258
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for City Palace, Jaipur",
+    "confidence": 0.92,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/City_Palace,_Jaipur",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Two silver jars that carried river water to England",
+        "shortDescription": "Two huge silver jars in Jaipur's City Palace are said to be made from about 14,000 silver coins. They carried Ganges water to England in 1902.",
+        "longDescription": "Inside the City Palace there are two huge silver jars. Each is about 1.6 metres tall and holds about 4,000 litres. They are said to be made from around 14,000 melted silver coins. Maharaja Madho Singh the Second had them made. In 1902 he went to England for King Edward's coronation and took Ganges water with him to drink. Guinness lists them as the largest objects made of silver.",
+        "narrationHint": "Pause after '4,000 litres'."
+      },
+      "hi": {
+        "title": "दो चाँदी के बड़े घड़े, जो गंगाजल को इंग्लैंड ले गए",
+        "shortDescription": "जयपुर के सिटी पैलेस में दो विशाल चाँदी के कलश हैं, जो कहते हैं लगभग 14,000 चाँदी के सिक्के पिघलाकर बने। 1902 में वे गंगाजल लेकर इंग्लैंड गए।",
+        "longDescription": "सिटी पैलेस के अंदर चाँदी के दो विशाल कलश रखे हैं। हर कलश लगभग 1.6 मीटर ऊँचा है और उसमें लगभग 4,000 लीटर पानी आता है। कहा जाता है कि ये लगभग 14,000 पिघलाए गए चाँदी के सिक्कों से बने हैं। इन्हें महाराजा माधो सिंह द्वितीय ने बनवाया था। 1902 में वे राजा एडवर्ड की ताजपोशी के लिए इंग्लैंड गए और पीने के लिए अपने साथ गंगाजल ले गए। गिनीज़ के रिकॉर्ड में इन्हें चाँदी से बनी सबसे बड़ी चीज़ें माना गया है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Two sterling silver vessels about 1.6 m tall, 4,000 litres, 340 kg, made from 14,000 silver coins, Guinness record, made for Madho Singh II's 1902 trip to England for Edward VII's coronation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/City_Palace,_Jaipur"
+      },
+      {
+        "fact": "Second source: EBNW Story (a history and culture news site, not a major paper)",
+        "sourceUrl": "https://ebnw.net/history/the-story-of-silver-jugs-which-once-travelled-to-london-with-the-jaipur-king/"
+      }
+    ],
+    "note": "Source is Wikipedia only for this fact; the editor may want a second source. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "amer-fort",
+      "sheesh-mahal",
+      "unesco",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8508,
+      "lat": 26.9858
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Amer Fort",
+    "confidence": 0.92,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Amer_Fort",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "How Amer Fort kept a hall cool in summer",
+        "shortDescription": "Amer Fort was begun in 1592 by Raja Man Singh the First. In its Sukh Niwas hall, water was used to cool the room in summer.",
+        "longDescription": "Amer Fort sits above Maota Lake. Raja Man Singh the First began it in 1592. Inside is the Sheesh Mahal, the mirror palace, with glass set into walls and ceilings. In the hall called Sukh Niwas, water was used to keep the room cool in summer. The fort is part of a UNESCO World Heritage Site.",
+        "narrationHint": "Slow down at the water channel."
+      },
+      "hi": {
+        "title": "आमेर क़िले ने गर्मी में एक हॉल को ठंडा कैसे रखा",
+        "shortDescription": "आमेर क़िले की शुरुआत 1592 में राजा मान सिंह प्रथम ने की थी। सुख निवास हॉल में गर्मी में कमरा ठंडा रखने के लिए पानी का इस्तेमाल होता था।",
+        "longDescription": "आमेर क़िला माओटा झील के ऊपर बना है। राजा मान सिंह प्रथम ने 1592 में इसे बनवाना शुरू किया। अंदर शीश महल है, जिसकी दीवारों और छतों में काँच जड़ा है। सुख निवास नाम के हॉल में गर्मी में कमरे को ठंडा रखने के लिए पानी का इस्तेमाल किया जाता था। यह क़िला यूनेस्को की विश्व धरोहर का हिस्सा है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built by Raja Man Singh I (1592 per infobox; palace completed 1599); Sheesh Mahal; Sukh Niwas water channel; Maota Lake; UNESCO 2013 as part of Hill Forts of Rajasthan",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Amer_Fort"
+      },
+      {
+        "fact": "Second source: Incredible India (Ministry of Tourism, Govt of India)",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/amber-fort"
+      }
+    ],
+    "note": "Wikipedia is main source; Wikipedia gives both 1592 and 1599 for the work, story says 'began it in 1592'. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "history",
+    "tags": [
+      "jaigarh",
+      "jaivana-cannon",
+      "fort",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8437,
+      "lat": 26.98
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia coordinates for Jaivana Cannon (Jaigarh Fort)",
+    "confidence": 0.88,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jaivana_Cannon",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Jaivana: a 50-tonne cannon never used in war",
+        "shortDescription": "The Jaivana cannon at Jaigarh was cast in 1720 and weighs about 50 tonnes. It was never used in a war.",
+        "longDescription": "At Jaigarh Fort, above Amer, stands the Jaivana cannon. It was cast in 1720 for Jai Singh the Second, and it weighs about 50 tonnes. It was never used in a war. It is said to have been test fired once, with 100 kilograms of gunpowder. The shot is claimed to have flown about 35 kilometres, though that is not proven.",
+        "narrationHint": "Make clear the range is a claim."
+      },
+      "hi": {
+        "title": "जयवाना: 50 टन की तोप, जो कभी जंग में नहीं चली",
+        "shortDescription": "जयगढ़ की जयवाना तोप 1720 में ढली और इसका वज़न लगभग 50 टन है। इसे कभी किसी जंग में इस्तेमाल नहीं किया गया।",
+        "longDescription": "आमेर के ऊपर जयगढ़ क़िले में जयवाना तोप खड़ी है। इसे 1720 में सवाई जय सिंह द्वितीय के लिए ढाला गया था, और इसका वज़न लगभग 50 टन है। इसे कभी किसी जंग में इस्तेमाल नहीं किया गया। माना जाता है कि एक बार 100 किलो बारूद से इसका परीक्षण हुआ था। दावा है कि गोला लगभग 35 किलोमीटर दूर गिरा, पर यह साबित नहीं है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Cast 1720 at Jaigarh foundry; barrel 6.15 m; 50 tons; test fired once with 100 kg gunpowder; claimed range about 35 km, other sources give 11 to 40 km",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jaivana_Cannon"
+      },
+      {
+        "fact": "Never used in battle; fired once",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jaigarh_Fort"
+      },
+      {
+        "fact": "Second source: The Vintage News (weak, popular-history site) plus Incredible India Jaigarh page",
+        "sourceUrl": "https://www.thevintagenews.com/2016/09/08/priority-considered-worlds-biggest-wheeled-cannon-18th-century-jaivana-cannon-test-fired/"
+      }
+    ],
+    "note": "Coordinates are Wikipedia's for the cannon; Jaigarh is about 10 km from the centre. Range is a disputed claim and the story says so. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "albert-hall",
+      "museum",
+      "jaipur",
+      "egyptian-mummy"
+    ],
+    "location": {
+      "lng": 75.8195,
+      "lat": 26.9118
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Albert Hall Museum",
+    "confidence": 0.92,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Hall_Museum",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Albert Hall holds a real Egyptian mummy",
+        "shortDescription": "Albert Hall in Jaipur is now the state museum. Its foundation stone was laid in 1876, and it holds an Egyptian mummy.",
+        "longDescription": "Look for the sandstone building in the garden. This is Albert Hall, now the state museum. The Prince of Wales, Albert Edward, visited in 1876, and the foundation stone was laid during that visit. The architect was Samuel Swinton Jacob. It opened in 1887. Among its treasures is an Egyptian mummy.",
+        "narrationHint": "Keep 'real Egyptian mummy' as the hook."
+      },
+      "hi": {
+        "title": "अल्बर्ट हॉल में है एक असली मिस्र की ममी",
+        "shortDescription": "जयपुर का अल्बर्ट हॉल अब राज्य का संग्रहालय है। इसकी नींव 1876 में रखी गई थी, और यहाँ एक मिस्र की ममी है।",
+        "longDescription": "बाग़ में बनी बलुआ पत्थर की इमारत को देखिए। यह अल्बर्ट हॉल है, जो अब राज्य का संग्रहालय है। प्रिंस ऑफ़ वेल्स अल्बर्ट एडवर्ड 1876 में यहाँ आए थे, और उसी दौरे में इसकी नींव रखी गई। इसके वास्तुकार सैमुअल स्विंटन जेकब थे। यह 1887 में खुला। इसके ख़ज़ानों में मिस्र की एक ममी भी है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Foundation stone laid 6 Feb 1876 during Prince of Wales visit; architect Samuel Swinton Jacob; opened 1887; Egyptian mummy is main attraction",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Albert_Hall_Museum"
+      },
+      {
+        "fact": "Second source: Museums of India (National Portal & Digital Repository, Govt of India), plus Incredible India Albert Hall page",
+        "sourceUrl": "https://shop.museumsofindia.org/node/412"
+      }
+    ],
+    "note": "Wikipedia only. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "jal-mahal",
+      "man-sagar",
+      "lake",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8464,
+      "lat": 26.9536
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Jal Mahal",
+    "confidence": 0.92,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jal_Mahal",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Jal Mahal: a palace with four floors under water",
+        "shortDescription": "Jal Mahal has five floors, but when the lake is full, four of them are under water. It is said to have begun as a lodge for duck hunting.",
+        "longDescription": "Look at the lake beside the road. The palace standing in the water is Jal Mahal. It is said to have begun as a lodge for duck hunting, and later kings, including Jai Singh the Second, added to it. It has five floors, but when the lake is full, the lower four are under water. The view from the road is the draw.",
+        "narrationHint": "Say 'four of five floors' slowly."
+      },
+      "hi": {
+        "title": "जल महल: चार मंज़िलें पानी के नीचे वाला महल",
+        "shortDescription": "जल महल में पाँच मंज़िलें हैं, पर झील भरी हो तो चार पानी में डूबी रहती हैं। कहा जाता है कि यह बत्तख़ के शिकार के लिए बने ठिकाने से शुरू हुआ।",
+        "longDescription": "सड़क के किनारे की झील को देखिए। पानी में खड़ा यह महल जल महल है। कहा जाता है कि यह बत्तख़ के शिकार के ठिकाने के रूप में शुरू हुआ, और बाद के राजाओं ने, सवाई जय सिंह द्वितीय समेत, इसमें और काम करवाया। इसमें पाँच मंज़िलें हैं, पर जब झील भरी हो तो नीचे की चार पानी में डूब जाती हैं। इसकी ख़ूबी सड़क से दिखने वाला नज़ारा है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built around 1699 by Sawai Jai Singh as a duck-hunting lodge; five storeys, lower four submerged when the lake is full; lake 300 acres, max depth 4.5 m",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jal_Mahal"
+      },
+      {
+        "fact": "Lower four storeys closed to visitors",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jal_Mahal"
+      },
+      {
+        "fact": "Second source: cityofjaipur.com (tourism portal) plus jaipurheritagewalk.com and Incredible India Jal Mahal page",
+        "sourceUrl": "https://www.cityofjaipur.com/things-to-do-in-jaipur/places-to-visit/historical-places/jal-mahal/"
+      }
+    ],
+    "note": "Wikipedia only. Entry rules may change. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "history",
+    "tags": [
+      "nahargarh",
+      "fort",
+      "legend",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8155,
+      "lat": 26.9373
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Nahargarh Fort",
+    "confidence": 0.8,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Nahargarh_Fort",
+    "familyFriendly": true,
+    "storyType": "local_tradition",
+    "translations": {
+      "en": {
+        "title": "The ghost that stopped Nahargarh being built",
+        "shortDescription": "Nahargarh Fort was finished in 1734 and first called Sudarshangarh. Tradition says a restless spirit kept stopping the work.",
+        "longDescription": "Look up at the fort on the ridge above the city. This is Nahargarh. Sawai Jai Singh finished it in 1734. Its first name was Sudarshangarh. Tradition says the spirit of Nahar Singh Bhomia kept stopping the work. The story goes that a temple built for him calmed the spirit. Some say the name Nahar comes from him, others say it means tiger. This is a legend.",
+        "narrationHint": "Tell it as a legend, not a fact."
+      },
+      "hi": {
+        "title": "वह भूत, जिसने नाहरगढ़ को बनने से रोका",
+        "shortDescription": "नाहरगढ़ क़िला 1734 में पूरा हुआ और पहले इसका नाम सुदर्शनगढ़ था। परंपरा है कि एक बेचैन आत्मा काम रोकती रहती थी।",
+        "longDescription": "शहर के ऊपर पहाड़ी पर बने क़िले को देखिए। यह नाहरगढ़ है। सवाई जय सिंह ने इसे 1734 में पूरा करवाया। इसका पहला नाम सुदर्शनगढ़ था। परंपरा के अनुसार नाहर सिंह भोमिया की आत्मा काम को बार-बार रोकती रही। कथा है कि उनके लिए बना मंदिर आत्मा को शांत कर गया। कुछ लोग कहते हैं कि नाहरगढ़ नाम उन्हीं से आया, कुछ कहते हैं इसका मतलब बाघ है। यह एक कथा है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built mainly in 1734 by Sawai Jai Singh; originally Sudershangarh; Nahar Singh Bhomia spirit legend and memorial temple",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Nahargarh_Fort"
+      },
+      {
+        "fact": "Second source: Incredible India (Ministry of Tourism, Govt of India)",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/nahargarh-fort"
+      }
+    ],
+    "note": "Legend marked clearly. Wikipedia only. Coordinates are the fort itself, on a ridge; a listener on the city side will be within range from the foot of the hill. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "history",
+    "tags": [
+      "walled-city",
+      "pink-city",
+      "unesco",
+      "jaipur",
+      "planning",
+      "area"
+    ],
+    "location": {
+      "lng": 75.825,
+      "lat": 26.9245
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Centre of the walled city near Hawa Mahal / City Palace (Wikipedia coordinates of those landmarks)",
+    "confidence": 0.9,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jaipur",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Jaipur's pink paint is tied to a royal visit",
+        "shortDescription": "Jaipur was founded in 1727 on a grid of nine blocks. Its pink colour is tied to a royal visit in 1876.",
+        "longDescription": "The old walled city ahead was founded by Jai Singh the Second, with work starting in 1727. It was planned on a grid of nine blocks, with the royal palace area at the centre. The pink colour is tied to 1876, when the city was painted again to welcome the Prince of Wales, Albert Edward. Some historians say it was already pinkish before then. UNESCO listed the city in 2019.",
+        "narrationHint": "Stress that pink was a welcome gift, not original."
+      },
+      "hi": {
+        "title": "जयपुर के गुलाबी रंग का नाता एक शाही दौरे से है",
+        "shortDescription": "जयपुर की नींव 1727 में नौ खंडों के नक़्शे पर पड़ी। इसके गुलाबी रंग का नाता 1876 के एक शाही दौरे से बताया जाता है।",
+        "longDescription": "आगे दिख रहा पुराना दीवारों वाला शहर सवाई जय सिंह द्वितीय ने बसाया था, और काम 1727 में शुरू हुआ। इसका नक़्शा नौ खंडों की जाली जैसा था, बीच में राजमहल का इलाक़ा। इसके गुलाबी रंग का नाता 1876 से जोड़ा जाता है, जब प्रिंस ऑफ़ वेल्स अल्बर्ट एडवर्ड के स्वागत में शहर फिर से रंगा गया। कुछ इतिहासकार कहते हैं कि उससे पहले भी शहर गुलाबी-सा था। यूनेस्को ने 2019 में इस शहर को विश्व धरोहर में शामिल किया।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Founded 18 Nov 1727 by Jai Singh II; nine blocks, two state, seven public; painted pink in 1876 for Albert Edward; UNESCO inscription 6 July 2019",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jaipur"
+      },
+      {
+        "fact": "Second source: Cultural Heritage Online (magazine), with Drishti IAS and Mental Floss",
+        "sourceUrl": "https://culturalheritageonline.com/magazine/proximity-jaipur-city-india/"
+      }
+    ],
+    "note": "Area story, point is the old-city centre (approximate). Pink colour is also described as terracotta or red-sandstone colour in other writing; story keeps to the 1876 welcome as per Wikipedia. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "craft",
+    "tags": [
+      "sanganer",
+      "block-printing",
+      "handmade-paper",
+      "jaipur",
+      "area"
+    ],
+    "location": {
+      "lng": 75.7732,
+      "lat": 26.8146
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap town point for Sanganer",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Sanganer",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Sanganer: block printing and paper for centuries",
+        "shortDescription": "Sanganer, on Jaipur's southern edge, is known for hand block printing, which got a GI tag in 2010, and for handmade paper.",
+        "longDescription": "The town of Sanganer, on the southern edge of Jaipur, is known for two crafts. One is cloth printed by hand with carved wooden blocks. Its printing goes back to the 16th century, and it got a Geographical Indication tag in 2010. The other is handmade paper, which grew under the support of Jai Singh the Second.",
+        "narrationHint": "Say 'is said to' for the age claims."
+      },
+      "hi": {
+        "title": "सांगानेर: सदियों से छपाई और काग़ज़ का शहर",
+        "shortDescription": "जयपुर के दक्षिणी किनारे का सांगानेर हाथ की ब्लॉक छपाई के लिए जाना जाता है, जिसे 2010 में जीआई टैग मिला, और हाथ के काग़ज़ के लिए भी।",
+        "longDescription": "जयपुर के दक्षिणी किनारे पर बसा सांगानेर दो हुनर के लिए जाना जाता है। एक है लकड़ी के नक़्क़ाशीदार ठप्पों से हाथ से कपड़े पर छपाई। यहाँ की छपाई 16वीं सदी तक पीछे जाती है, और 2010 में इसे भौगोलिक संकेत का दर्जा मिला। दूसरा है हाथ का बना काग़ज़, जो सवाई जय सिंह द्वितीय के संरक्षण में फला-फूला।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Block-printing history about 500 years; GI tag 2010; handmade paper industry dates to 1728 under Jai Singh II; about ten handmade paper units operate",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Sanganer"
+      },
+      {
+        "fact": "Second source: Outlook Traveller",
+        "sourceUrl": "https://www.outlooktraveller.com/destinations/india/sanganer-block-printing-and-paper-making-hub-rajasthan"
+      }
+    ],
+    "note": "Area story. Wikipedia only. Point is OSM's town node, approximate. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "science",
+    "tags": [
+      "jaipur-foot",
+      "sms-hospital",
+      "prosthetic",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8161,
+      "lat": 26.906
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Sawai Man Singh Hospital",
+    "confidence": 0.9,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Jaipur_foot",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Jaipur Foot was born near here",
+        "shortDescription": "The Jaipur Foot, a low-cost artificial foot, was created in 1968 at Sawai Man Singh Hospital by a surgeon and a craftsman.",
+        "longDescription": "Near here is Sawai Man Singh Hospital. In 1968 a surgeon, Dr P. K. Sethi, and a craftsman, Ram Chandra Sharma, made the Jaipur Foot here. It is a light artificial foot of wood and rubber. Its rubber ankle lets the user squat, sit cross legged, walk barefoot, and work in muddy fields. A charity called Bhagwan Mahaveer Viklang Sahayata Samiti fits it for free in India.",
+        "narrationHint": "Mention the craftsman by name."
+      },
+      "hi": {
+        "title": "जयपुर फुट यहीं बना, एक कारीगर की मदद से",
+        "shortDescription": "जयपुर फुट, एक सस्ता कृत्रिम पैर, 1968 में सवाई मान सिंह अस्पताल में एक सर्जन और एक कारीगर ने बनाया।",
+        "longDescription": "यहाँ पास में सवाई मान सिंह अस्पताल है। 1968 में सर्जन डॉक्टर पी के सेठी और कारीगर राम चंद्र शर्मा ने यहीं जयपुर फुट बनाया। यह लकड़ी और रबर का हल्का कृत्रिम पैर है। इसका रबर का टखना पहनने वाले को उकड़ूँ बैठने, पालथी मारने, नंगे पैर चलने और कीचड़ भरे खेत में काम करने देता है। भगवान महावीर विकलांग सहायता समिति भारत में इसे मुफ़्त लगाती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Invented by Ram Chandra Sharma and P. K. Sethi in 1968; wooden ankle, rubber parts; rubber ankle allows squatting, sitting cross-legged, going barefoot, working in muddy fields; Sethi headed orthopaedics at SMS; BMVSS fits free in India",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Jaipur_foot"
+      },
+      {
+        "fact": "Sources agree first foot made 1968 (one Wikipedia biography gives 1969); Sharma taught craft at SMS Hospital",
+        "sourceUrl": "https://www.undp.org/india/stories/best-foot-forward"
+      }
+    ],
+    "note": "Wikipedia is the main source; the UNDP page is cited from a search summary and was not opened (blocked). Date: 1968 in most sources, 1969 in one. The listener must be near the hospital to hear it; the point is the hospital node.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "craft",
+    "tags": [
+      "anokhi-museum",
+      "block-printing",
+      "amer",
+      "jaipur"
+    ],
+    "location": {
+      "lng": 75.8508,
+      "lat": 26.9928
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for Anokhi Museum of Hand Printing",
+    "confidence": 0.88,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Anokhi_Museum_of_Hand_Printing",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A restored mansion in Amer now holds block printing",
+        "shortDescription": "In Amer, a restored old mansion now holds the Anokhi Museum of Hand Printing. Its restoration won a UNESCO conservation award in 2000.",
+        "longDescription": "In the lanes of Amer, a restored old mansion now holds the Anokhi Museum of Hand Printing. It is linked to the clothing brand Anokhi. Across two floors it shows the story of hand block printing, with tools and old textiles. The restoration of the building won a UNESCO conservation award in 2000.",
+        "narrationHint": "Say where it is: near Amer Fort."
+      },
+      "hi": {
+        "title": "आमेर की एक सँवारी हवेली में अब ब्लॉक छपाई का संग्रहालय है",
+        "shortDescription": "आमेर में एक सँवारी गई पुरानी हवेली में अब अनोखी म्यूज़ियम ऑफ़ हैंड प्रिंटिंग है। इसकी मरम्मत को 2000 में यूनेस्को का संरक्षण पुरस्कार मिला।",
+        "longDescription": "आमेर की गलियों में एक सँवारी गई पुरानी हवेली में अब अनोखी म्यूज़ियम ऑफ़ हैंड प्रिंटिंग है। यह कपड़ों के ब्रांड अनोखी से जुड़ा है। दो मंज़िलों में यह हाथ की ब्लॉक छपाई की कहानी औज़ारों और पुराने कपड़ों के साथ दिखाता है। इमारत की मरम्मत को 2000 में यूनेस्को का संरक्षण पुरस्कार मिला।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Opened 2005 in Anokhi Haveli, a 16th-century mansion near Amber Fort; founders Rachel Bracken-Singh and Pritam Singh; three floors; UNESCO Cultural Heritage Conservation Award (2000) for renovation",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Anokhi_Museum_of_Hand_Printing"
+      },
+      {
+        "fact": "Second source: The Better India",
+        "sourceUrl": "https://thebetterindia.com/83929/jaipur-anokhi-museum-something-everyone/"
+      }
+    ],
+    "note": "Wikipedia only. The UNESCO award year (2000) is before the museum opened in 2005; Wikipedia lists it that way. Second-source check 2026-12-01: PARTLY; unconfirmed claims removed or softened.",
+    "interestingness": 7.5
+  },
+  {
+    "category": "food",
+    "tags": [
+      "lmb",
+      "johari-bazaar",
+      "ghewar",
+      "sweets",
+      "old-city",
+      "jaipur",
+      "veg"
+    ],
+    "location": {
+      "lng": 75.8256,
+      "lat": 26.9196
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates for LMB Hotel",
+    "confidence": 0.82,
+    "sourceName": "Business Standard",
+    "sourceUrl": "https://www.business-standard.com/amp/article/beyond-business/centuries-of-princely-treats-108061401031_1.html",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "LMB in Johari Bazaar: sweets since 1727, it says",
+        "shortDescription": "LMB in Johari Bazaar says its sweet shop goes back to Jaipur's founding in 1727. Try the paneer ghewar and sweet lassi.",
+        "longDescription": "Johari Bazaar is known for jewellers and for LMB, short for Laxmi Mishthan Bhandar. It says its sweet shop began with halwais, or sweet makers, who came when Jaipur was founded in 1727. The name LMB came around 1949. The shop is pure vegetarian. Order the paneer ghewar, a honeycomb shaped disc of fried sweet, and the sweet lassi. It also serves a Rajasthani thali.",
+        "narrationHint": "Say 'it says' for the 1727 claim."
+      },
+      "hi": {
+        "title": "जौहरी बाज़ार का एलएमबी: 1727 से जुड़ी मिठाई की दुकान",
+        "shortDescription": "एलएमबी का दावा है कि उसकी मिठाई की दुकान जयपुर के बसने यानी 1727 से चली आ रही है। पनीर घेवर और मीठी लस्सी चखिए।",
+        "longDescription": "जौहरी बाज़ार जौहरियों के लिए जाना जाता है और एलएमबी के लिए भी, यानी लक्ष्मी मिष्ठान भंडार। उसका कहना है कि दुकान की शुरुआत उन हलवाइयों से हुई जो 1727 में जयपुर बसते समय यहाँ आए। एलएमबी नाम करीब 1949 में पड़ा। दुकान पूरी तरह शाकाहारी है। पनीर घेवर ज़रूर लीजिए, यह शहद के छत्ते जैसी तली हुई मीठी टिकिया है। साथ में मीठी लस्सी और राजस्थानी थाली भी मिलती है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Halwais who came when Jai Singh II founded Jaipur in 1727 opened a sweet shop in Johari Bazaar; around 1949-50 Maliram Ghodawat gave it the LMB name (Business Standard 2008, as relayed by Wikipedia)",
+        "sourceUrl": "https://en.wikipedia.org/wiki/LMB_Hotel"
+      },
+      {
+        "fact": "Pure vegetarian restaurant; paneer ghewar, sweet lassi, Rajasthani thali, dal bati churma",
+        "sourceUrl": "https://en.wikipedia.org/wiki/LMB_Hotel"
+      },
+      {
+        "fact": "LMB described as a culinary institution known for sweets, snacks and Rajasthani cuisine (Outlook Traveller, updated Feb 2024)",
+        "sourceUrl": "https://www.outlooktraveller.com/destinations/india/city-guide-jaipurs-royal-grandeur-and-timeless-elegance"
+      },
+      {
+        "fact": "Johari Bazaar described as jewellery market from the 18th century; LMB named as food stop (Outlook Traveller, updated June 2025)",
+        "sourceUrl": "https://www.outlooktraveller.com/experiences/shopping/guide-to-johari-bazaar-jaipur-what-to-buy-when-to-visit-and-insider-tips"
+      }
+    ],
+    "note": "Business Standard (2008) page returned 403 and was NOT opened; its facts are taken from the search summary and Wikipedia's citation of it. Newest source still running: Outlook Traveller Jun 2025. The 1727 date is the shop's own claim; the name date is 1949-50. Honeycomb description from Curly Tales (not a major paper). Tag veg: restaurant is described as pure vegetarian.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "food",
+    "tags": [
+      "niros",
+      "mi-road",
+      "restaurant",
+      "lal-maans",
+      "jaipur",
+      "non-veg"
+    ],
+    "location": {
+      "lng": 75.8115,
+      "lat": 26.9163
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point for Niros, MI Road",
+    "confidence": 0.88,
+    "sourceName": "Outlook India",
+    "sourceUrl": "https://www.outlookindia.com/culture-society/fading-into-time-and-oblivion-the-culinary-journey-of-jaipur",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Niros, Jaipur's first multi-cuisine restaurant, 1949",
+        "shortDescription": "Niros on MI Road opened in 1949 with money from a young couple's jewellery. Try the lal maans and pindi chana.",
+        "longDescription": "Niros on Mirza Ismail Road opened in 1949. Its founder, Ved Prakash Pardal, started it with the help of his wife's jewellery. It is described as Jaipur's first multi cuisine restaurant, with Indian and continental food. Its first menu had 291 items. It says it brought espresso coffee to Rajasthan in 1962. Order the lal maans, a spicy mutton curry, or the pindi chana.",
+        "narrationHint": "Say 'is described as' for the first-multi-cuisine line."
+      },
+      "hi": {
+        "title": "नीरोज़: 1949 से जयपुर का पहला बड़े मेन्यू वाला रेस्तरां",
+        "shortDescription": "एमआई रोड का नीरोज़ 1949 में पत्नी के गहनों की मदद से खुला। यहाँ लाल मांस और पिंडी छोले आज़माइए।",
+        "longDescription": "मिर्ज़ा इस्माइल रोड पर नीरोज़ 1949 में खुला। इसके संस्थापक वेद प्रकाश पारदल ने अपनी पत्नी के गहनों की मदद से इसे शुरू किया। इसे जयपुर का पहला हर तरह के खाने वाला रेस्तरां कहा जाता है, जहाँ भारतीय और कॉन्टिनेंटल दोनों मिलता था। इसके पहले मेन्यू में 291 चीज़ें थीं। उसका कहना है कि 1962 में राजस्थान में एस्प्रेसो कॉफ़ी वही लाया। यहाँ लाल मांस, यानी तीखा मटन, या पिंडी छोले लीजिए।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Founded 1949 by Ved Prakash Pardal, funded with wife Mohini's jewellery; described as first multi-cuisine (Indian and continental) restaurant in Jaipur; 1949 menu had 291 items; espresso coffee in Rajasthan in 1962 (the restaurant's claim); Lal Maans and Pindi Chana signature dishes",
+        "sourceUrl": "https://www.outlookindia.com/culture-society/fading-into-time-and-oblivion-the-culinary-journey-of-jaipur"
+      },
+      {
+        "fact": "Still running: 'history dating back to 1949, a classic in Jaipur' (Outlook Traveller, updated Feb 2024)",
+        "sourceUrl": "https://www.outlooktraveller.com/destinations/india/city-guide-jaipurs-royal-grandeur-and-timeless-elegance"
+      }
+    ],
+    "note": "Newest source: Outlook India, 20 July 2024. Outlook says the claims are not independently verified. Tag non-veg because the signature dish is mutton. 'Lal maans is a mutton curry' is general knowledge, not in the cited article. The restaurant also serves vegetarian food.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "food",
+    "tags": [
+      "gulab-ji",
+      "chai",
+      "mi-road",
+      "street-food",
+      "jaipur",
+      "veg"
+    ],
+    "location": {
+      "lng": 75.7983,
+      "lat": 26.919
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point for Ganpati Plaza, MI Road (the lane beside it, per The Better India)",
+    "confidence": 0.8,
+    "sourceName": "The Better India",
+    "sourceUrl": "https://www.thebetterindia.com/188056/jaipur-legendary-tea-shop-history-food-india/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Gulab Ji's chai: a 1946 cart turned Jaipur name",
+        "shortDescription": "Gulab Ji Chai began as a tea cart in 1946. Today it sits in a lane by Ganpati Plaza on MI Road, and also feeds the poor free.",
+        "longDescription": "Gulab Ji Chai began in 1946, when Gulab Singh Dheerawat started selling tea from a cart. His shop opened in 1974, in the parking lane next to Ganpati Plaza on Mirza Ismail Road. People come for the masala chai, with samosa or bun maska. He gives free tea and snacks to the poor at six in the morning and at noon. Many locals still rate it among the best.",
+        "narrationHint": "Keep warm and simple."
+      },
+      "hi": {
+        "title": "गुलाब जी की चाय: 1946 की ठेली, जो जयपुर का नाम बन गई",
+        "shortDescription": "गुलाब जी चाय 1946 में एक ठेली से शुरू हुई। आज यह एमआई रोड पर गणपति प्लाज़ा की गली में है और ग़रीबों को मुफ़्त चाय भी देती है।",
+        "longDescription": "गुलाब जी चाय की शुरुआत 1946 में हुई, जब गुलाब सिंह धीरावत ने ठेली पर चाय बेचना शुरू किया। उनकी दुकान 1974 में खुली, मिर्ज़ा इस्माइल रोड पर गणपति प्लाज़ा के पास की पार्किंग वाली गली में। लोग यहाँ मसाला चाय के लिए आते हैं, साथ में समोसा या बन मस्का। वे सुबह छह बजे और दोपहर में ग़रीबों को मुफ़्त चाय और नाश्ता देते हैं। बहुत से जयपुर वाले आज भी इसे बेहतरीन चाय में गिनते हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Gulab Singh Dheerawat started in 1946 with a mobile tea stall; shop set up in 1974; location in the narrow parking lane of Ganpati Plaza, Mirza Ismail Road; masala chai, samosa, bun maska; free chai and snacks to beggars at 6 am and noon (The Better India, 6 July 2019)",
+        "sourceUrl": "https://www.thebetterindia.com/188056/jaipur-legendary-tea-shop-history-food-india/"
+      },
+      {
+        "fact": "Gulab Ji still current: named by a local as the pick between Gulab Ji and Sahu for chai (Outlook Traveller, 28 July 2025)",
+        "sourceUrl": "https://oteats.outlooktraveller.com/features/the-best-street-food-in-jaipur-according-to-a-local"
+      }
+    ],
+    "note": "Main source is 2019; the newest source that shows it is still running is Outlook Traveller, 28 July 2025, which mentions Gulab Ji only briefly with no address. Many stalls use the Gulab Ji name; the story gives the Ganpati Plaza lane. Coordinate is Ganpati Plaza, approximate. 'Many locals still rate it among the best' rests on the 2019 and 2025 articles only; editor may soften. Tag veg: tea, samosa, bun maska.",
+    "interestingness": 8.0
+  }
+]
