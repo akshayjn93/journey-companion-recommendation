@@ -83,6 +83,17 @@ export function isArea(story: Story): boolean {
   return Array.isArray(story.tags) && story.tags.includes(AREA_TAG);
 }
 
+/**
+ * Editors give this tag to a notable place that sits a few km off the road and
+ * is worth turning off for. Its story is told from further away than a plain
+ * spot story, and says that the place is a detour. Any story can carry it.
+ */
+export const DETOUR_TAG = 'detour';
+
+export function isDetour(story: Story): boolean {
+  return Array.isArray(story.tags) && story.tags.includes(DETOUR_TAG);
+}
+
 // ---- Vegetarian or not ----------------------------------------------------
 
 /** What the listener eats. */
