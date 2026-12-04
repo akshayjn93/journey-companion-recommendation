@@ -133,6 +133,7 @@ DATABASE_URL='<the live connection string>' node --import tsx scripts/import-con
 | `delhi-mussoorie-content-v1.json` | 30 | Delhi to Mussoorie, Dehradun |
 | `delhi-lucknow-ayodhya-content-v1.json` | 61 | Muzaffarnagar and Delhi to Lucknow, Lucknow to Ayodhya, 5 road stories (Agra–Lucknow Expressway, old Delhi to Lucknow road) |
 | `delhi-ganga-expressway-content-v1.json` | 40 | Ganga Expressway, 5 road stories |
+| `delhi-ambala-rail-stories-v1.json` | 13 | First train-passenger batch, Delhi to Ambala railway (live 2026-12-05) |
 
 Some of these overlap or were later replaced. The database total (467) is the truth, not the sum of this table.
 
@@ -238,6 +239,8 @@ The user asked: "we covered only road trips. what about train travel?" My answer
 - **GPS.** It is weaker inside a coach, away from the window. Not tested.
 - **Pace.** A passenger can take more stories than a driver, so a shorter gap makes sense.
 - Each rail line needs its own line geometry (like road lines) and the `nearby-town` idea may help for towns near the track.
+
+**Progress (2026-12-05):** the Delhi to Agra and Delhi to Chandigarh rail lines were measured from OpenStreetMap. Today's live stories would play about 64 times on Delhi to Agra (longest quiet stretch 42 km) and about 47 times on Delhi to Ambala (longest 38 km). A first batch of 13 rail stories for Delhi to Ambala is live (`delhi-ambala-rail-stories-v1.json`); it cut the longest quiet stretches to 26 km and 21 km. The rail line file is in the old scratchpad only; rebuild it from OpenStreetMap `railway=rail` ways with a shortest-path search between New Delhi and Ambala Cantt. The Ambala to Chandigarh branch was disconnected in the OpenStreetMap data used. The batch yield was thin (13 of 15 to 25 hoped for) because station histories usually have one source only. Still quiet: km 28 to 65 (Narela to Sonipat). No app change was needed. Train mode itself (pick a line, whole-line download) is not built.
 
 **Plan**
 1. Add a "Train" choice next to driving. The person picks a line or a train from a list, like the destination list.
