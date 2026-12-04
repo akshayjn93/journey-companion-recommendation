@@ -1,0 +1,5160 @@
+[
+ {
+  "category": "craft",
+  "tags": [
+   "area",
+   "khurja",
+   "pottery",
+   "ceramics"
+  ],
+  "location": {
+   "lng": 77.8539,
+   "lat": 28.2533
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap city point for Khurja (Wikipedia gives 28.2522, 77.8518)",
+  "confidence": 0.9,
+  "sourceName": "Incredible India",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/khurja-pottery",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Khurja, the Ceramic City of Uttar Pradesh",
+    "shortDescription": "Khurja has made pottery for about 600 years and has over 500 factories. Its painted pottery has a Geographical Indication tag.",
+    "longDescription": "You are near Khurja, known as the Ceramic City. Its pottery craft is said to be almost 600 years old. Some potters call themselves Multani Kumhars, which points to Multan. Over 500 factories here make cups, plates, vases and tiles. Artists paint flowers by hand in green, red, blue and brown, with black outlines. Khurja pottery has a Geographical Indication tag.",
+    "narrationHint": "Say the 600 years as 'said to be' and mention the town name clearly."
+   },
+   "hi": {
+    "title": "खुर्जा, उत्तर प्रदेश का सिरेमिक शहर",
+    "shortDescription": "खुर्जा में करीब 600 साल से मिट्टी के बर्तन बन रहे हैं। यहाँ 500 से ज़्यादा कारख़ाने हैं और इसकी पॉटरी को जीआई टैग मिला है।",
+    "longDescription": "आप खुर्जा के पास हैं, जिसे सिरेमिक सिटी कहा जाता है। कहा जाता है कि यहाँ का बर्तन बनाने का काम लगभग 600 साल पुराना है। कुछ कारीगर ख़ुद को मुल्तानी कुम्हार कहते हैं, जो मुल्तान की ओर इशारा करता है। यहाँ 500 से ज़्यादा कारख़ानों में कप, प्लेट, फूलदान और टाइलें बनती हैं। कारीगर हाथ से हरे, लाल, नीले और भूरे रंग में फूल बनाते हैं, किनारों पर काली रेखा के साथ। खुर्जा की पॉटरी को भौगोलिक संकेत का टैग मिला है।"
+   }
+  },
+  "note": "Sources: Incredible India (official tourism) and Wikipedia 'Khurja pottery' (Wikisource Britannica 1911 as extra). Origin is disputed, so worded as 'said to be'. 'Over 500 factories' from Incredible India; Wikipedia says roughly 500 units. Coordinates: city centre, approximate.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "architecture",
+  "tags": [
+   "kuchesar",
+   "fort",
+   "heritage",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 77.9405,
+   "lat": 28.6845
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point 'Kuchesar Mud Fortress' (Wikipedia page map pin 28.7445,77.9176 is less precise)",
+  "confidence": 0.85,
+  "sourceName": "Outlook Traveller",
+  "sourceUrl": "https://outlooktraveller.com/destinations/india/visit-kuchesar-fort-a-perfect-weekend-getaway-from-delhi",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Kuchesar's Mud Fort, once an opium trading post",
+    "shortDescription": "The Mud Fort of Kuchesar dates to 1734 and is said to have been built as an opium trading post. It is now a heritage hotel.",
+    "longDescription": "Near here is Kuchesar, home of the Mud Fort. It dates to 1734. The Dalal Jat rulers of Kuchesar are said to have built it as an opium trading post. Its balconies show Mughal arches and lattice work. Today part of the fort is a heritage hotel, about 80 kilometres east of Delhi. It lies roughly 7 kilometres from the Chopla junction near Hapur.",
+    "narrationHint": "Keep the opium trading post as 'said to'."
+   },
+   "hi": {
+    "title": "कुचेसर का मिट्टी का क़िला, अफ़ीम का पुराना ठिकाना",
+    "shortDescription": "कुचेसर का मड फ़ोर्ट 1734 का माना जाता है। कहा जाता है कि इसे अफ़ीम के व्यापार के ठिकाने के तौर पर बनाया गया था। अब यह हेरिटेज होटल है।",
+    "longDescription": "यहीं पास में कुचेसर है, जहाँ मिट्टी का क़िला है। यह 1734 का बताया जाता है। कहा जाता है कि कुचेसर के दलाल जाट शासकों ने इसे अफ़ीम के व्यापार के ठिकाने के तौर पर बनवाया था। इसकी बालकनियों में मुग़ल शैली की मेहराबें और जालियाँ दिखती हैं। आज क़िले का एक हिस्सा हेरिटेज होटल है, जो दिल्ली से करीब 80 किलोमीटर पूर्व में है। यह हापुड़ के पास चोपला चौराहे से लगभग 7 किलोमीटर दूर है।"
+   }
+  },
+  "note": "Sources: Outlook Traveller and Wikipedia 'Kuchesar Fort'. Dates vary across pages (Outlook itself notes a conflict with British rule), so '1734' and the purpose are worded as 'dates to' and 'said to'. Hotel restoration year differs by source, left out. 'Mud walls' not confirmed, so not claimed. Distance 7 km from Chopla junction is an Outlook driving direction (more than 4 km off the highway, so no detour tag). Fort is not claimed to be on the expressway.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "bulandshahr",
+   "1857",
+   "freedom-struggle"
+  ],
+  "location": {
+   "lng": 77.8497,
+   "lat": 28.4069
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Bulandshahr town centre from Wikipedia (28 24 25 N, 77 50 59 E); Malagarh fort itself could not be pinned from a reliable source",
+  "confidence": 0.82,
+  "sourceName": "Awaz the Voice",
+  "sourceUrl": "https://www.awazthevoice.in/heritage-news/walidad-khan-a-forgotten-hero-of-war-of-independence-30233.html",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Walidad Khan, who ruled Bulandshahr in 1857",
+    "shortDescription": "In 1857 Walidad Khan led the rising around Bulandshahr from the mud fort at Malagarh. The British blew the fort up in October 1857, but he escaped.",
+    "longDescription": "In 1857 this area rose against British rule. A local leader, Walidad Khan, took charge of the Bulandshahr region. He was a distant relative of the Mughal emperor Bahadur Shah Zafar. He held out in Malagarh, a mud fort about 10 kilometres north of the old town. British troops blew up the fort in October 1857. Walidad Khan escaped.",
+    "narrationHint": "Say the Malagarh distance is about, and keep the tone neutral."
+   },
+   "hi": {
+    "title": "वलीदाद ख़ान, जिन्होंने 1857 में बुलंदशहर संभाला",
+    "shortDescription": "1857 में वलीदाद ख़ान ने मालागढ़ के मिट्टी के क़िले से बुलंदशहर इलाक़े की बग़ावत की अगुवाई की। अक्टूबर 1857 में अंग्रेज़ों ने क़िला उड़ा दिया, पर वे बच निकले।",
+    "longDescription": "1857 में इस इलाक़े ने अंग्रेज़ी राज के ख़िलाफ़ बग़ावत की। स्थानीय नेता वलीदाद ख़ान ने बुलंदशहर इलाक़े की कमान संभाली। वे मुग़ल बादशाह बहादुर शाह ज़फ़र के दूर के रिश्तेदार थे। वे मालागढ़ के मिट्टी के क़िले में डटे रहे, जो पुराने शहर से करीब 10 किलोमीटर उत्तर में था। अक्टूबर 1857 में अंग्रेज़ी फ़ौज ने क़िला उड़ा दिया। वलीदाद ख़ान बच निकले।"
+   }
+  },
+  "note": "Sources: Awaz the Voice, DNN24, and Growse's 1884 'Bulandshahr' book (Wikisource scan). Fall date varies (1 Oct vs 10 Oct in other accounts), so text says 'October 1857'. Malagarh is 'about 10 kilometres north' from Growse's six miles north of Baran (old Bulandshahr). No reliable Malagarh coordinate found (OSM has none), so pinned at Bulandshahr centre, approximate, area-style story. Check that Malagarh is not too far from road traffic before using; Wikipedia Bulandshahr also has a 21 May 1857 attack line.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "bulandshahr",
+   "kali-nadi"
+  ],
+  "location": {
+   "lng": 77.8625,
+   "lat": 28.4086
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates of the Bathing Ghat, Bulandshahr (28 24 31 N, 77 51 45 E)",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bathing_Ghat,_Bulandshahr",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The magistrate who built Bulandshahr's river ghat",
+    "shortDescription": "Bulandshahr stands on high ground by the Kali Nadi river. Magistrate Frederic Growse had a bathing ghat, a town hall and a garden gate built between 1878 and 1884.",
+    "longDescription": "Bulandshahr means high city. The town stands on raised ground by the Kali Nadi river. Between 1878 and 1884 a British magistrate, Frederic Growse, had a number of public buildings put up here. They include a bathing ghat on the river, a town hall and a garden gate. Old British records credit him most for the town's public works.",
+    "narrationHint": "Do not over-claim: say he had buildings put up, not that he designed them."
+   },
+   "hi": {
+    "title": "वह मजिस्ट्रेट जिसने बुलंदशहर का नदी घाट बनवाया",
+    "shortDescription": "बुलंदशहर काली नदी के किनारे ऊँची ज़मीन पर बसा है। मजिस्ट्रेट फ्रेडरिक ग्राउज़ ने 1878 से 1884 के बीच यहाँ नहाने का घाट, टाउन हॉल और बाग़ का फाटक बनवाए।",
+    "longDescription": "बुलंदशहर का मतलब है ऊँचा शहर। यह शहर काली नदी के किनारे ऊँची ज़मीन पर बसा है। 1878 से 1884 के बीच अंग्रेज़ मजिस्ट्रेट फ्रेडरिक ग्राउज़ ने यहाँ कई सार्वजनिक इमारतें बनवाईं। इनमें नदी पर नहाने का घाट, टाउन हॉल और बाग़ का फाटक शामिल हैं। पुराने अंग्रेज़ी रिकॉर्ड शहर के सार्वजनिक कामों का सबसे ज़्यादा श्रेय उन्हीं को देते हैं।"
+   }
+  },
+  "note": "Independent sources: Britannica 1911 (via Wikisource) for Growse and the ghat, plus Wikipedia pages (ghat, Growse, Bulandshahr). The exact 1878/1880 dates and 'high city' come from Wikipedia only; Britannica confirms the Growse link and 'on a height'. The Wikipedia Growse page says 1877 appointed; text uses 1878 to 1884 as that page states for building. Kipling quote and tower details left out (single source). Coordinate is the ghat.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "religion",
+  "tags": [
+   "area",
+   "amroha",
+   "shah-wilayat",
+   "belief"
+  ],
+  "location": {
+   "lng": 78.461038,
+   "lat": 28.9073487
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Map link on the Amroha district page for the shrine",
+  "confidence": 0.8,
+  "sourceName": "Amroha district website",
+  "sourceUrl": "https://amroha.nic.in/tourist-place/majar-shah-vilayat-sahib/",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Amroha shrine where scorpions are said not to sting",
+    "shortDescription": "The shrine of Sufi saint Shah Wilayat in Amroha is known for a belief that scorpions do not sting there.",
+    "longDescription": "In the Danishmandan part of Amroha stands the shrine of the Sufi saint Shah Wilayat. People here believe the saint's power stops scorpions from stinging anyone at the shrine. Devotees say they can even hold them. It is a belief, not a proven fact. One sceptic thinks the saint simply knew how to handle scorpions. The shrine holds a yearly urs.",
+    "narrationHint": "Say clearly that this is a belief held by devotees."
+   },
+   "hi": {
+    "title": "अमरोहा की दरगाह जहाँ बिच्छू न काटने की मान्यता है",
+    "shortDescription": "अमरोहा में सूफ़ी संत शाह विलायत की दरगाह है। मान्यता है कि यहाँ बिच्छू नहीं काटते।",
+    "longDescription": "अमरोहा के दानिशमंदान मोहल्ले में सूफ़ी संत शाह विलायत की दरगाह है। लोग मानते हैं कि संत की ताक़त से यहाँ बिच्छू किसी को नहीं काटते। अक़ीदतमंद कहते हैं कि वे बिच्छू को हाथ में भी ले लेते हैं। यह एक मान्यता है, साबित तथ्य नहीं। एक शक करने वाले का कहना है कि शायद संत को बिच्छू सँभालना आता था। यहाँ हर साल उर्स लगता है।"
+   }
+  },
+  "note": "Two sources: Amroha district site and The Tribune (PTI, 2019). Dates of the saint conflict (1272 vs Babur's time), so no dates used. Tagged area because the shrine is in the town and the road is some way off; remove tag if the editor wants it as a single spot. Lat 28.9073 is just above the 28.9 box edge (Amroha town).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "amroha",
+   "name-legend"
+  ],
+  "location": {
+   "lng": 78.4675,
+   "lat": 28.9044
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Amroha",
+  "confidence": 0.78,
+  "sourceName": "Amroha district website",
+  "sourceUrl": "https://amroha.nic.in/places-of-interest",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Amroha's name may come from mangoes and fish",
+    "shortDescription": "A popular story says Amroha is named after aam, the mango, and rohu, a fish. Scholars give other explanations.",
+    "longDescription": "Locals say Amroha got its name from two things: aam, the mango, and rohu, a fish. It is a popular story, but nobody can prove it. Scholars give other ideas. One says a king named Amar Jodh founded the town. Another believes the Sufi saint Shah Wilayat gave the town its name. Mangoes and fish are still what Amroha is known for.",
+    "narrationHint": "Keep it light and say it is a story, not settled fact."
+   },
+   "hi": {
+    "title": "अमरोहा का नाम आम और रोहू मछली से",
+    "shortDescription": "एक मशहूर किस्सा कहता है कि अमरोहा का नाम आम और रोहू मछली से पड़ा। विद्वान और भी वजहें बताते हैं।",
+    "longDescription": "लोग कहते हैं कि अमरोहा का नाम दो चीज़ों से पड़ा, आम और रोहू मछली। यह मशहूर किस्सा है, पर इसे कोई साबित नहीं कर सकता। विद्वान दूसरी वजहें बताते हैं। एक मत है कि अमर जोध नाम के राजा ने यह शहर बसाया। दूसरे मानते हैं कि सूफ़ी संत शाह विलायत ने शहर का यह नाम रखा। आम और मछली आज भी अमरोहा की पहचान हैं।"
+   }
+  },
+  "note": "Sources: Amroha district site, Moradabad division site, Dawn Images (scholar quoted). Folk etymology, worded as a story. Lat 28.9044 is just above the 28.9 box edge (Amroha town).",
+  "interestingness": 7.5
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "amroha",
+   "mango"
+  ],
+  "location": {
+   "lng": 78.4675,
+   "lat": 28.9044
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Amroha town centre (Wikipedia infobox); orchards are around the town",
+  "confidence": 0.82,
+  "sourceName": "Freshplaza (from Times of India)",
+  "sourceUrl": "https://www.freshplaza.com/latin-america/article/9838356/indian-storms-damage-nearly-30-of-mango-crop-in-amroha-and-bijnor/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Amroha's orchards grow Langra, Dasheri and Chausa",
+    "shortDescription": "Amroha is a major mango area of Uttar Pradesh. Its main kinds are Langra, Dasheri and Chausa.",
+    "longDescription": "In summer, the orchards around Amroha are full of mangoes. This is one of the major mango areas of Uttar Pradesh. The main kinds grown here are Langra, Dasheri and Chausa. Local people call the mango the king of fruits. The mango is also one of the two things the town's name is said to come from, along with a fish.",
+    "narrationHint": "Warm and simple; mention the three kinds by name."
+   },
+   "hi": {
+    "title": "अमरोहा के बाग़ों में लंगड़ा, दशहरी और चौसा",
+    "shortDescription": "अमरोहा उत्तर प्रदेश का बड़ा आम उगाने वाला इलाक़ा है। यहाँ लंगड़ा, दशहरी और चौसा आम मुख्य हैं।",
+    "longDescription": "गर्मियों में अमरोहा के आसपास के बाग़ आमों से भरे रहते हैं। यह उत्तर प्रदेश के बड़े आम वाले इलाक़ों में से एक है। यहाँ मुख्य रूप से लंगड़ा, दशहरी और चौसा आम होते हैं। यहाँ के लोग आम को फलों का राजा कहते हैं। माना जाता है कि शहर का नाम आम और एक मछली से पड़ा।"
+   }
+  },
+  "note": "Sources: Freshplaza/Times of India (May 2026) and Amar Ujala (July 2021). Hectare and tonne figures left out (one source only). Orchards are around the town, so location is the town centre (approximate). Lat 28.9044 is just above the 28.9 box edge.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "amroha",
+   "poetry",
+   "jaun-elia"
+  ],
+  "location": {
+   "lng": 78.4675,
+   "lat": 28.9044
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Amroha (his birthplace)",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jaun_Elia",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Poet Jaun Elia was born in Amroha",
+    "shortDescription": "The Urdu poet Jaun Elia was born in Amroha in December 1931. The film director Kamal Amrohi was his cousin.",
+    "longDescription": "Amroha is where the Urdu poet Jaun Elia was born, in December 1931. His father was a scholar of languages and literature. The film director Kamal Amrohi was his first cousin. In the 1950s, Jaun Elia left for Karachi in Pakistan and settled there. People who love Urdu poetry still know his name.",
+    "narrationHint": "Plain and respectful; give the year of birth."
+   },
+   "hi": {
+    "title": "शायर जौन एलिया की जन्मभूमि अमरोहा",
+    "shortDescription": "उर्दू के शायर जौन एलिया का जन्म दिसंबर 1931 में अमरोहा में हुआ। फ़िल्म निर्देशक कमाल अमरोही उनके चचेरे भाई थे।",
+    "longDescription": "अमरोहा वह जगह है जहाँ उर्दू के शायर जौन एलिया का जन्म दिसंबर 1931 में हुआ। उनके पिता भाषाओं और साहित्य के जानकार थे। फ़िल्म निर्देशक कमाल अमरोही उनके चचेरे भाई थे। 1950 के दशक में जौन एलिया पाकिस्तान के कराची चले गए और वहीं बस गए। उर्दू शायरी के चाहने वाले आज भी उनका नाम जानते हैं।"
+   }
+  },
+  "note": "Sources: Wikipedia and Rekhta. They differ on the move (1956 vs 1957), so the text says 1950s. Lat 28.9044 is just above the 28.9 box edge (Amroha town). Last sentence of English/Hindi is mild and unsourced; editor may cut it.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "amroha",
+   "cinema",
+   "kamal-amrohi"
+  ],
+  "location": {
+   "lng": 78.4675,
+   "lat": 28.9044
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Amroha (his birthplace)",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia (Production of Pakeezah)",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Production_of_Pakeezah",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Amroha's Kamal Amrohi spent years making Pakeezah",
+    "shortDescription": "Film director Kamal Amrohi came from Amroha. His film Pakeezah began shooting in 1956 and reached cinemas in 1972.",
+    "longDescription": "Film director Kamal Amrohi came from Amroha. His film Pakeezah took well over a decade to make. Shooting began in 1956. Work stopped for long stretches, and the film reached cinemas only in 1972. Meena Kumari played the lead, and she could give only a few days a month to the set. Amrohi built huge sets for it.",
+    "narrationHint": "Tell it as a story of patience."
+   },
+   "hi": {
+    "title": "अमरोहा के कमाल अमरोही और बरसों में बनी पाकीज़ा",
+    "shortDescription": "फ़िल्म निर्देशक कमाल अमरोही अमरोहा के थे। उनकी फ़िल्म पाकीज़ा की शूटिंग 1956 में शुरू हुई और 1972 में सिनेमाघरों में आई।",
+    "longDescription": "फ़िल्म निर्देशक कमाल अमरोही अमरोहा के रहने वाले थे। उनकी फ़िल्म पाकीज़ा बनने में दस साल से ज़्यादा लगे। शूटिंग 1956 में शुरू हुई। काम कई बार लंबे समय के लिए रुका और फ़िल्म 1972 में ही सिनेमाघरों में आई। मीना कुमारी मुख्य भूमिका में थीं और सेट के लिए महीने में कुछ ही दिन दे पाती थीं। अमरोही ने इसके लिए बहुत बड़े सेट बनवाए।"
+   }
+  },
+  "note": "Sources: Wikipedia (Production of Pakeezah), ThePrint, The Quint. Years of making differ (14 to 16), so the text says 'well over a decade'. The claim that the sets copied his Amroha haveli has only Wikipedia behind it, so it is left out. Lat 28.9044 is just above the 28.9 box edge (Amroha town).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "sport",
+  "tags": [
+   "area",
+   "amroha",
+   "cricket",
+   "mohammed-shami"
+  ],
+  "location": {
+   "lng": 78.4675,
+   "lat": 28.9044
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Amroha town centre (Wikipedia infobox); exact village point not found",
+  "confidence": 0.85,
+  "sourceName": "ThePrint",
+  "sourceUrl": "https://theprint.in/ground-reports/mohammad-shami-has-a-dream-for-rural-amroha-up-govt-is-ready-with-the-land-money/1850759",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Mohammed Shami grew up in Amroha district",
+    "shortDescription": "Cricketer Mohammed Shami comes from Sahaspur in Amroha district. As a teenager he travelled to Moradabad to train.",
+    "longDescription": "Cricketer Mohammed Shami grew up in Sahaspur, a village in Amroha district. As a teenager he travelled more than 20 kilometres to practise at a stadium in Moradabad. His coach there was Badruddin Siddiqui. When he was left out of the state under-19 side, the coach sent him to Kolkata. He played club cricket there and later bowled for India.",
+    "narrationHint": "A local boy story; keep it warm."
+   },
+   "hi": {
+    "title": "अमरोहा ज़िले में पले-बढ़े क्रिकेटर मोहम्मद शमी",
+    "shortDescription": "क्रिकेटर मोहम्मद शमी अमरोहा ज़िले के सहसपुर के हैं। किशोर उम्र में वे मुरादाबाद जाकर अभ्यास करते थे।",
+    "longDescription": "क्रिकेटर मोहम्मद शमी अमरोहा ज़िले के सहसपुर गाँव में पले-बढ़े। किशोर उम्र में वे 20 किलोमीटर से ज़्यादा दूर मुरादाबाद के एक स्टेडियम में अभ्यास करने जाते थे। वहाँ उनके कोच बदरुद्दीन सिद्दीक़ी थे। जब उन्हें राज्य की अंडर 19 टीम में जगह नहीं मिली, तो कोच ने उन्हें कोलकाता भेजा। वहाँ उन्होंने क्लब क्रिकेट खेला और बाद में भारत के लिए गेंदबाज़ी की।"
+   }
+  },
+  "note": "Sources: ThePrint (2023), Siasat (Nov 2026), Wikipedia. Exact point of Sahaspur-Alinagar could not be found (OpenStreetMap search failed), so the pin is the Amroha town centre and the text names the village. Editor may prefer to drop if the pin is a problem. Lat 28.9044 is just above the 28.9 box edge. Distance written as 'more than 20 kilometres' (sources say 22 and 25).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "sambhal",
+   "lodi",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 78.5709,
+   "lat": 28.5852
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap town point for Sambhal",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sambhal",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Sambhal was once a capital of Sikandar Lodi",
+    "shortDescription": "The Delhi sultan Sikandar Lodi made Sambhal one of his capitals for about four years, more than 500 years ago.",
+    "longDescription": "Sambhal is one of the old towns of this region. More than 500 years ago, the Delhi sultan Sikandar Lodi made it one of his capitals. It stayed a capital for about four years. Later, in the time of the Mughal emperor Akbar, the town did well. Sambhal has been a place of importance in this part of Rohilkhand for many centuries.",
+    "narrationHint": "Neutral, short, no religion."
+   },
+   "hi": {
+    "title": "सिकंदर लोदी की राजधानी रहा संभल",
+    "shortDescription": "500 साल से ज़्यादा पहले दिल्ली के सुल्तान सिकंदर लोदी ने संभल को क़रीब चार साल अपनी राजधानियों में से एक रखा।",
+    "longDescription": "संभल इस इलाक़े के पुराने शहरों में से एक है। 500 साल से ज़्यादा पहले दिल्ली के सुल्तान सिकंदर लोदी ने इसे अपनी राजधानियों में से एक बनाया। यह क़रीब चार साल राजधानी रहा। बाद में मुग़ल बादशाह अकबर के ज़माने में शहर ख़ूब फला-फूला। रुहेलखंड के इस हिस्से में संभल सदियों से अहम जगह रहा है।"
+   }
+  },
+  "note": "Sources: Wikipedia and Sambhal district site. The district page prints '15th century BC', an obvious slip; Wikipedia says 15th century. Britannica (403 on fetch) was not opened. Last sentence is general and unsourced; editor may cut it. No disputed sites used. Pin is town centre.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "industry",
+  "tags": [
+   "area",
+   "chandausi",
+   "mint",
+   "mentha",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 78.7829,
+   "lat": 28.4491
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Chandausi town",
+  "confidence": 0.8,
+  "sourceName": "WRI",
+  "sourceUrl": "https://www.wri.org/insights/india-mint-supply-chain-climate-resilience",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Mint oil is a big trade around Chandausi",
+    "shortDescription": "Farmers around Chandausi grow mint, called mentha, and boil it in steam stills to make oil. India is the world's largest producer of mint oil.",
+    "longDescription": "The fields around Chandausi grow mint, called mentha here. Farmers plant it in March and cut it by June. They then boil the leaves in steam stills to get mint oil. A market in Chandausi is one of the places where this oil is traded. India makes more mint oil than any other country in the world.",
+    "narrationHint": "Simple; mention the March to June crop."
+   },
+   "hi": {
+    "title": "चंदौसी के आसपास पुदीने के तेल का बड़ा कारोबार",
+    "shortDescription": "चंदौसी के आसपास किसान मेंथा उगाते हैं और भाप की भट्टी में उबालकर तेल निकालते हैं। भारत दुनिया में मेंथा तेल का सबसे बड़ा उत्पादक है।",
+    "longDescription": "चंदौसी के आसपास के खेतों में मेंथा उगाया जाता है। किसान इसे मार्च में लगाते हैं और जून तक काट लेते हैं। फिर पत्तियों को भाप की भट्टी में उबालकर मेंथा तेल निकालते हैं। चंदौसी की एक मंडी उन जगहों में से है जहाँ यह तेल बिकता है। भारत दुनिया के किसी भी देश से ज़्यादा मेंथा तेल बनाता है।"
+   }
+  },
+  "note": "Sources: WRI (2025) and Business Today (2008). The Business Today piece is old; newer reports say some farmers here are leaving mentha because of water and price. If the editor worries about that, soften 'grow' to 'grow or have grown'. Sambhal 'largest menthol market in South Asia' left out (only Wikipedia).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "area",
+   "chandausi",
+   "railway",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 78.7829,
+   "lat": 28.4491
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Chandausi town (institute's own point not found)",
+  "confidence": 0.78,
+  "sourceName": "Millennium Post",
+  "sourceUrl": "https://www.millenniumpost.in/northern-rly-gm-inspects-chandausi-training-centre-146288",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Chandausi has a railway school for train staff",
+    "shortDescription": "Chandausi has a Zonal Railway Training Institute that says it is the oldest training institute of Indian Railways.",
+    "longDescription": "Chandausi is a railway junction town. It is also home to the Zonal Railway Training Institute. The institute says it is the oldest training institute of Indian Railways. It trains railway staff such as drivers, guards and station masters, as well as staff for the commercial and accounts departments. So many of the people who run trains in this part of India have studied here.",
+    "narrationHint": "Use 'says it is' for the oldest claim."
+   },
+   "hi": {
+    "title": "चंदौसी में रेल कर्मचारियों का प्रशिक्षण संस्थान",
+    "shortDescription": "चंदौसी में ज़ोनल रेलवे ट्रेनिंग इंस्टीट्यूट है, जो ख़ुद को भारतीय रेल का सबसे पुराना प्रशिक्षण संस्थान बताता है।",
+    "longDescription": "चंदौसी एक रेलवे जंक्शन वाला शहर है। यहाँ ज़ोनल रेलवे ट्रेनिंग इंस्टीट्यूट भी है। संस्थान ख़ुद को भारतीय रेल का सबसे पुराना प्रशिक्षण संस्थान बताता है। यहाँ ड्राइवर, गार्ड और स्टेशन मास्टर जैसे रेल कर्मचारियों को प्रशिक्षण मिलता है। वाणिज्य और लेखा विभाग के कर्मचारी भी यहाँ सीखते हैं।"
+   }
+  },
+  "note": "Sources: Millennium Post (2016, newest source) and Wikipedia. 'Oldest' is contested by other institutes and no official page confirms it, so it is worded as the institute's own claim. The 1925 start year (Millennium Post only) is left out. The English long text's last sentence is a loose inference from the sources and may be cut.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "architecture",
+  "tags": [
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 79.1219,
+   "lat": 28.0386
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates of Jama Masjid Shamsi",
+  "confidence": 0.93,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jama_Masjid_Shamsi",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "A sultan's mosque from 1223 stands in Budaun",
+    "shortDescription": "Budaun has one of India's oldest big mosques. Sultan Iltutmish of Delhi had it built, and it was finished around 1223.",
+    "longDescription": "You are near Budaun, home to one of the oldest big mosques in India. Sultan Iltutmish of Delhi had it built, and it was finished around 1223. It stands on high ground, so its domes rise above the rooftops. Red sandstone and white marble were used. It is described as the third oldest mosque in India that is still in use.",
+    "narrationHint": "Say the date slowly and let the listener picture the domes."
+   },
+   "hi": {
+    "title": "बदायूँ में 1223 की सुल्तानी मस्जिद",
+    "shortDescription": "बदायूँ में भारत की सबसे पुरानी बड़ी मस्जिदों में से एक है। दिल्ली के सुल्तान इल्तुतमिश ने इसे बनवाया था और यह करीब 1223 में पूरी हुई।",
+    "longDescription": "आप बदायूँ के पास हैं, जहाँ भारत की सबसे पुरानी बड़ी मस्जिदों में से एक है। दिल्ली के सुल्तान इल्तुतमिश ने इसे बनवाया था और यह करीब 1223 में पूरी हुई। यह ऊँची जगह पर खड़ी है, इसलिए इसके गुंबद छतों के ऊपर दिखते हैं। इसमें लाल बलुआ पत्थर और सफ़ेद संगमरमर लगा है। इसे भारत की तीसरी सबसे पुरानी मौजूदा मस्जिद कहा जाता है।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Live History India. Third-oldest claim is Wikipedia only, worded as 'described as'. Skipped the contested temple-origin claim and the court case on purpose.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "religion",
+  "tags": [
+   "area",
+   "sufi",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 79.1234,
+   "lat": 28.0367
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia centre point for Budaun town",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Nizamuddin_Auliya",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Delhi's great Sufi saint was born in Budaun",
+    "shortDescription": "Nizamuddin Auliya, a famous Chishti Sufi saint, was born in Budaun. He is buried in Delhi.",
+    "longDescription": "The town you are passing, Budaun, is where Nizamuddin Auliya was born. He is one of the best known saints of the Chishti Sufi order. He later made Delhi his home and is buried there, at the Nizamuddin Dargah. In Budaun, an old shrine is said to hold the graves of his father and grandfather.",
+    "narrationHint": "Pause after the saint's name."
+   },
+   "hi": {
+    "title": "दिल्ली के मशहूर सूफ़ी संत बदायूँ में पैदा हुए",
+    "shortDescription": "चिश्ती सिलसिले के मशहूर सूफ़ी संत निज़ामुद्दीन औलिया का जन्म बदायूँ में हुआ था। उनकी दरगाह दिल्ली में है।",
+    "longDescription": "आप जिस शहर से गुज़र रहे हैं, बदायूँ, वहीं निज़ामुद्दीन औलिया पैदा हुए थे। वे चिश्ती सूफ़ी सिलसिले के सबसे जाने-माने संतों में से हैं। बाद में उन्होंने दिल्ली को अपना घर बनाया और वहीं निज़ामुद्दीन दरगाह में दफ़न हैं। बदायूँ में एक पुरानी दरगाह है, जहाँ माना जाता है कि उनके पिता और दादा की क़ब्रें हैं।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Live History India. Birth year left out because the second source does not give it. Shrine claim has one source, worded 'said to'. Pin is town centre.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 79.1234,
+   "lat": 28.0367
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia centre point for Budaun town",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Abd_al-Qadir_Badayuni",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Budaun historian who criticised Akbar",
+    "shortDescription": "Abdul Qadir Badauni, born in Budaun, wrote a sharp history of Akbar's reign. It was kept hidden until after Akbar died.",
+    "longDescription": "Budaun was home to a historian who wrote what his emperor did not want to read. Abdul Qadir Badauni was born here around 1540 and worked at Akbar's court. His history of Muslim India was sharp about Akbar's religious ideas. He finished it around 1595. It was kept hidden until the time of Jahangir.",
+    "narrationHint": "Keep a calm tone."
+   },
+   "hi": {
+    "title": "बदायूँ का वह इतिहासकार जिसने अकबर की आलोचना की",
+    "shortDescription": "बदायूँ में पैदा हुए अब्दुल क़ादिर बदायूनी ने अकबर के दौर का तीखा इतिहास लिखा। वह अकबर के जाने तक छिपाकर रखा गया।",
+    "longDescription": "बदायूँ में एक ऐसा इतिहासकार हुआ, जिसने वह लिखा जो बादशाह पढ़ना नहीं चाहते थे। अब्दुल क़ादिर बदायूनी का जन्म यहाँ करीब 1540 में हुआ था और वे अकबर के दरबार में काम करते थे। हिंदुस्तान के मुसलमान शासकों के बारे में उनकी किताब अकबर के धार्मिक विचारों पर तीखी थी। उन्होंने उसे करीब 1595 में पूरा किया। वह जहाँगीर के समय तक छिपी रही।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Banglapedia. Birth year given as 'around 1540' because sources vary (1540 vs 1541-42). Pin is town centre.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 79.1234,
+   "lat": 28.0367
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia centre point for Budaun town",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Alam_Shah",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "A king of Delhi left his throne for Budaun",
+    "shortDescription": "Alauddin Alam Shah, the last Sayyid ruler of Delhi, retired to Budaun around 1448 and lived here until he died.",
+    "longDescription": "A king of Delhi once left his throne for Budaun. Alauddin Alam Shah, the last Sayyid ruler, left Delhi around 1448 and retired here. Bahlul Lodi took charge of Delhi but let Alam Shah keep Budaun for life. He died in the town in 1478. An old tomb group in Budaun is said to hold his grave.",
+    "narrationHint": "Tell it as a short story of a king who stepped aside."
+   },
+   "hi": {
+    "title": "दिल्ली के एक बादशाह ने गद्दी छोड़कर बदायूँ चुना",
+    "shortDescription": "सैयद वंश के आख़िरी शासक अलाउद्दीन आलम शाह करीब 1448 में बदायूँ आ बसे और यहीं रहे।",
+    "longDescription": "दिल्ली के एक बादशाह ने कभी गद्दी छोड़कर बदायूँ को चुना था। सैयद वंश के आख़िरी शासक अलाउद्दीन आलम शाह करीब 1448 में दिल्ली छोड़कर यहाँ आ बसे। बहलोल लोदी ने दिल्ली संभाली, पर आलम शाह को ज़िंदगी भर बदायूँ रखने दिया। 1478 में उनकी मौत इसी शहर में हुई। बदायूँ के एक पुराने मक़बरे के बारे में कहा जाता है कि उसमें उनकी क़ब्र है।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Live History India. Tomb claim is one source, worded 'said to'. Pin is town centre.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "film-music",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 79.1234,
+   "lat": 28.0367
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia centre point for Budaun town",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shakeel_Badayuni",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Budaun gave Hindi cinema a great song writer",
+    "shortDescription": "Shakeel Badayuni, the film lyricist, was born in Budaun. His pen name carries the town's name.",
+    "longDescription": "Budaun gave Hindi films one of their great song writers. Shakeel Badayuni was born here, and his pen name carries the town's name. He wrote songs for Naushad in films like Mughal-e-Azam and Mother India. He won the Filmfare award for best lyricist three years in a row. His first film was Dard, in 1947.",
+    "narrationHint": "Keep the film names clear."
+   },
+   "hi": {
+    "title": "बदायूँ ने हिंदी फ़िल्मों को एक बड़ा गीतकार दिया",
+    "shortDescription": "फ़िल्मी गीतकार शकील बदायूनी का जन्म बदायूँ में हुआ था। उनके नाम में इसी शहर का नाम है।",
+    "longDescription": "बदायूँ ने हिंदी फ़िल्मों को एक बड़ा गीतकार दिया। शकील बदायूनी यहीं पैदा हुए, और उनके नाम में इसी शहर का नाम है। उन्होंने नौशाद के लिए मुग़ल-ए-आज़म और मदर इंडिया जैसी फ़िल्मों के गीत लिखे। उन्होंने लगातार तीन साल फ़िल्मफ़ेयर का सर्वश्रेष्ठ गीतकार पुरस्कार जीता। उनकी पहली फ़िल्म 1947 की दर्द थी।"
+   }
+  },
+  "note": "Two sources: Wikipedia and The Quint. Years of the Filmfare wins left out because The Quint's years are inconsistent. Pin is town centre.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "music"
+  ],
+  "location": {
+   "lng": 78.7511,
+   "lat": 28.0681
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Sahaswan",
+  "confidence": 0.92,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rampur-Sahaswan_gharana",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Sahaswan gave its name to a singing school",
+    "shortDescription": "The Rampur-Sahaswan gharana is named after Sahaswan. Singer Rashid Khan was born here in 1968.",
+    "longDescription": "You are near Sahaswan, a small town with a big name in classical singing. A famous school of khayal, the Rampur-Sahaswan gharana, is named after it, because the family came from here. Its founder was Inayat Hussain Khan. His great-grandson, the singer Rashid Khan, was born in Sahaswan in 1968. He was laid to rest in Budaun in 2024.",
+    "narrationHint": "Name the town clearly at the start."
+   },
+   "hi": {
+    "title": "सहसवान ने शास्त्रीय गायन के एक घराने को अपना नाम दिया",
+    "shortDescription": "रामपुर-सहसवान घराने का नाम सहसवान पर है। गायक राशिद ख़ान का जन्म 1968 में यहीं हुआ था।",
+    "longDescription": "आप सहसवान के पास हैं, जो शास्त्रीय गायन में एक बड़ा नाम है। ख़याल गायकी के मशहूर रामपुर-सहसवान घराने का नाम इसी शहर पर है, क्योंकि परिवार यहीं का था। इसके संस्थापक इनायत हुसैन ख़ान थे। उनके पड़पोते, गायक राशिद ख़ान, का जन्म 1968 में सहसवान में हुआ। 2024 में उन्हें बदायूँ में सुपुर्द-ए-ख़ाक किया गया।"
+   }
+  },
+  "note": "Sources: Wikipedia (gharana), ThePrint, Outlook India (both 2024). Honours left out because sources conflict. Great-grandson fact is from ThePrint and Outlook.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "poetry",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 79.1234,
+   "lat": 28.0367
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia centre point for Budaun town",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Fani_Badayuni",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Urdu poet Fani Badayuni was born in Budaun",
+    "shortDescription": "The Urdu poet Fani Badayuni was born in Badaun in 1879 and later moved to Hyderabad.",
+    "longDescription": "Budaun was the birthplace of the Urdu poet Fani Badayuni, born in 1879. He trained as a lawyer, but he is remembered for his poetry. Later he moved to Hyderabad and worked in education there. He is often called the poet of pain, because his verses speak of loss and sorrow.",
+    "narrationHint": "Read slowly and softly."
+   },
+   "hi": {
+    "title": "उर्दू के शायर फ़ानी बदायूनी बदायूँ में पैदा हुए",
+    "shortDescription": "उर्दू शायर फ़ानी बदायूनी का जन्म 1879 में बदायूँ में हुआ। बाद में वे हैदराबाद चले गए।",
+    "longDescription": "बदायूँ उर्दू शायर फ़ानी बदायूनी की जन्मभूमि है। उनका जन्म 1879 में हुआ था। उन्होंने वकालत पढ़ी, पर उन्हें उनकी शायरी के लिए याद किया जाता है। बाद में वे हैदराबाद गए और वहाँ शिक्षा विभाग में काम किया। उन्हें दर्द का शायर कहा जाता है, क्योंकि उनके शेर ग़म और जुदाई की बात करते हैं।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Rekhta. Death year left out: they disagree (1961 vs 1941). Rekhta says born in Islam Nagar, Badayun district, so the pin is only the district town centre.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "tilhar",
+   "bows"
+  ],
+  "location": {
+   "lng": 79.7381,
+   "lat": 27.9628
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Tilhar",
+  "confidence": 0.85,
+  "sourceName": "Shahjahanpur district official website",
+  "sourceUrl": "https://shahjahanpur.nic.in/?p=1532",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Tilhar, the old town of bows",
+    "shortDescription": "Tilhar is called the oldest town of Shahjahanpur district. It was known for supplying bows to armies.",
+    "longDescription": "Tilhar is called the oldest town in Shahjahanpur district. It is known for an old trade: making bows. The town supplied bows to armies, and its old name was Teer Kaman Nagar, the town of arrows and bows. One account says the bows went to the Mughal armies, in the time of Emperor Jahangir.",
+    "narrationHint": "Say it slowly, as a small local surprise."
+   },
+   "hi": {
+    "title": "तिलहर, तीर-कमान का पुराना शहर",
+    "shortDescription": "तिलहर को शाहजहाँपुर ज़िले का सबसे पुराना शहर कहा जाता है। यहाँ से सेनाओं को धनुष भेजे जाते थे।",
+    "longDescription": "तिलहर को शाहजहाँपुर ज़िले का सबसे पुराना शहर कहा जाता है। यह शहर एक पुराने काम के लिए जाना जाता था, धनुष बनाना। यहाँ से सेनाओं को धनुष भेजे जाते थे, और इसका पुराना नाम तीर कमान नगर था। एक बयान के अनुसार ये धनुष मुग़ल सेनाओं के लिए थे, बादशाह जहाँगीर के समय में।"
+   }
+  },
+  "note": "Sources: Shahjahanpur district site and Wikipedia. Mughal armies and Jahangir come from Wikipedia only (article carries reliability tags), so worded as one account. Founder name differs between the two sources, so left out. Coordinates are Wikipedia's town point.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "pihani",
+   "swords"
+  ],
+  "location": {
+   "lng": 80.2033,
+   "lat": 27.62
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Pihani",
+  "confidence": 0.88,
+  "sourceName": "A Gazetteer of the Province of Oudh (1877-78), Pihani entry",
+  "sourceUrl": "https://archive.org/details/cu31924073057352",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Pihani, once called the Damascus of Oudh",
+    "shortDescription": "In Nawab times Pihani was known for the temper of its sword blades. A fine old double-domed tomb still marks the town.",
+    "longDescription": "This is Pihani. In the days of the Nawabs of Awadh it was called the Damascus of Oudh, because its sword blades were so well tempered. That trade has long gone. A fine old tomb in the town has a double dome on red sandstone pillars, and tamarind trees of huge girth shade it.",
+    "narrationHint": "Pause after the Damascus line."
+   },
+   "hi": {
+    "title": "पिहानी, जिसे अवध का दमिश्क कहा जाता था",
+    "shortDescription": "नवाबों के ज़माने में पिहानी अपनी तलवारों की धार के लिए मशहूर था। यहाँ एक पुराना दोहरे गुंबद वाला मक़बरा है।",
+    "longDescription": "यह पिहानी है। अवध के नवाबों के ज़माने में इसे अवध का दमिश्क कहा जाता था, क्योंकि यहाँ की तलवारों की धार बहुत पक्की होती थी। वह काम अब बहुत पहले ख़त्म हो चुका है। शहर में एक पुराना मक़बरा है, जिसका दोहरा गुंबद लाल बलुआ पत्थर के खंभों पर टिका है। उस पर इमली के विशाल पेड़ छाया करते हैं।"
+   }
+  },
+  "note": "Sources: 1877-78 Oudh Gazetteer (archive.org text, read via its full-text file) and Wikipedia. Wikipedia cites the later 1904 Hardoi gazetteer. Tomb is named in sources as Sadr Jahan's; left unnamed because the sources differ on who else lies there. The gazetteer describes the tomb in the 1870s; Wikipedia describes it in present tense.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "shahabad",
+   "diler-khan"
+  ],
+  "location": {
+   "lng": 79.9333,
+   "lat": 27.65
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Shahabad, Hardoi",
+  "confidence": 0.86,
+  "sourceName": "A Gazetteer of the Province of Oudh (1877-78), Shahabad entry",
+  "sourceUrl": "https://archive.org/details/cu31924073057352",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Shahabad, built in 1677 by an Afghan officer",
+    "shortDescription": "Nawab Diler Khan founded Shahabad in 1677 and built a great brick mansion, the Jama Masjid and a large pond.",
+    "longDescription": "Shahabad was founded in 1677 by Nawab Diler Khan, an Afghan officer in the Mughal army. In the middle of the town he built a large brick mansion called the Bari Deorhi. He also built the Jama Masjid, and a big pond called Narbada. Travellers who passed through in the 1700s and 1800s wrote about the old town.",
+    "narrationHint": "Keep it simple and factual."
+   },
+   "hi": {
+    "title": "शाहाबाद, जिसे 1677 में एक अफ़ग़ान अफ़सर ने बसाया",
+    "shortDescription": "नवाब दिलेर ख़ान ने 1677 में शाहाबाद बसाया। उन्होंने एक बड़ी ईंट की हवेली, जामा मस्जिद और एक बड़ा तालाब बनवाया।",
+    "longDescription": "शाहाबाद को 1677 में नवाब दिलेर ख़ान ने बसाया। वे मुग़ल सेना में एक अफ़ग़ान अफ़सर थे। शहर के बीच में उन्होंने एक बड़ी ईंट की हवेली बनवाई, जिसे बड़ी देवढ़ी कहा जाता था। उन्होंने जामा मस्जिद और नर्बदा नाम का एक बड़ा तालाब भी बनवाया। 1700 और 1800 के दशकों में यहाँ से गुज़रने वाले यात्रियों ने इस पुराने शहर के बारे में लिखा।"
+   }
+  },
+  "note": "Sources: 1877-78 Oudh Gazetteer and Wikipedia. Heber and Tiefenthaler visits are from Wikipedia (Tiefenthaler also in gazetteer). The Bari Deorhi no longer exists per Wikipedia, so the text uses past tense for it. Raid on the local Pande Parwar clan left out on purpose. Shahjahanpur naming story not repeated.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "bilgram",
+   "scholar"
+  ],
+  "location": {
+   "lng": 80.0333,
+   "lat": 27.1833
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Bilgram",
+  "confidence": 0.8,
+  "sourceName": "Wikipedia: Murtada al-Zabidi",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Murtada_al-Zabidi",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "A boy from Bilgram who wrote an Arabic dictionary",
+    "shortDescription": "Murtada al-Zabidi was born in Bilgram in the 1700s. He settled in Egypt and wrote Taj al-Arus, a huge Arabic dictionary.",
+    "longDescription": "Bilgram was the birthplace of Murtada al-Zabidi, a scholar born in the 1700s. His family came from Iraq. He travelled to Yemen, Mecca and Medina, and then settled in Egypt. There he wrote Taj al-Arus, a huge dictionary of Arabic. Rulers across the Muslim world wrote to him and sent him gifts.",
+    "narrationHint": "Let the surprise land: a Hardoi town and a dictionary of Arabic."
+   },
+   "hi": {
+    "title": "बिलग्राम का लड़का, जिसने अरबी का शब्दकोश लिखा",
+    "shortDescription": "मुर्तज़ा अल-ज़बीदी 1700 के दशकों में बिलग्राम में पैदा हुए। वे मिस्र में बसे और उन्होंने ताज अल-अरूस नाम का बड़ा अरबी शब्दकोश लिखा।",
+    "longDescription": "बिलग्राम मुर्तज़ा अल-ज़बीदी की जन्मभूमि है। वे 1700 के दशकों के विद्वान थे। उनका परिवार इराक़ से आया था। वे यमन, मक्का और मदीना गए, और फिर मिस्र में बस गए। वहाँ उन्होंने ताज अल-अरूस लिखी, जो अरबी भाषा का एक बहुत बड़ा शब्दकोश है। मुस्लिम दुनिया के कई शासक उन्हें चिट्ठियाँ और तोहफ़े भेजते थे।"
+   }
+  },
+  "note": "Sources: Wikipedia and the Ilm Gate biography. Britannica (403 error, not opened) and a search summary also say Indian-born, died 1791. Birth year (1732) and death year (1790 or 1791) differ between sources, so text says only 'in the 1700s'. Second source is a religious education site, weaker than ideal; confidence kept at 0.8.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "area",
+   "hardoi",
+   "legend"
+  ],
+  "location": {
+   "lng": 80.1167,
+   "lat": 27.4167
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Hardoi (city centre)",
+  "confidence": 0.78,
+  "sourceName": "Hardoi district court website",
+  "sourceUrl": "https://hardoi.dcourts.gov.in/?p=5859",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "A legend about how Hardoi got its name",
+    "shortDescription": "Tradition links the name Hardoi to the king Hiranyakashipu and to his son Prahlad. Some scholars give a different origin.",
+    "longDescription": "Hardoi has an old story about its name. Tradition says a king named Hiranyakashipu ruled here and told his people to worship him as God. His own son Prahlad refused. The place was called Haridrohi, meaning against God, and that name is said to have worn down to Hardoi. Some scholars give another origin. This is a legend.",
+    "narrationHint": "Tell it as a legend, not as history."
+   },
+   "hi": {
+    "title": "हरदोई का नाम कैसे पड़ा, एक पुरानी कथा",
+    "shortDescription": "परंपरा में हरदोई का नाम राजा हिरण्यकशिपु और उसके बेटे प्रह्लाद से जोड़ा जाता है। कुछ विद्वान नाम की कोई और वजह बताते हैं।",
+    "longDescription": "हरदोई के नाम की एक पुरानी कहानी है। परंपरा के अनुसार यहाँ हिरण्यकशिपु नाम का राजा राज करता था। वह चाहता था कि लोग उसे भगवान मानकर पूजें। उसके अपने बेटे प्रह्लाद ने ऐसा नहीं किया। माना जाता है कि इसी से जगह का नाम हरिद्रोही पड़ा, यानी भगवान का विरोधी, और वही घिसकर हरदोई हो गया। कुछ विद्वान कोई और वजह बताते हैं। यह एक लोककथा है।"
+   }
+  },
+  "note": "Sources: Hardoi district court website (official) and Wikipedia Hardoi. Both present it as belief or tradition. The Wikipedia page flags its history as unreliable. Prahlad Ghat and the Holika pyre claim are only on Wikipedia, so left out. Religious topic; kept neutral.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "nature",
+  "tags": [
+   "sandi",
+   "birds",
+   "lake"
+  ],
+  "location": {
+   "lng": 79.9167,
+   "lat": 27.25
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Sandi Bird Sanctuary",
+  "confidence": 0.78,
+  "sourceName": "Wikipedia: Sandi Bird Sanctuary",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sandi_Bird_Sanctuary",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Sandi lake, full of water birds",
+    "shortDescription": "A big lake near Sandi was already full of water birds in 1824. Today it is a protected bird sanctuary.",
+    "longDescription": "Near the town of Sandi is a large lake that water birds have long loved. In November 1824, Bishop Heber passed through and wrote that a big lake there was swarming with water birds. He also wrote that it was half dry already and would be dry in three months. Today the lake is a protected bird sanctuary.",
+    "narrationHint": "Light and calm; the nature break."
+   },
+   "hi": {
+    "title": "साँडी की झील, पानी के पक्षियों से भरी",
+    "shortDescription": "साँडी के पास की एक बड़ी झील 1824 में भी पानी के पक्षियों से भरी थी। आज वह एक संरक्षित पक्षी विहार है।",
+    "longDescription": "साँडी शहर के पास एक बड़ी झील है, जहाँ पानी के पक्षी बहुत पहले से आते हैं। नवंबर 1824 में बिशप हेबर यहाँ से गुज़रे और उन्होंने लिखा कि वहाँ एक बड़ी झील पानी के पक्षियों से भरी हुई है। उन्होंने यह भी लिखा कि झील आधी सूख चुकी है और 3 महीने में पूरी सूख जाएगी। आज यह झील एक संरक्षित पक्षी विहार है।"
+   }
+  },
+  "note": "Sources: 1877-78 Oudh Gazetteer (quotes Bishop Heber, 1824) and Wikipedia; a UPSC study site confirms 'sanctuary' and 1990. Official Ramsar page returned 502, so Ramsar details and area figures left out. It is not clear that the Heber lake is exactly the present sanctuary lake; text says 'near the town of Sandi' and 'a big lake there'. Sanctuary is several kilometres from the Sandi town point, so no area tag; editor may want one. Wikipedia says best visit December to February; single source, left out.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "craft",
+  "tags": [
+   "area",
+   "shahjahanpur",
+   "zardozi"
+  ],
+  "location": {
+   "lng": 79.91,
+   "lat": 27.88
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia infobox coordinates for Shahjahanpur city",
+  "confidence": 0.83,
+  "sourceName": "Uttar Pradesh One District One Product (ODOP) page for Shahjahanpur",
+  "sourceUrl": "https://odopup.in/en/article/Shahjahanpur",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Shahjahanpur's thread-and-sequin embroidery",
+    "shortDescription": "Shahjahanpur is known for zardozi, embroidery in metal thread. Thousands of workers, many of them women, make sarees, bags and more.",
+    "longDescription": "Shahjahanpur is known for zardozi, a kind of embroidery done with shiny metal thread, sequins and beads. An officer has said more than 12,000 artisans work in it here, and many of them are women. They make sarees, lehengas, bags and other things. Zardozi is the district's chosen craft under the state's One District One Product scheme.",
+    "narrationHint": "Warm tone, a craft you could buy."
+   },
+   "hi": {
+    "title": "शाहजहाँपुर की ज़रदोज़ी का काम",
+    "shortDescription": "शाहजहाँपुर ज़रदोज़ी की कढ़ाई के लिए जाना जाता है। हज़ारों कारीगर, जिनमें कई औरतें हैं, साड़ी, बैग और बहुत कुछ बनाते हैं।",
+    "longDescription": "शाहजहाँपुर ज़रदोज़ी के लिए जाना जाता है। यह चमकदार धातु के धागे, सितारों और मोतियों से की जाने वाली कढ़ाई है। एक अफ़सर के मुताबिक यहाँ 12000 से ज़्यादा कारीगर इस काम से जुड़े हैं, और इनमें कई औरतें हैं। वे साड़ी, लहँगे, बैग और दूसरी चीज़ें बनाते हैं। राज्य की एक ज़िला एक उत्पाद योजना में ज़रदोज़ी इस ज़िले की चुनी हुई कला है।"
+   }
+  },
+  "note": "Sources: official UP ODOP page and The Tribune (datelined Shahjahanpur). Tribune article date not shown on the page; the 12,000 figure is an official's estimate and may be old, so worded 'an officer has said'. The Tribune page does not describe the thread/sequins detail; only ODOP does.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "geography",
+  "tags": [
+   "area",
+   "garra",
+   "ramganga",
+   "rivers",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 80.0,
+   "lat": 27.2833
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Latitude 27 deg 17 min N, longitude 80 deg 0 min E for Sandi town from the 1877-78 Oudh Gazetteer",
+  "confidence": 0.82,
+  "sourceName": "Wikipedia: Deoha",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Deoha",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Garra river and the Ramganga",
+    "shortDescription": "The Garra, called Deoha in the plains, flows past Sandi and joins the Ramganga. The Ramganga is the first big river to join the Ganga from the left.",
+    "longDescription": "The river near Sandi is the Garra. In the hills it has other names, and in the plains it is first called the Deoha. It joins the Ramganga, a river 596 kilometres long. The Ramganga is the first major river to join the Ganga from its left bank, near Kannauj.",
+    "narrationHint": "Plain and steady, a geography moment."
+   },
+   "hi": {
+    "title": "गर्रा नदी और रामगंगा",
+    "shortDescription": "गर्रा नदी, जिसे मैदान में देवहा कहते हैं, साँडी के पास से बहती है और रामगंगा में मिलती है। रामगंगा बाएँ किनारे से गंगा में मिलने वाली पहली बड़ी नदी है।",
+    "longDescription": "साँडी के पास जो नदी बहती है, वह गर्रा है। पहाड़ों में इसके दूसरे नाम हैं, और मैदान में इसे पहले देवहा कहते हैं। यह रामगंगा में मिलती है, जो 596 किलोमीटर लंबी नदी है। रामगंगा बाएँ किनारे से गंगा में मिलने वाली पहली बड़ी नदी है। यह कन्नौज के पास गंगा से मिलती है।"
+   }
+  },
+  "note": "Sources: Wikipedia (Deoha, Ramganga), Central Water Commission page and the 1877-78 Oudh Gazetteer. Where the Ramganga meets the Ganga is given as near Kannauj (CWC) and as a village in Hardoi district (Wikipedia); text says 'near Kannauj'. Does not say the Garra is crossed by the road. Coordinates are the gazetteer's Sandi town point, approximate for a river story.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "freedom-struggle",
+   "poet",
+   "mohan",
+   "unnao",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 80.6746,
+   "lat": 26.7803
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap place point for Mohan, Hasanganj, Unnao",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Hasrat_Mohani",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Mohan, home town of the man behind Inquilab Zindabad",
+    "shortDescription": "Hasrat Mohani, the poet who is credited with the slogan Inquilab Zindabad, was born in Mohan in Unnao district.",
+    "longDescription": "The town of Mohan, in Unnao district, is where the poet Hasrat Mohani was born. He wrote Urdu poetry and edited a newspaper. In 1921 he is credited with coining the slogan Inquilab Zindabad, which means long live the revolution. He is also described as the first person to ask the Congress for complete independence. Later he sat in the Assembly that wrote India's Constitution.",
+    "narrationHint": "Say the slogan slowly, then the town name."
+   },
+   "hi": {
+    "title": "मोहान, इंक़लाब ज़िंदाबाद कहने वाले का शहर",
+    "shortDescription": "इंक़लाब ज़िंदाबाद का नारा देने वाले शायर हसरत मोहानी का जन्म उन्नाव ज़िले के मोहान में हुआ था।",
+    "longDescription": "उन्नाव ज़िले का कस्बा मोहान शायर हसरत मोहानी की जन्मभूमि है। वे उर्दू में शायरी करते थे और अख़बार भी निकालते थे। माना जाता है कि 1921 में उन्होंने इंक़लाब ज़िंदाबाद का नारा दिया। इसका मतलब है, क्रांति ज़िंदा रहे। उन्हें कांग्रेस से पूरी आज़ादी की माँग करने वाला पहला इंसान भी कहा जाता है। बाद में वे उस संविधान सभा के सदस्य बने जिसने भारत का संविधान लिखा।"
+   }
+  },
+  "note": "Two sources besides Wikipedia: Telangana Today (IANS) and Outlook India. Birth year left out (1875 or 1881 depending on source). 'First to ask for complete independence' is worded as 'described as'. Coordinates are the OSM point for Mohan town, so approximate. Mohan is not on the main Kanpur-Lucknow road; told as an area story.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "nature",
+  "tags": [
+   "detour",
+   "bird-sanctuary",
+   "wetland",
+   "nawabganj",
+   "unnao"
+  ],
+  "location": {
+   "lng": 80.6531,
+   "lat": 26.6192
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Nawabganj Bird Sanctuary",
+  "confidence": 0.85,
+  "sourceName": "Incredible India",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/lucknow/nawabganj-bird-sanctuary",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "A winter bird lake just off the Lucknow highway",
+    "shortDescription": "Near Nawabganj, a short detour of a few kilometres from the Kanpur to Lucknow highway, a lake sanctuary has over 250 kinds of birds.",
+    "longDescription": "Near Nawabganj, a short detour of a few kilometres off the Kanpur to Lucknow highway, there is a lake with a bird sanctuary. More than 250 kinds of birds have been recorded here. In winter, geese and ducks such as the greylag goose and the pintail arrive from far away. Sarus cranes stay all year. The sanctuary is now named after Chandra Shekhar Azad.",
+    "narrationHint": "Mention it is a short detour and best in winter."
+   },
+   "hi": {
+    "title": "लखनऊ हाईवे के पास सर्दियों में पक्षियों की झील",
+    "shortDescription": "नवाबगंज के पास, कानपुर लखनऊ हाईवे से कुछ किलोमीटर हटकर, एक झील है जहाँ 250 से ज़्यादा तरह के पक्षी आते हैं।",
+    "longDescription": "नवाबगंज के पास, कानपुर से लखनऊ वाले हाईवे से कुछ किलोमीटर हटकर, एक झील पर पक्षी विहार है। यहाँ 250 से ज़्यादा तरह के पक्षी दर्ज किए गए हैं। सर्दियों में दूर से ग्रेलैग गूज़ और पिनटेल जैसी बत्तख़ें और हंस आते हैं। सारस पूरे साल यहीं रहते हैं। अब इस विहार का नाम चंद्रशेखर आज़ाद के नाम पर है।"
+   }
+  },
+  "note": "Sources: Incredible India (official tourism) and the Unnao district site, plus Wikipedia. Doubt: I could not measure the exact distance from the highway to the lake (Overpass was down); text says 'a few kilometres'. Please check on a map and fix the number if it is not 2 to 4 km. Area figure (about 225 hectares) and Ramsar date left out because only one source was opened. Wikipedia gives the 2015 rename date; not used.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "badarka",
+   "unnao",
+   "mughal-era",
+   "imambara"
+  ],
+  "location": {
+   "lng": 80.49,
+   "lat": 26.46
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia coordinates for Badarka village (about 11 km south of Unnao)",
+  "confidence": 0.78,
+  "sourceName": "Unnao district website",
+  "sourceUrl": "https://unnao.nic.in/places-of-interest/",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Badarka, the village whose pillars went to Lucknow",
+    "shortDescription": "South of Unnao, the village of Badarka was founded in 1643 by a Mughal official. Pillars from his hall are said to have gone to an Imambara in Lucknow.",
+    "longDescription": "South of Unnao, near Achalganj, lies the village of Badarka. It was founded in 1643 by Raja Harbans, an official at the court of Shah Jahan. His hall had carved pillars. Later they are said to have been taken to Lucknow and used for an Imambara there. The family of Chandra Shekhar Azad is also said to come from this village.",
+    "narrationHint": "Keep a calm tone, and say 'said to' for the pillars and the Azad link."
+   },
+   "hi": {
+    "title": "बदरका, वह गाँव जिसके खंभे लखनऊ गए",
+    "shortDescription": "उन्नाव के दक्षिण में बदरका गाँव 1643 में एक मुग़ल अफ़सर ने बसाया था। माना जाता है कि उसके दरबार के खंभे लखनऊ के एक इमामबाड़े में लगे।",
+    "longDescription": "उन्नाव के दक्षिण में अचलगंज के पास बदरका नाम का गाँव है। इसे 1643 में राजा हरबंस ने बसाया था, जो शाहजहाँ के दरबार में अफ़सर थे। उनके दरबार में नक़्क़ाशीदार खंभे थे। माना जाता है कि बाद में उन्हें लखनऊ ले जाकर वहाँ के एक इमामबाड़े में लगाया गया। कहा जाता है कि चंद्रशेखर आज़ाद का परिवार भी इसी गाँव का था।"
+   }
+  },
+  "note": "Sources: Unnao district website and Wikipedia (Wikipedia page has cleanup tags and contradicts itself on direction, 15 km north or south; the district site says 11 km south, used here). The Azad link has one source only (Wikipedia), so it is worded 'said to'. A 2011 DNA India article calls Badarka Azad's birthplace; that is wrong (he was born in Bhabra, Madhya Pradesh), so not used. Coordinates are approximate village point. Told as an area story, not a road story.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "1857",
+   "unnao",
+   "lucknow-road"
+  ],
+  "location": {
+   "lng": 80.4871,
+   "lat": 26.5436
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Unnao city",
+  "confidence": 0.88,
+  "sourceName": "Dictionary of National Biography (Wikisource)",
+  "sourceUrl": "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Havelock,_Henry",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Unnao, where Havelock fought twice in one day",
+    "shortDescription": "On 29 July 1857, General Havelock beat rebel troops at Unnao, then fought again at Bashiratganj, six miles on the road to Lucknow.",
+    "longDescription": "Unnao stood on the road to Lucknow in 1857. On 29 July that year, General Henry Havelock's small column met rebel troops here and won. The column then marched about six miles to Bashiratganj and fought a second battle the same day. Even so, Havelock could not hold the road. He reached Lucknow only on 25 September, after he was reinforced.",
+    "narrationHint": "Tell it as a march along the road the listener is driving."
+   },
+   "hi": {
+    "title": "उन्नाव, जहाँ हैवलॉक एक दिन में दो बार लड़ा",
+    "shortDescription": "29 जुलाई 1857 को जनरल हैवलॉक ने उन्नाव में बाग़ी फ़ौज को हराया। फिर लखनऊ की राह पर 6 मील आगे बशीरतगंज में दोबारा लड़ाई हुई।",
+    "longDescription": "1857 में उन्नाव लखनऊ जाने वाली सड़क पर पड़ता था। 29 जुलाई को जनरल हेनरी हैवलॉक की छोटी फ़ौज यहाँ बाग़ी सिपाहियों से भिड़ी और जीत गई। इसके बाद फ़ौज क़रीब 6 मील चलकर बशीरतगंज पहुँची और उसी दिन दूसरी लड़ाई लड़ी। फिर भी हैवलॉक सड़क पर टिक नहीं सका। मदद मिलने के बाद वह 25 सितंबर को ही लखनऊ पहुँच पाया।"
+   }
+  },
+  "note": "Two main sources: the Dictionary of National Biography and Kaye and Malleson's history of the Indian Mutiny (both older British accounts; the story keeps to facts they agree on). The 25 September date is from Wikipedia plus the DNB account of the relief. Violence is mentioned only as 'battle'. Told as an area story at Unnao town. Doubt: the DNB says Havelock's 'nineteen guns' total and Kaye says fifteen at Unnao; numbers left out.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "archaeology",
+   "bangarmau",
+   "shiva",
+   "unnao",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 80.215,
+   "lat": 26.8916
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Bangarmau town; Sanchankot is a mound close to the town",
+  "confidence": 0.8,
+  "sourceName": "Times of India via History News Network",
+  "sourceUrl": "https://www.historynewsnetwork.org/article/63633",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Sanchankot, an old brick Shiva temple near Bangarmau",
+    "shortDescription": "Near Bangarmau, a mound called Sanchankot hides brick temples about 2,000 years old, dug up by Lucknow University.",
+    "longDescription": "Near Bangarmau, a mound called Sanchankot holds old brick temples. A team from Lucknow University dug here and found them. They are said to be about 2,000 years old and linked to Lord Shiva. In December 2008 the team found a clay seal with the words Kaalanjar peeth in the Brahmi script. Many Indian brick temples are much younger.",
+    "narrationHint": "Say it is a mound, not a standing temple, so nobody expects to see a building."
+   },
+   "hi": {
+    "title": "संचनकोट, बांगरमऊ के पास ईंटों का पुराना शिव मंदिर",
+    "shortDescription": "बांगरमऊ के पास संचनकोट नाम के टीले में क़रीब 2,000 साल पुराने ईंट के मंदिर मिले हैं। खुदाई लखनऊ विश्वविद्यालय ने की थी।",
+    "longDescription": "बांगरमऊ के पास संचनकोट नाम का एक टीला है। यहाँ पुराने ईंट के मंदिर मिले हैं। लखनऊ विश्वविद्यालय की टीम ने यहाँ खुदाई की थी। माना जाता है कि ये मंदिर क़रीब 2,000 साल पुराने हैं और भगवान शिव से जुड़े हैं। दिसंबर 2008 में टीम को मिट्टी की एक मुहर मिली। उस पर ब्राह्मी लिपि में कालंजर पीठ लिखा है। भारत के ज़्यादातर ईंट के मंदिर इससे काफ़ी नए हैं।"
+   }
+  },
+  "note": "Sources: Times of India report (via History News Network) and Oriental Thane (a 2009 news page), plus Wikipedia and the district site. Wikipedia says ASI dug it; the two news reports say Lucknow University, which I used. The '600 acres' figure in the news was left out as unclear. Both news pieces are from 2009, so the finding is old but still the standard account. Coordinates are Bangarmau town, not the mound (I found no coordinates for it), so approximate. Please check that Sanchankot is within 5 km of the town centre; the district site puts Navadevakula about 3 km north-west.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 77.817,
+   "lat": 28.833
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Village centre of Ajrara from Wikipedia (28.833 N, 77.817 E); about 1.4 km from the expressway line",
+  "confidence": 0.85,
+  "sourceName": "Scroll.in",
+  "sourceUrl": "https://scroll.in/article/820739/scroll_in",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Ajrara, the village that gave tabla a style",
+    "shortDescription": "Ajrara, a village near Kharkhoda in Meerut district, gave its name to one of the main tabla styles. Two brothers, Kallu Khan and Miru Khan, started it.",
+    "longDescription": "The village of Ajrara lies close to the road here, near Kharkhoda, about 20 kilometres from Meerut. It gave its name to the Ajrara style of tabla playing. Two brothers, Kallu Khan and Miru Khan, started it in the late eighteenth or early nineteenth century. They learned in Delhi under Ustad Sitab Khan, then came home. Their style is known for the swaying sound of the left-hand drum.",
+    "narrationHint": "Say it warmly; name Ajrara and Kharkhoda so the listener can place the village."
+   },
+   "hi": {
+    "title": "अजराड़ा, वो गाँव जिसने तबले को अपना अंदाज़ दिया",
+    "shortDescription": "मेरठ ज़िले में खरखौदा के पास का गाँव अजराड़ा तबले के एक मुख्य घराने का नाम है। इसे दो भाइयों, कल्लू ख़ान और मीरू ख़ान, ने शुरू किया।",
+    "longDescription": "अजराड़ा गाँव यहाँ सड़क के पास है, खरखौदा के नज़दीक, मेरठ से करीब 20 किलोमीटर दूर। इसी गाँव के नाम पर तबला बजाने के अजराड़ा घराने का नाम पड़ा। दो भाइयों, कल्लू ख़ान और मीरू ख़ान, ने इसे 18वीं सदी के आख़िर या 19वीं सदी की शुरुआत में शुरू किया। उन्होंने दिल्ली में उस्ताद सीताब ख़ान से सीखा और फिर गाँव लौट आए। इस घराने की पहचान बाएँ हाथ के बायाँ तबले की झूलती आवाज़ से है।"
+   }
+  },
+  "note": "Two sources: Scroll.in (Aneesh Pradhan, 5 Nov 2016) and Wikipedia (Ajrara and Ajrara gharana). Date worded as late 18th or early 19th century because sources differ. Village centre pin is 1.4 km from the road by nearline.py (km 10). Some travel pages wrongly place Ajrara in Ghaziabad district. Text says 'close to the road', not on it.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area"
+  ],
+  "location": {
+   "lng": 80.1483,
+   "lat": 27.0421
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia infobox for Mallawan town centre; 1.9 km from the expressway line by nearline.py",
+  "confidence": 0.85,
+  "sourceName": "Hardoi district website",
+  "sourceUrl": "https://hardoi.nic.in/about-district/history/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Mallawan was once the capital of Hardoi district",
+    "shortDescription": "After the British took over Awadh in 1856, Mallawan was the first headquarters of Hardoi district. The district was first named after it.",
+    "longDescription": "The town of Mallawan lies close to the Ganga Expressway, near Bilgram in Hardoi district. In 1856 the British took over Awadh and formed a new district here. They set its headquarters in Mallawan and first called it Mallanwan district. After the uprising of 1857, the office moved to Hardoi. Few people passing by today know this small town once ran the whole district.",
+    "narrationHint": "Say it calmly, as a surprise about a quiet town."
+   },
+   "hi": {
+    "title": "मल्लावां कभी हरदोई ज़िले का मुख्यालय था",
+    "shortDescription": "1856 में अंग्रेज़ों ने अवध पर क़ब्ज़ा किया, तब मल्लावां हरदोई ज़िले का पहला मुख्यालय बना। ज़िले का पहला नाम भी इसी के नाम पर था।",
+    "longDescription": "मल्लावां क़स्बा गंगा एक्सप्रेसवे के पास है, हरदोई ज़िले में बिलग्राम के नज़दीक। 1856 में अंग्रेज़ों ने अवध पर क़ब्ज़ा किया और यहाँ नया ज़िला बनाया। उन्होंने मल्लावां को मुख्यालय बनाया और ज़िले को पहले मल्लानवां ज़िला कहा। 1857 की बग़ावत के बाद दफ़्तर हरदोई चला गया। आज यहाँ से गुज़रने वाले कम लोग जानते हैं कि यह छोटा क़स्बा कभी पूरा ज़िला चलाता था।"
+   }
+  },
+  "note": "Sources read: hardoi.nic.in history page and Wikipedia Hardoi district (plus Patrika 2018 for 1857 HQ). Town is at km 346, 1.9 km off the road line, just outside the km 260-345 stretch. The date 1856 and the district name rest on Wikipedia only; hardoi.nic.in confirms only that Mallawa was the earlier headquarters. Not independently confirmed from Nevill's 1904 gazetteer (could not read the PDF).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "expressway",
+   "length",
+   "districts"
+  ],
+  "location": {
+   "lng": 79.24371,
+   "lat": 28.09864
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Middle of the road, near Budaun (Wikipedia)",
+  "confidence": 0.93,
+  "sourceName": "UPEIDA",
+  "sourceUrl": "https://upeida.up.gov.in/en/page/ganga-expressway",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "title": "Ganga Expressway: 594 kilometres across 12 districts",
+  "shortDescription": "The Ganga Expressway is the longest expressway in Uttar Pradesh. It runs from Meerut to Prayagraj.",
+  "longDescription": "This road runs about 594 kilometres from Meerut to Prayagraj. It is the longest expressway in Uttar Pradesh. It passes through 12 districts: Meerut, Hapur, Bulandshahr, Amroha, Sambhal, Budaun, Shahjahanpur, Hardoi, Unnao, Rae Bareli, Pratapgarh and Prayagraj. One fast road now joins the west of the state with the east.",
+  "narrationHint": "Whole-road overview.",
+  "translations": {
+   "en": {
+    "title": "Ganga Expressway: 594 kilometres across 12 districts",
+    "shortDescription": "The Ganga Expressway is the longest expressway in Uttar Pradesh. It runs from Meerut to Prayagraj.",
+    "longDescription": "This road runs about 594 kilometres from Meerut to Prayagraj. It is the longest expressway in Uttar Pradesh. It passes through 12 districts: Meerut, Hapur, Bulandshahr, Amroha, Sambhal, Budaun, Shahjahanpur, Hardoi, Unnao, Rae Bareli, Pratapgarh and Prayagraj. One fast road now joins the west of the state with the east."
+   },
+   "hi": {
+    "title": "गंगा एक्सप्रेसवे: 12 जिलों से 594 किलोमीटर",
+    "shortDescription": "गंगा एक्सप्रेसवे उत्तर प्रदेश का सबसे लंबा एक्सप्रेसवे है। यह मेरठ से प्रयागराज तक जाता है।",
+    "longDescription": "यह सड़क मेरठ से प्रयागराज तक करीब 594 किलोमीटर लंबी है। यह उत्तर प्रदेश का सबसे लंबा एक्सप्रेसवे है। यह 12 जिलों से गुज़रती है: मेरठ, हापुड़, बुलंदशहर, अमरोहा, संभल, बदायूँ, शाहजहाँपुर, हरदोई, उन्नाव, रायबरेली, प्रतापगढ़ और प्रयागराज। एक तेज़ सड़क अब राज्य के पश्चिम को पूरब से जोड़ती है।"
+   }
+  },
+  "note": "Two sources: UPEIDA and All India Radio News. Wikipedia agrees. Business Today lists Farrukhabad and Kannauj instead of Sambhal and Prayagraj, so district list follows UPEIDA, AIR and Wikipedia.",
+  "routeLine": [
+   [
+    77.74014,
+    28.86767
+   ],
+   [
+    77.74127,
+    28.86717
+   ],
+   [
+    77.74097,
+    28.86938
+   ],
+   [
+    77.73997,
+    28.86991
+   ],
+   [
+    77.73907,
+    28.86941
+   ],
+   [
+    77.73892,
+    28.86827
+   ],
+   [
+    77.74033,
+    28.8653
+   ],
+   [
+    77.75189,
+    28.86224
+   ],
+   [
+    77.75778,
+    28.85965
+   ],
+   [
+    77.7629,
+    28.85661
+   ],
+   [
+    77.76937,
+    28.85146
+   ],
+   [
+    77.78293,
+    28.83766
+   ],
+   [
+    77.78644,
+    28.83485
+   ],
+   [
+    77.7956,
+    28.8285
+   ],
+   [
+    77.80568,
+    28.82357
+   ],
+   [
+    77.8137,
+    28.82068
+   ],
+   [
+    77.85473,
+    28.80847
+   ],
+   [
+    77.91782,
+    28.79847
+   ],
+   [
+    77.92869,
+    28.79433
+   ],
+   [
+    77.93716,
+    28.78894
+   ],
+   [
+    77.94379,
+    28.78263
+   ],
+   [
+    77.94928,
+    28.77477
+   ],
+   [
+    77.95104,
+    28.77102
+   ],
+   [
+    77.95677,
+    28.75449
+   ],
+   [
+    77.96519,
+    28.73778
+   ],
+   [
+    77.96596,
+    28.73389
+   ],
+   [
+    77.96583,
+    28.73109
+   ],
+   [
+    77.95835,
+    28.70225
+   ],
+   [
+    77.95717,
+    28.69624
+   ],
+   [
+    77.95711,
+    28.69303
+   ],
+   [
+    77.95847,
+    28.68761
+   ],
+   [
+    77.96145,
+    28.6827
+   ],
+   [
+    77.96585,
+    28.67859
+   ],
+   [
+    77.9707,
+    28.67621
+   ],
+   [
+    77.97661,
+    28.67473
+   ],
+   [
+    77.98221,
+    28.67475
+   ],
+   [
+    78.00743,
+    28.67856
+   ],
+   [
+    78.02806,
+    28.68088
+   ],
+   [
+    78.05514,
+    28.68509
+   ],
+   [
+    78.06392,
+    28.68571
+   ],
+   [
+    78.07325,
+    28.68542
+   ],
+   [
+    78.10699,
+    28.68007
+   ],
+   [
+    78.1464,
+    28.66834
+   ],
+   [
+    78.15991,
+    28.66591
+   ],
+   [
+    78.17444,
+    28.66558
+   ],
+   [
+    78.22183,
+    28.66627
+   ],
+   [
+    78.24084,
+    28.66711
+   ],
+   [
+    78.25051,
+    28.66672
+   ],
+   [
+    78.26224,
+    28.66455
+   ],
+   [
+    78.2818,
+    28.65833
+   ],
+   [
+    78.28683,
+    28.65722
+   ],
+   [
+    78.31642,
+    28.65579
+   ],
+   [
+    78.32765,
+    28.65416
+   ],
+   [
+    78.34021,
+    28.65061
+   ],
+   [
+    78.35112,
+    28.64574
+   ],
+   [
+    78.36014,
+    28.64022
+   ],
+   [
+    78.36755,
+    28.63426
+   ],
+   [
+    78.39165,
+    28.61183
+   ],
+   [
+    78.41323,
+    28.58871
+   ],
+   [
+    78.41845,
+    28.58437
+   ],
+   [
+    78.42287,
+    28.58167
+   ],
+   [
+    78.42748,
+    28.57961
+   ],
+   [
+    78.46271,
+    28.56815
+   ],
+   [
+    78.47408,
+    28.56316
+   ],
+   [
+    78.48189,
+    28.55853
+   ],
+   [
+    78.51597,
+    28.53247
+   ],
+   [
+    78.51891,
+    28.52915
+   ],
+   [
+    78.52273,
+    28.52346
+   ],
+   [
+    78.53052,
+    28.50215
+   ],
+   [
+    78.53539,
+    28.49229
+   ],
+   [
+    78.54881,
+    28.47126
+   ],
+   [
+    78.55349,
+    28.46632
+   ],
+   [
+    78.55859,
+    28.46223
+   ],
+   [
+    78.56553,
+    28.45807
+   ],
+   [
+    78.57003,
+    28.45609
+   ],
+   [
+    78.60233,
+    28.44747
+   ],
+   [
+    78.61411,
+    28.44354
+   ],
+   [
+    78.62547,
+    28.43842
+   ],
+   [
+    78.63266,
+    28.43432
+   ],
+   [
+    78.63967,
+    28.4297
+   ],
+   [
+    78.66984,
+    28.4074
+   ],
+   [
+    78.70377,
+    28.38909
+   ],
+   [
+    78.71413,
+    28.38087
+   ],
+   [
+    78.73217,
+    28.36332
+   ],
+   [
+    78.73736,
+    28.35928
+   ],
+   [
+    78.74699,
+    28.35337
+   ],
+   [
+    78.75236,
+    28.35069
+   ],
+   [
+    78.76308,
+    28.34674
+   ],
+   [
+    78.78152,
+    28.34149
+   ],
+   [
+    78.78961,
+    28.3388
+   ],
+   [
+    78.80027,
+    28.33445
+   ],
+   [
+    78.80718,
+    28.33116
+   ],
+   [
+    78.81824,
+    28.32483
+   ],
+   [
+    78.84555,
+    28.30782
+   ],
+   [
+    78.85324,
+    28.30196
+   ],
+   [
+    78.85751,
+    28.29803
+   ],
+   [
+    78.88125,
+    28.27303
+   ],
+   [
+    78.88523,
+    28.27001
+   ],
+   [
+    78.88895,
+    28.26799
+   ],
+   [
+    78.89607,
+    28.26516
+   ],
+   [
+    78.92334,
+    28.25778
+   ],
+   [
+    78.95618,
+    28.24983
+   ],
+   [
+    78.96503,
+    28.24562
+   ],
+   [
+    78.9681,
+    28.24349
+   ],
+   [
+    78.97385,
+    28.23803
+   ],
+   [
+    78.99805,
+    28.20732
+   ],
+   [
+    79.01417,
+    28.1879
+   ],
+   [
+    79.01879,
+    28.18405
+   ],
+   [
+    79.02422,
+    28.18072
+   ],
+   [
+    79.03196,
+    28.17768
+   ],
+   [
+    79.03936,
+    28.17619
+   ],
+   [
+    79.07711,
+    28.17549
+   ],
+   [
+    79.08408,
+    28.17478
+   ],
+   [
+    79.09096,
+    28.17344
+   ],
+   [
+    79.10135,
+    28.17027
+   ],
+   [
+    79.14024,
+    28.15432
+   ],
+   [
+    79.1581,
+    28.14973
+   ],
+   [
+    79.18499,
+    28.14522
+   ],
+   [
+    79.19442,
+    28.14241
+   ],
+   [
+    79.20158,
+    28.1388
+   ],
+   [
+    79.22367,
+    28.12529
+   ],
+   [
+    79.22989,
+    28.12008
+   ],
+   [
+    79.23416,
+    28.11479
+   ],
+   [
+    79.24877,
+    28.09008
+   ],
+   [
+    79.25323,
+    28.08376
+   ],
+   [
+    79.25876,
+    28.07791
+   ],
+   [
+    79.2682,
+    28.07067
+   ],
+   [
+    79.27934,
+    28.06524
+   ],
+   [
+    79.3037,
+    28.05639
+   ],
+   [
+    79.3435,
+    28.03664
+   ],
+   [
+    79.36218,
+    28.02451
+   ],
+   [
+    79.37094,
+    28.01748
+   ],
+   [
+    79.37819,
+    28.00982
+   ],
+   [
+    79.39229,
+    27.99116
+   ],
+   [
+    79.39998,
+    27.98528
+   ],
+   [
+    79.42884,
+    27.97148
+   ],
+   [
+    79.45178,
+    27.95886
+   ],
+   [
+    79.48112,
+    27.94374
+   ],
+   [
+    79.48538,
+    27.94049
+   ],
+   [
+    79.48983,
+    27.93594
+   ],
+   [
+    79.49335,
+    27.93059
+   ],
+   [
+    79.49566,
+    27.92499
+   ],
+   [
+    79.50003,
+    27.90908
+   ],
+   [
+    79.5037,
+    27.89897
+   ],
+   [
+    79.51613,
+    27.87591
+   ],
+   [
+    79.5205,
+    27.87025
+   ],
+   [
+    79.52545,
+    27.86562
+   ],
+   [
+    79.53211,
+    27.86088
+   ],
+   [
+    79.53753,
+    27.85809
+   ],
+   [
+    79.58356,
+    27.83778
+   ],
+   [
+    79.5889,
+    27.83412
+   ],
+   [
+    79.60521,
+    27.81997
+   ],
+   [
+    79.6099,
+    27.81728
+   ],
+   [
+    79.66552,
+    27.79083
+   ],
+   [
+    79.67296,
+    27.78452
+   ],
+   [
+    79.67712,
+    27.77934
+   ],
+   [
+    79.68037,
+    27.77296
+   ],
+   [
+    79.68139,
+    27.76966
+   ],
+   [
+    79.68568,
+    27.74997
+   ],
+   [
+    79.69626,
+    27.72481
+   ],
+   [
+    79.69776,
+    27.71987
+   ],
+   [
+    79.70012,
+    27.70277
+   ],
+   [
+    79.70348,
+    27.66243
+   ],
+   [
+    79.70526,
+    27.65468
+   ],
+   [
+    79.72026,
+    27.62262
+   ],
+   [
+    79.72483,
+    27.61506
+   ],
+   [
+    79.74066,
+    27.59286
+   ],
+   [
+    79.74474,
+    27.5849
+   ],
+   [
+    79.74794,
+    27.57576
+   ],
+   [
+    79.75325,
+    27.55268
+   ],
+   [
+    79.75925,
+    27.51527
+   ],
+   [
+    79.75932,
+    27.50709
+   ],
+   [
+    79.7571,
+    27.49036
+   ],
+   [
+    79.75739,
+    27.48345
+   ],
+   [
+    79.75853,
+    27.47845
+   ],
+   [
+    79.76506,
+    27.45914
+   ],
+   [
+    79.77001,
+    27.45122
+   ],
+   [
+    79.78105,
+    27.4391
+   ],
+   [
+    79.7908,
+    27.42882
+   ],
+   [
+    79.81163,
+    27.40885
+   ],
+   [
+    79.81597,
+    27.40389
+   ],
+   [
+    79.8191,
+    27.39913
+   ],
+   [
+    79.82173,
+    27.39358
+   ],
+   [
+    79.82851,
+    27.36908
+   ],
+   [
+    79.8309,
+    27.36353
+   ],
+   [
+    79.8341,
+    27.35826
+   ],
+   [
+    79.83843,
+    27.35304
+   ],
+   [
+    79.85402,
+    27.33757
+   ],
+   [
+    79.87795,
+    27.3151
+   ],
+   [
+    79.89626,
+    27.29485
+   ],
+   [
+    79.91305,
+    27.27394
+   ],
+   [
+    79.92445,
+    27.25063
+   ],
+   [
+    79.9284,
+    27.24472
+   ],
+   [
+    79.93217,
+    27.24076
+   ],
+   [
+    79.9362,
+    27.23758
+   ],
+   [
+    79.94876,
+    27.22941
+   ],
+   [
+    79.95552,
+    27.2262
+   ],
+   [
+    79.96489,
+    27.22386
+   ],
+   [
+    79.99498,
+    27.2218
+   ],
+   [
+    80.00664,
+    27.21944
+   ],
+   [
+    80.01364,
+    27.2169
+   ],
+   [
+    80.05146,
+    27.2004
+   ],
+   [
+    80.05995,
+    27.19508
+   ],
+   [
+    80.06537,
+    27.18963
+   ],
+   [
+    80.0695,
+    27.18331
+   ],
+   [
+    80.07582,
+    27.16746
+   ],
+   [
+    80.0852,
+    27.14631
+   ],
+   [
+    80.08675,
+    27.14104
+   ],
+   [
+    80.09275,
+    27.10894
+   ],
+   [
+    80.09821,
+    27.08792
+   ],
+   [
+    80.10005,
+    27.08295
+   ],
+   [
+    80.10239,
+    27.07873
+   ],
+   [
+    80.11269,
+    27.06396
+   ],
+   [
+    80.12811,
+    27.03955
+   ],
+   [
+    80.13913,
+    27.02396
+   ],
+   [
+    80.14473,
+    27.02001
+   ],
+   [
+    80.15115,
+    27.01812
+   ],
+   [
+    80.15591,
+    27.01797
+   ],
+   [
+    80.17339,
+    27.01988
+   ],
+   [
+    80.17794,
+    27.01957
+   ],
+   [
+    80.18197,
+    27.01856
+   ],
+   [
+    80.22115,
+    26.99921
+   ],
+   [
+    80.26677,
+    26.98361
+   ],
+   [
+    80.27425,
+    26.98053
+   ],
+   [
+    80.28199,
+    26.9766
+   ],
+   [
+    80.30979,
+    26.95923
+   ],
+   [
+    80.31527,
+    26.95456
+   ],
+   [
+    80.34326,
+    26.92722
+   ],
+   [
+    80.34432,
+    26.92678
+   ],
+   [
+    80.34623,
+    26.92709
+   ],
+   [
+    80.34711,
+    26.92661
+   ],
+   [
+    80.34717,
+    26.92509
+   ],
+   [
+    80.34162,
+    26.91928
+   ],
+   [
+    80.34192,
+    26.90923
+   ]
+  ],
+  "interestingness": 7.6
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "expressway",
+   "lanes",
+   "design"
+  ],
+  "location": {
+   "lng": 79.24371,
+   "lat": 28.09864
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Middle of the road, near Budaun (Wikipedia)",
+  "confidence": 0.9,
+  "sourceName": "UPEIDA",
+  "sourceUrl": "https://upeida.up.gov.in/en/page/ganga-expressway",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "title": "A road built wide enough for eight lanes",
+  "shortDescription": "The Ganga Expressway has six lanes today. Its structures are built for eight.",
+  "longDescription": "This road has six lanes, and cars can only join or leave at interchanges. But the bridges and other structures are built to the width of eight lanes. That means two more lanes can be added later without rebuilding them. The road was planned for the traffic of the future, not just today.",
+  "narrationHint": "Whole-road design story.",
+  "translations": {
+   "en": {
+    "title": "A road built wide enough for eight lanes",
+    "shortDescription": "The Ganga Expressway has six lanes today. Its structures are built for eight.",
+    "longDescription": "This road has six lanes, and cars can only join or leave at interchanges. But the bridges and other structures are built to the width of eight lanes. That means two more lanes can be added later without rebuilding them. The road was planned for the traffic of the future, not just today."
+   },
+   "hi": {
+    "title": "आठ लेन की चौड़ाई में बनी सड़क",
+    "shortDescription": "गंगा एक्सप्रेसवे में आज 6 लेन हैं। इसके ढाँचे 8 लेन के हिसाब से बने हैं।",
+    "longDescription": "इस सड़क में 6 लेन हैं और गाड़ियाँ सिर्फ इंटरचेंज से ही चढ़ या उतर सकती हैं। लेकिन पुल और दूसरे ढाँचे 8 लेन की चौड़ाई के बने हैं। यानी आगे चलकर 2 लेन और जोड़ी जा सकती हैं, इन्हें दोबारा बनाना नहीं पड़ेगा। सड़क सिर्फ आज के नहीं, आने वाले कल के ट्रैफिक के लिए सोची गई थी।"
+   }
+  },
+  "note": "Two sources: UPEIDA and Business Today (Wikipedia also agrees). 'Joins only at interchanges' from access-controlled in Business Today and Wikipedia interchange list.",
+  "routeLine": [
+   [
+    77.74014,
+    28.86767
+   ],
+   [
+    77.74127,
+    28.86717
+   ],
+   [
+    77.74097,
+    28.86938
+   ],
+   [
+    77.73997,
+    28.86991
+   ],
+   [
+    77.73907,
+    28.86941
+   ],
+   [
+    77.73892,
+    28.86827
+   ],
+   [
+    77.74033,
+    28.8653
+   ],
+   [
+    77.75189,
+    28.86224
+   ],
+   [
+    77.75778,
+    28.85965
+   ],
+   [
+    77.7629,
+    28.85661
+   ],
+   [
+    77.76937,
+    28.85146
+   ],
+   [
+    77.78293,
+    28.83766
+   ],
+   [
+    77.78644,
+    28.83485
+   ],
+   [
+    77.7956,
+    28.8285
+   ],
+   [
+    77.80568,
+    28.82357
+   ],
+   [
+    77.8137,
+    28.82068
+   ],
+   [
+    77.85473,
+    28.80847
+   ],
+   [
+    77.91782,
+    28.79847
+   ],
+   [
+    77.92869,
+    28.79433
+   ],
+   [
+    77.93716,
+    28.78894
+   ],
+   [
+    77.94379,
+    28.78263
+   ],
+   [
+    77.94928,
+    28.77477
+   ],
+   [
+    77.95104,
+    28.77102
+   ],
+   [
+    77.95677,
+    28.75449
+   ],
+   [
+    77.96519,
+    28.73778
+   ],
+   [
+    77.96596,
+    28.73389
+   ],
+   [
+    77.96583,
+    28.73109
+   ],
+   [
+    77.95835,
+    28.70225
+   ],
+   [
+    77.95717,
+    28.69624
+   ],
+   [
+    77.95711,
+    28.69303
+   ],
+   [
+    77.95847,
+    28.68761
+   ],
+   [
+    77.96145,
+    28.6827
+   ],
+   [
+    77.96585,
+    28.67859
+   ],
+   [
+    77.9707,
+    28.67621
+   ],
+   [
+    77.97661,
+    28.67473
+   ],
+   [
+    77.98221,
+    28.67475
+   ],
+   [
+    78.00743,
+    28.67856
+   ],
+   [
+    78.02806,
+    28.68088
+   ],
+   [
+    78.05514,
+    28.68509
+   ],
+   [
+    78.06392,
+    28.68571
+   ],
+   [
+    78.07325,
+    28.68542
+   ],
+   [
+    78.10699,
+    28.68007
+   ],
+   [
+    78.1464,
+    28.66834
+   ],
+   [
+    78.15991,
+    28.66591
+   ],
+   [
+    78.17444,
+    28.66558
+   ],
+   [
+    78.22183,
+    28.66627
+   ],
+   [
+    78.24084,
+    28.66711
+   ],
+   [
+    78.25051,
+    28.66672
+   ],
+   [
+    78.26224,
+    28.66455
+   ],
+   [
+    78.2818,
+    28.65833
+   ],
+   [
+    78.28683,
+    28.65722
+   ],
+   [
+    78.31642,
+    28.65579
+   ],
+   [
+    78.32765,
+    28.65416
+   ],
+   [
+    78.34021,
+    28.65061
+   ],
+   [
+    78.35112,
+    28.64574
+   ],
+   [
+    78.36014,
+    28.64022
+   ],
+   [
+    78.36755,
+    28.63426
+   ],
+   [
+    78.39165,
+    28.61183
+   ],
+   [
+    78.41323,
+    28.58871
+   ],
+   [
+    78.41845,
+    28.58437
+   ],
+   [
+    78.42287,
+    28.58167
+   ],
+   [
+    78.42748,
+    28.57961
+   ],
+   [
+    78.46271,
+    28.56815
+   ],
+   [
+    78.47408,
+    28.56316
+   ],
+   [
+    78.48189,
+    28.55853
+   ],
+   [
+    78.51597,
+    28.53247
+   ],
+   [
+    78.51891,
+    28.52915
+   ],
+   [
+    78.52273,
+    28.52346
+   ],
+   [
+    78.53052,
+    28.50215
+   ],
+   [
+    78.53539,
+    28.49229
+   ],
+   [
+    78.54881,
+    28.47126
+   ],
+   [
+    78.55349,
+    28.46632
+   ],
+   [
+    78.55859,
+    28.46223
+   ],
+   [
+    78.56553,
+    28.45807
+   ],
+   [
+    78.57003,
+    28.45609
+   ],
+   [
+    78.60233,
+    28.44747
+   ],
+   [
+    78.61411,
+    28.44354
+   ],
+   [
+    78.62547,
+    28.43842
+   ],
+   [
+    78.63266,
+    28.43432
+   ],
+   [
+    78.63967,
+    28.4297
+   ],
+   [
+    78.66984,
+    28.4074
+   ],
+   [
+    78.70377,
+    28.38909
+   ],
+   [
+    78.71413,
+    28.38087
+   ],
+   [
+    78.73217,
+    28.36332
+   ],
+   [
+    78.73736,
+    28.35928
+   ],
+   [
+    78.74699,
+    28.35337
+   ],
+   [
+    78.75236,
+    28.35069
+   ],
+   [
+    78.76308,
+    28.34674
+   ],
+   [
+    78.78152,
+    28.34149
+   ],
+   [
+    78.78961,
+    28.3388
+   ],
+   [
+    78.80027,
+    28.33445
+   ],
+   [
+    78.80718,
+    28.33116
+   ],
+   [
+    78.81824,
+    28.32483
+   ],
+   [
+    78.84555,
+    28.30782
+   ],
+   [
+    78.85324,
+    28.30196
+   ],
+   [
+    78.85751,
+    28.29803
+   ],
+   [
+    78.88125,
+    28.27303
+   ],
+   [
+    78.88523,
+    28.27001
+   ],
+   [
+    78.88895,
+    28.26799
+   ],
+   [
+    78.89607,
+    28.26516
+   ],
+   [
+    78.92334,
+    28.25778
+   ],
+   [
+    78.95618,
+    28.24983
+   ],
+   [
+    78.96503,
+    28.24562
+   ],
+   [
+    78.9681,
+    28.24349
+   ],
+   [
+    78.97385,
+    28.23803
+   ],
+   [
+    78.99805,
+    28.20732
+   ],
+   [
+    79.01417,
+    28.1879
+   ],
+   [
+    79.01879,
+    28.18405
+   ],
+   [
+    79.02422,
+    28.18072
+   ],
+   [
+    79.03196,
+    28.17768
+   ],
+   [
+    79.03936,
+    28.17619
+   ],
+   [
+    79.07711,
+    28.17549
+   ],
+   [
+    79.08408,
+    28.17478
+   ],
+   [
+    79.09096,
+    28.17344
+   ],
+   [
+    79.10135,
+    28.17027
+   ],
+   [
+    79.14024,
+    28.15432
+   ],
+   [
+    79.1581,
+    28.14973
+   ],
+   [
+    79.18499,
+    28.14522
+   ],
+   [
+    79.19442,
+    28.14241
+   ],
+   [
+    79.20158,
+    28.1388
+   ],
+   [
+    79.22367,
+    28.12529
+   ],
+   [
+    79.22989,
+    28.12008
+   ],
+   [
+    79.23416,
+    28.11479
+   ],
+   [
+    79.24877,
+    28.09008
+   ],
+   [
+    79.25323,
+    28.08376
+   ],
+   [
+    79.25876,
+    28.07791
+   ],
+   [
+    79.2682,
+    28.07067
+   ],
+   [
+    79.27934,
+    28.06524
+   ],
+   [
+    79.3037,
+    28.05639
+   ],
+   [
+    79.3435,
+    28.03664
+   ],
+   [
+    79.36218,
+    28.02451
+   ],
+   [
+    79.37094,
+    28.01748
+   ],
+   [
+    79.37819,
+    28.00982
+   ],
+   [
+    79.39229,
+    27.99116
+   ],
+   [
+    79.39998,
+    27.98528
+   ],
+   [
+    79.42884,
+    27.97148
+   ],
+   [
+    79.45178,
+    27.95886
+   ],
+   [
+    79.48112,
+    27.94374
+   ],
+   [
+    79.48538,
+    27.94049
+   ],
+   [
+    79.48983,
+    27.93594
+   ],
+   [
+    79.49335,
+    27.93059
+   ],
+   [
+    79.49566,
+    27.92499
+   ],
+   [
+    79.50003,
+    27.90908
+   ],
+   [
+    79.5037,
+    27.89897
+   ],
+   [
+    79.51613,
+    27.87591
+   ],
+   [
+    79.5205,
+    27.87025
+   ],
+   [
+    79.52545,
+    27.86562
+   ],
+   [
+    79.53211,
+    27.86088
+   ],
+   [
+    79.53753,
+    27.85809
+   ],
+   [
+    79.58356,
+    27.83778
+   ],
+   [
+    79.5889,
+    27.83412
+   ],
+   [
+    79.60521,
+    27.81997
+   ],
+   [
+    79.6099,
+    27.81728
+   ],
+   [
+    79.66552,
+    27.79083
+   ],
+   [
+    79.67296,
+    27.78452
+   ],
+   [
+    79.67712,
+    27.77934
+   ],
+   [
+    79.68037,
+    27.77296
+   ],
+   [
+    79.68139,
+    27.76966
+   ],
+   [
+    79.68568,
+    27.74997
+   ],
+   [
+    79.69626,
+    27.72481
+   ],
+   [
+    79.69776,
+    27.71987
+   ],
+   [
+    79.70012,
+    27.70277
+   ],
+   [
+    79.70348,
+    27.66243
+   ],
+   [
+    79.70526,
+    27.65468
+   ],
+   [
+    79.72026,
+    27.62262
+   ],
+   [
+    79.72483,
+    27.61506
+   ],
+   [
+    79.74066,
+    27.59286
+   ],
+   [
+    79.74474,
+    27.5849
+   ],
+   [
+    79.74794,
+    27.57576
+   ],
+   [
+    79.75325,
+    27.55268
+   ],
+   [
+    79.75925,
+    27.51527
+   ],
+   [
+    79.75932,
+    27.50709
+   ],
+   [
+    79.7571,
+    27.49036
+   ],
+   [
+    79.75739,
+    27.48345
+   ],
+   [
+    79.75853,
+    27.47845
+   ],
+   [
+    79.76506,
+    27.45914
+   ],
+   [
+    79.77001,
+    27.45122
+   ],
+   [
+    79.78105,
+    27.4391
+   ],
+   [
+    79.7908,
+    27.42882
+   ],
+   [
+    79.81163,
+    27.40885
+   ],
+   [
+    79.81597,
+    27.40389
+   ],
+   [
+    79.8191,
+    27.39913
+   ],
+   [
+    79.82173,
+    27.39358
+   ],
+   [
+    79.82851,
+    27.36908
+   ],
+   [
+    79.8309,
+    27.36353
+   ],
+   [
+    79.8341,
+    27.35826
+   ],
+   [
+    79.83843,
+    27.35304
+   ],
+   [
+    79.85402,
+    27.33757
+   ],
+   [
+    79.87795,
+    27.3151
+   ],
+   [
+    79.89626,
+    27.29485
+   ],
+   [
+    79.91305,
+    27.27394
+   ],
+   [
+    79.92445,
+    27.25063
+   ],
+   [
+    79.9284,
+    27.24472
+   ],
+   [
+    79.93217,
+    27.24076
+   ],
+   [
+    79.9362,
+    27.23758
+   ],
+   [
+    79.94876,
+    27.22941
+   ],
+   [
+    79.95552,
+    27.2262
+   ],
+   [
+    79.96489,
+    27.22386
+   ],
+   [
+    79.99498,
+    27.2218
+   ],
+   [
+    80.00664,
+    27.21944
+   ],
+   [
+    80.01364,
+    27.2169
+   ],
+   [
+    80.05146,
+    27.2004
+   ],
+   [
+    80.05995,
+    27.19508
+   ],
+   [
+    80.06537,
+    27.18963
+   ],
+   [
+    80.0695,
+    27.18331
+   ],
+   [
+    80.07582,
+    27.16746
+   ],
+   [
+    80.0852,
+    27.14631
+   ],
+   [
+    80.08675,
+    27.14104
+   ],
+   [
+    80.09275,
+    27.10894
+   ],
+   [
+    80.09821,
+    27.08792
+   ],
+   [
+    80.10005,
+    27.08295
+   ],
+   [
+    80.10239,
+    27.07873
+   ],
+   [
+    80.11269,
+    27.06396
+   ],
+   [
+    80.12811,
+    27.03955
+   ],
+   [
+    80.13913,
+    27.02396
+   ],
+   [
+    80.14473,
+    27.02001
+   ],
+   [
+    80.15115,
+    27.01812
+   ],
+   [
+    80.15591,
+    27.01797
+   ],
+   [
+    80.17339,
+    27.01988
+   ],
+   [
+    80.17794,
+    27.01957
+   ],
+   [
+    80.18197,
+    27.01856
+   ],
+   [
+    80.22115,
+    26.99921
+   ],
+   [
+    80.26677,
+    26.98361
+   ],
+   [
+    80.27425,
+    26.98053
+   ],
+   [
+    80.28199,
+    26.9766
+   ],
+   [
+    80.30979,
+    26.95923
+   ],
+   [
+    80.31527,
+    26.95456
+   ],
+   [
+    80.34326,
+    26.92722
+   ],
+   [
+    80.34432,
+    26.92678
+   ],
+   [
+    80.34623,
+    26.92709
+   ],
+   [
+    80.34711,
+    26.92661
+   ],
+   [
+    80.34717,
+    26.92509
+   ],
+   [
+    80.34162,
+    26.91928
+   ],
+   [
+    80.34192,
+    26.90923
+   ]
+  ],
+  "interestingness": 7.6
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "expressway",
+   "purpose",
+   "connectivity"
+  ],
+  "location": {
+   "lng": 79.24371,
+   "lat": 28.09864
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Middle of the road, near Budaun (Wikipedia)",
+  "confidence": 0.85,
+  "sourceName": "All India Radio News",
+  "sourceUrl": "https://newsonair.gov.in/pm-modi-inaugurates-594-km-long-ganga-expressway-connecting-meerut-to-prayagraj/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "title": "Why Meerut to Prayagraj needed its own expressway",
+  "shortDescription": "The Ganga Expressway links west and east Uttar Pradesh. It is said to cut the trip time roughly in half.",
+  "longDescription": "This road was built to join western and eastern Uttar Pradesh in one drive, from Meerut to Prayagraj. It is said to cut that trip from ten or twelve hours to about six or seven. It also links to other expressways, so a driver can switch to them without going through town roads. It was meant to help trade, farming and tourism.",
+  "narrationHint": "Whole-road purpose story.",
+  "translations": {
+   "en": {
+    "title": "Why Meerut to Prayagraj needed its own expressway",
+    "shortDescription": "The Ganga Expressway links west and east Uttar Pradesh. It is said to cut the trip time roughly in half.",
+    "longDescription": "This road was built to join western and eastern Uttar Pradesh in one drive, from Meerut to Prayagraj. It is said to cut that trip from ten or twelve hours to about six or seven. It also links to other expressways, so a driver can switch to them without going through town roads. It was meant to help trade, farming and tourism."
+   },
+   "hi": {
+    "title": "मेरठ से प्रयागराज के लिए अलग एक्सप्रेसवे क्यों",
+    "shortDescription": "यह सड़क पश्चिमी और पूर्वी उत्तर प्रदेश को जोड़ती है। कहा जाता है कि इससे सफ़र का समय करीब आधा रह गया है।",
+    "longDescription": "यह सड़क पश्चिमी और पूर्वी उत्तर प्रदेश को एक ही सफ़र में जोड़ने के लिए बनी, मेरठ से प्रयागराज तक। कहा जाता है कि इससे यह सफ़र 10 या 12 घंटे से घटकर करीब 6 या 7 घंटे का रह गया है। यह दूसरे एक्सप्रेसवे से भी जुड़ती है, इसलिए शहर की सड़कों से गुज़रे बिना उन पर जाया जा सकता है। इसका मकसद व्यापार, खेती और पर्यटन को बढ़ावा देना था।"
+   }
+  },
+  "note": "Two sources: AIR News and Business Today (Indian Infrastructure also). Travel times differ slightly so worded 'said to' and as ranges. I could not find a source comparing it directly with the old Delhi-Lucknow road, so no such claim.",
+  "routeLine": [
+   [
+    77.74014,
+    28.86767
+   ],
+   [
+    77.74127,
+    28.86717
+   ],
+   [
+    77.74097,
+    28.86938
+   ],
+   [
+    77.73997,
+    28.86991
+   ],
+   [
+    77.73907,
+    28.86941
+   ],
+   [
+    77.73892,
+    28.86827
+   ],
+   [
+    77.74033,
+    28.8653
+   ],
+   [
+    77.75189,
+    28.86224
+   ],
+   [
+    77.75778,
+    28.85965
+   ],
+   [
+    77.7629,
+    28.85661
+   ],
+   [
+    77.76937,
+    28.85146
+   ],
+   [
+    77.78293,
+    28.83766
+   ],
+   [
+    77.78644,
+    28.83485
+   ],
+   [
+    77.7956,
+    28.8285
+   ],
+   [
+    77.80568,
+    28.82357
+   ],
+   [
+    77.8137,
+    28.82068
+   ],
+   [
+    77.85473,
+    28.80847
+   ],
+   [
+    77.91782,
+    28.79847
+   ],
+   [
+    77.92869,
+    28.79433
+   ],
+   [
+    77.93716,
+    28.78894
+   ],
+   [
+    77.94379,
+    28.78263
+   ],
+   [
+    77.94928,
+    28.77477
+   ],
+   [
+    77.95104,
+    28.77102
+   ],
+   [
+    77.95677,
+    28.75449
+   ],
+   [
+    77.96519,
+    28.73778
+   ],
+   [
+    77.96596,
+    28.73389
+   ],
+   [
+    77.96583,
+    28.73109
+   ],
+   [
+    77.95835,
+    28.70225
+   ],
+   [
+    77.95717,
+    28.69624
+   ],
+   [
+    77.95711,
+    28.69303
+   ],
+   [
+    77.95847,
+    28.68761
+   ],
+   [
+    77.96145,
+    28.6827
+   ],
+   [
+    77.96585,
+    28.67859
+   ],
+   [
+    77.9707,
+    28.67621
+   ],
+   [
+    77.97661,
+    28.67473
+   ],
+   [
+    77.98221,
+    28.67475
+   ],
+   [
+    78.00743,
+    28.67856
+   ],
+   [
+    78.02806,
+    28.68088
+   ],
+   [
+    78.05514,
+    28.68509
+   ],
+   [
+    78.06392,
+    28.68571
+   ],
+   [
+    78.07325,
+    28.68542
+   ],
+   [
+    78.10699,
+    28.68007
+   ],
+   [
+    78.1464,
+    28.66834
+   ],
+   [
+    78.15991,
+    28.66591
+   ],
+   [
+    78.17444,
+    28.66558
+   ],
+   [
+    78.22183,
+    28.66627
+   ],
+   [
+    78.24084,
+    28.66711
+   ],
+   [
+    78.25051,
+    28.66672
+   ],
+   [
+    78.26224,
+    28.66455
+   ],
+   [
+    78.2818,
+    28.65833
+   ],
+   [
+    78.28683,
+    28.65722
+   ],
+   [
+    78.31642,
+    28.65579
+   ],
+   [
+    78.32765,
+    28.65416
+   ],
+   [
+    78.34021,
+    28.65061
+   ],
+   [
+    78.35112,
+    28.64574
+   ],
+   [
+    78.36014,
+    28.64022
+   ],
+   [
+    78.36755,
+    28.63426
+   ],
+   [
+    78.39165,
+    28.61183
+   ],
+   [
+    78.41323,
+    28.58871
+   ],
+   [
+    78.41845,
+    28.58437
+   ],
+   [
+    78.42287,
+    28.58167
+   ],
+   [
+    78.42748,
+    28.57961
+   ],
+   [
+    78.46271,
+    28.56815
+   ],
+   [
+    78.47408,
+    28.56316
+   ],
+   [
+    78.48189,
+    28.55853
+   ],
+   [
+    78.51597,
+    28.53247
+   ],
+   [
+    78.51891,
+    28.52915
+   ],
+   [
+    78.52273,
+    28.52346
+   ],
+   [
+    78.53052,
+    28.50215
+   ],
+   [
+    78.53539,
+    28.49229
+   ],
+   [
+    78.54881,
+    28.47126
+   ],
+   [
+    78.55349,
+    28.46632
+   ],
+   [
+    78.55859,
+    28.46223
+   ],
+   [
+    78.56553,
+    28.45807
+   ],
+   [
+    78.57003,
+    28.45609
+   ],
+   [
+    78.60233,
+    28.44747
+   ],
+   [
+    78.61411,
+    28.44354
+   ],
+   [
+    78.62547,
+    28.43842
+   ],
+   [
+    78.63266,
+    28.43432
+   ],
+   [
+    78.63967,
+    28.4297
+   ],
+   [
+    78.66984,
+    28.4074
+   ],
+   [
+    78.70377,
+    28.38909
+   ],
+   [
+    78.71413,
+    28.38087
+   ],
+   [
+    78.73217,
+    28.36332
+   ],
+   [
+    78.73736,
+    28.35928
+   ],
+   [
+    78.74699,
+    28.35337
+   ],
+   [
+    78.75236,
+    28.35069
+   ],
+   [
+    78.76308,
+    28.34674
+   ],
+   [
+    78.78152,
+    28.34149
+   ],
+   [
+    78.78961,
+    28.3388
+   ],
+   [
+    78.80027,
+    28.33445
+   ],
+   [
+    78.80718,
+    28.33116
+   ],
+   [
+    78.81824,
+    28.32483
+   ],
+   [
+    78.84555,
+    28.30782
+   ],
+   [
+    78.85324,
+    28.30196
+   ],
+   [
+    78.85751,
+    28.29803
+   ],
+   [
+    78.88125,
+    28.27303
+   ],
+   [
+    78.88523,
+    28.27001
+   ],
+   [
+    78.88895,
+    28.26799
+   ],
+   [
+    78.89607,
+    28.26516
+   ],
+   [
+    78.92334,
+    28.25778
+   ],
+   [
+    78.95618,
+    28.24983
+   ],
+   [
+    78.96503,
+    28.24562
+   ],
+   [
+    78.9681,
+    28.24349
+   ],
+   [
+    78.97385,
+    28.23803
+   ],
+   [
+    78.99805,
+    28.20732
+   ],
+   [
+    79.01417,
+    28.1879
+   ],
+   [
+    79.01879,
+    28.18405
+   ],
+   [
+    79.02422,
+    28.18072
+   ],
+   [
+    79.03196,
+    28.17768
+   ],
+   [
+    79.03936,
+    28.17619
+   ],
+   [
+    79.07711,
+    28.17549
+   ],
+   [
+    79.08408,
+    28.17478
+   ],
+   [
+    79.09096,
+    28.17344
+   ],
+   [
+    79.10135,
+    28.17027
+   ],
+   [
+    79.14024,
+    28.15432
+   ],
+   [
+    79.1581,
+    28.14973
+   ],
+   [
+    79.18499,
+    28.14522
+   ],
+   [
+    79.19442,
+    28.14241
+   ],
+   [
+    79.20158,
+    28.1388
+   ],
+   [
+    79.22367,
+    28.12529
+   ],
+   [
+    79.22989,
+    28.12008
+   ],
+   [
+    79.23416,
+    28.11479
+   ],
+   [
+    79.24877,
+    28.09008
+   ],
+   [
+    79.25323,
+    28.08376
+   ],
+   [
+    79.25876,
+    28.07791
+   ],
+   [
+    79.2682,
+    28.07067
+   ],
+   [
+    79.27934,
+    28.06524
+   ],
+   [
+    79.3037,
+    28.05639
+   ],
+   [
+    79.3435,
+    28.03664
+   ],
+   [
+    79.36218,
+    28.02451
+   ],
+   [
+    79.37094,
+    28.01748
+   ],
+   [
+    79.37819,
+    28.00982
+   ],
+   [
+    79.39229,
+    27.99116
+   ],
+   [
+    79.39998,
+    27.98528
+   ],
+   [
+    79.42884,
+    27.97148
+   ],
+   [
+    79.45178,
+    27.95886
+   ],
+   [
+    79.48112,
+    27.94374
+   ],
+   [
+    79.48538,
+    27.94049
+   ],
+   [
+    79.48983,
+    27.93594
+   ],
+   [
+    79.49335,
+    27.93059
+   ],
+   [
+    79.49566,
+    27.92499
+   ],
+   [
+    79.50003,
+    27.90908
+   ],
+   [
+    79.5037,
+    27.89897
+   ],
+   [
+    79.51613,
+    27.87591
+   ],
+   [
+    79.5205,
+    27.87025
+   ],
+   [
+    79.52545,
+    27.86562
+   ],
+   [
+    79.53211,
+    27.86088
+   ],
+   [
+    79.53753,
+    27.85809
+   ],
+   [
+    79.58356,
+    27.83778
+   ],
+   [
+    79.5889,
+    27.83412
+   ],
+   [
+    79.60521,
+    27.81997
+   ],
+   [
+    79.6099,
+    27.81728
+   ],
+   [
+    79.66552,
+    27.79083
+   ],
+   [
+    79.67296,
+    27.78452
+   ],
+   [
+    79.67712,
+    27.77934
+   ],
+   [
+    79.68037,
+    27.77296
+   ],
+   [
+    79.68139,
+    27.76966
+   ],
+   [
+    79.68568,
+    27.74997
+   ],
+   [
+    79.69626,
+    27.72481
+   ],
+   [
+    79.69776,
+    27.71987
+   ],
+   [
+    79.70012,
+    27.70277
+   ],
+   [
+    79.70348,
+    27.66243
+   ],
+   [
+    79.70526,
+    27.65468
+   ],
+   [
+    79.72026,
+    27.62262
+   ],
+   [
+    79.72483,
+    27.61506
+   ],
+   [
+    79.74066,
+    27.59286
+   ],
+   [
+    79.74474,
+    27.5849
+   ],
+   [
+    79.74794,
+    27.57576
+   ],
+   [
+    79.75325,
+    27.55268
+   ],
+   [
+    79.75925,
+    27.51527
+   ],
+   [
+    79.75932,
+    27.50709
+   ],
+   [
+    79.7571,
+    27.49036
+   ],
+   [
+    79.75739,
+    27.48345
+   ],
+   [
+    79.75853,
+    27.47845
+   ],
+   [
+    79.76506,
+    27.45914
+   ],
+   [
+    79.77001,
+    27.45122
+   ],
+   [
+    79.78105,
+    27.4391
+   ],
+   [
+    79.7908,
+    27.42882
+   ],
+   [
+    79.81163,
+    27.40885
+   ],
+   [
+    79.81597,
+    27.40389
+   ],
+   [
+    79.8191,
+    27.39913
+   ],
+   [
+    79.82173,
+    27.39358
+   ],
+   [
+    79.82851,
+    27.36908
+   ],
+   [
+    79.8309,
+    27.36353
+   ],
+   [
+    79.8341,
+    27.35826
+   ],
+   [
+    79.83843,
+    27.35304
+   ],
+   [
+    79.85402,
+    27.33757
+   ],
+   [
+    79.87795,
+    27.3151
+   ],
+   [
+    79.89626,
+    27.29485
+   ],
+   [
+    79.91305,
+    27.27394
+   ],
+   [
+    79.92445,
+    27.25063
+   ],
+   [
+    79.9284,
+    27.24472
+   ],
+   [
+    79.93217,
+    27.24076
+   ],
+   [
+    79.9362,
+    27.23758
+   ],
+   [
+    79.94876,
+    27.22941
+   ],
+   [
+    79.95552,
+    27.2262
+   ],
+   [
+    79.96489,
+    27.22386
+   ],
+   [
+    79.99498,
+    27.2218
+   ],
+   [
+    80.00664,
+    27.21944
+   ],
+   [
+    80.01364,
+    27.2169
+   ],
+   [
+    80.05146,
+    27.2004
+   ],
+   [
+    80.05995,
+    27.19508
+   ],
+   [
+    80.06537,
+    27.18963
+   ],
+   [
+    80.0695,
+    27.18331
+   ],
+   [
+    80.07582,
+    27.16746
+   ],
+   [
+    80.0852,
+    27.14631
+   ],
+   [
+    80.08675,
+    27.14104
+   ],
+   [
+    80.09275,
+    27.10894
+   ],
+   [
+    80.09821,
+    27.08792
+   ],
+   [
+    80.10005,
+    27.08295
+   ],
+   [
+    80.10239,
+    27.07873
+   ],
+   [
+    80.11269,
+    27.06396
+   ],
+   [
+    80.12811,
+    27.03955
+   ],
+   [
+    80.13913,
+    27.02396
+   ],
+   [
+    80.14473,
+    27.02001
+   ],
+   [
+    80.15115,
+    27.01812
+   ],
+   [
+    80.15591,
+    27.01797
+   ],
+   [
+    80.17339,
+    27.01988
+   ],
+   [
+    80.17794,
+    27.01957
+   ],
+   [
+    80.18197,
+    27.01856
+   ],
+   [
+    80.22115,
+    26.99921
+   ],
+   [
+    80.26677,
+    26.98361
+   ],
+   [
+    80.27425,
+    26.98053
+   ],
+   [
+    80.28199,
+    26.9766
+   ],
+   [
+    80.30979,
+    26.95923
+   ],
+   [
+    80.31527,
+    26.95456
+   ],
+   [
+    80.34326,
+    26.92722
+   ],
+   [
+    80.34432,
+    26.92678
+   ],
+   [
+    80.34623,
+    26.92709
+   ],
+   [
+    80.34711,
+    26.92661
+   ],
+   [
+    80.34717,
+    26.92509
+   ],
+   [
+    80.34162,
+    26.91928
+   ],
+   [
+    80.34192,
+    26.90923
+   ]
+  ],
+  "interestingness": 7.6
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "expressway",
+   "bridge",
+   "river-ganga"
+  ],
+  "location": {
+   "lng": 78.20693,
+   "lat": 28.66611
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Garhmukteshwar, Hapur district (Wikipedia); exact bridge site not found",
+  "confidence": 0.78,
+  "sourceName": "News24",
+  "sourceUrl": "https://news24online.com/india/meerut-to-prayagraj-in-just-6-hours-ganga-expressway-set-to-link-518-villages-in-12-districts-of-uttar-pradesh-to-be-operational-by/689138/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "title": "A 960-metre bridge over the Ganga",
+  "shortDescription": "The Ganga Expressway crosses the river Ganga on a bridge about 960 metres long.",
+  "longDescription": "This road crosses the river Ganga on a bridge about 960 metres long. It is said to be in Hapur district. That is nearly a kilometre of road over water. The road is named after the Ganga, and this bridge is one of its major river crossings.",
+  "narrationHint": "Whole-road bridge story.",
+  "translations": {
+   "en": {
+    "title": "A 960-metre bridge over the Ganga",
+    "shortDescription": "The Ganga Expressway crosses the river Ganga on a bridge about 960 metres long.",
+    "longDescription": "This road crosses the river Ganga on a bridge about 960 metres long. It is said to be in Hapur district. That is nearly a kilometre of road over water. The road is named after the Ganga, and this bridge is one of its major river crossings."
+   },
+   "hi": {
+    "title": "गंगा पर 960 मीटर लंबा पुल",
+    "shortDescription": "गंगा एक्सप्रेसवे गंगा नदी को करीब 960 मीटर लंबे पुल से पार करता है।",
+    "longDescription": "यह सड़क गंगा नदी को करीब 960 मीटर लंबे पुल से पार करती है। कहा जाता है कि यह पुल हापुड़ जिले में है। यानी करीब एक किलोमीटर सड़क पानी के ऊपर से जाती है। सड़क का नाम गंगा के नाम पर है, और यह पुल उसके बड़े नदी पुलों में से एक है।"
+   }
+  },
+  "note": "Two sources: News24 and Indian Infrastructure. Location 'said to be' Hapur from one source. Exact bridge coordinates not confirmed; pin is approximate (Garhmukteshwar). Ramganga 720 m bridge found in one source only, left out. Wikipedia says Siyana-Rukhalu bridge, not used. Editor: line is the bridge near Brijghat (OpenStreetMap shows a 1.3 km bridge section there, including approaches).",
+  "routeLine": [
+   [
+    78.19204,
+    28.66595
+   ],
+   [
+    78.22183,
+    28.66627
+   ]
+  ],
+  "interestingness": 7.6
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "expressway",
+   "airstrip",
+   "air-force",
+   "shahjahanpur"
+  ],
+  "location": {
+   "lng": 79.24371,
+   "lat": 28.09864
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Near Jalalabad (Wikipedia infobox); strip said to be near Piru village, exact ends not found",
+  "confidence": 0.82,
+  "sourceName": "ThePrint",
+  "sourceUrl": "https://theprint.in/india/iaf-begins-landing-drills-on-ganga-expressway-in-up%C2%80%C2%99s-shahjahanpur/2612459",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "title": "A 3.5-kilometre stretch that works as a runway",
+  "shortDescription": "Part of the Ganga Expressway in Shahjahanpur district can be used by Indian Air Force planes. They held landing drills there in May 2025.",
+  "longDescription": "A 3.5 kilometre part of this road in Shahjahanpur district can work as an air force runway. In May 2025 the Indian Air Force held landing drills on it, by day and at night. Reports name fighter jets such as the Rafale and the Jaguar. It is meant as an emergency runway if other airfields cannot be used.",
+  "narrationHint": "Stretch story about the airstrip.",
+  "translations": {
+   "en": {
+    "title": "Part of this road works as a runway",
+    "shortDescription": "A 3.5 kilometre part of the Ganga Expressway in Shahjahanpur district can be used as an air force runway.",
+    "longDescription": "A 3.5 kilometre part of this road, in Shahjahanpur district, can work as an air force runway. The Indian Air Force has practised landing planes on it, by day and at night. It is meant as an emergency runway if other airfields cannot be used. Most roads are only for cars and trucks, but this part has a second job."
+   },
+   "hi": {
+    "title": "इस सड़क का एक हिस्सा वायुसेना की हवाई पट्टी है",
+    "shortDescription": "शाहजहाँपुर में एक्सप्रेसवे का 3.5 किलोमीटर हिस्सा वायुसेना की हवाई पट्टी का काम कर सकता है।",
+    "longDescription": "शाहजहाँपुर जिले में इस सड़क का 3.5 किलोमीटर लंबा हिस्सा वायुसेना की हवाई पट्टी का काम कर सकता है। वायुसेना ने इस पर दिन और रात में उतरने का अभ्यास किया है। इसका मकसद है कि दूसरे हवाई अड्डे काम न करें तो यह आपातकाल में पट्टी बन सके। आम तौर पर सड़कें सिर्फ़ गाड़ियों के लिए होती हैं, पर इस हिस्से का एक दूसरा काम भी है।"
+   }
+  },
+  "note": "Two sources: ThePrint and Onmanorama (AIR News and Wikipedia agree). Aircraft: ThePrint lists Rafale, Su-30, Mirage, MiG-29, Jaguar but does not confirm each landed, so worded 'reports name'. Stretch ends are NOT confirmed: both set to Jalalabad area approximate. Editor: exact position of the strip is unknown, so the story is told on the whole road; the May 2025 date and aircraft names were removed (one-off news).",
+  "routeLine": [
+   [
+    77.74014,
+    28.86767
+   ],
+   [
+    77.74127,
+    28.86717
+   ],
+   [
+    77.74097,
+    28.86938
+   ],
+   [
+    77.73997,
+    28.86991
+   ],
+   [
+    77.73907,
+    28.86941
+   ],
+   [
+    77.73892,
+    28.86827
+   ],
+   [
+    77.74033,
+    28.8653
+   ],
+   [
+    77.75189,
+    28.86224
+   ],
+   [
+    77.75778,
+    28.85965
+   ],
+   [
+    77.7629,
+    28.85661
+   ],
+   [
+    77.76937,
+    28.85146
+   ],
+   [
+    77.78293,
+    28.83766
+   ],
+   [
+    77.78644,
+    28.83485
+   ],
+   [
+    77.7956,
+    28.8285
+   ],
+   [
+    77.80568,
+    28.82357
+   ],
+   [
+    77.8137,
+    28.82068
+   ],
+   [
+    77.85473,
+    28.80847
+   ],
+   [
+    77.91782,
+    28.79847
+   ],
+   [
+    77.92869,
+    28.79433
+   ],
+   [
+    77.93716,
+    28.78894
+   ],
+   [
+    77.94379,
+    28.78263
+   ],
+   [
+    77.94928,
+    28.77477
+   ],
+   [
+    77.95104,
+    28.77102
+   ],
+   [
+    77.95677,
+    28.75449
+   ],
+   [
+    77.96519,
+    28.73778
+   ],
+   [
+    77.96596,
+    28.73389
+   ],
+   [
+    77.96583,
+    28.73109
+   ],
+   [
+    77.95835,
+    28.70225
+   ],
+   [
+    77.95717,
+    28.69624
+   ],
+   [
+    77.95711,
+    28.69303
+   ],
+   [
+    77.95847,
+    28.68761
+   ],
+   [
+    77.96145,
+    28.6827
+   ],
+   [
+    77.96585,
+    28.67859
+   ],
+   [
+    77.9707,
+    28.67621
+   ],
+   [
+    77.97661,
+    28.67473
+   ],
+   [
+    77.98221,
+    28.67475
+   ],
+   [
+    78.00743,
+    28.67856
+   ],
+   [
+    78.02806,
+    28.68088
+   ],
+   [
+    78.05514,
+    28.68509
+   ],
+   [
+    78.06392,
+    28.68571
+   ],
+   [
+    78.07325,
+    28.68542
+   ],
+   [
+    78.10699,
+    28.68007
+   ],
+   [
+    78.1464,
+    28.66834
+   ],
+   [
+    78.15991,
+    28.66591
+   ],
+   [
+    78.17444,
+    28.66558
+   ],
+   [
+    78.22183,
+    28.66627
+   ],
+   [
+    78.24084,
+    28.66711
+   ],
+   [
+    78.25051,
+    28.66672
+   ],
+   [
+    78.26224,
+    28.66455
+   ],
+   [
+    78.2818,
+    28.65833
+   ],
+   [
+    78.28683,
+    28.65722
+   ],
+   [
+    78.31642,
+    28.65579
+   ],
+   [
+    78.32765,
+    28.65416
+   ],
+   [
+    78.34021,
+    28.65061
+   ],
+   [
+    78.35112,
+    28.64574
+   ],
+   [
+    78.36014,
+    28.64022
+   ],
+   [
+    78.36755,
+    28.63426
+   ],
+   [
+    78.39165,
+    28.61183
+   ],
+   [
+    78.41323,
+    28.58871
+   ],
+   [
+    78.41845,
+    28.58437
+   ],
+   [
+    78.42287,
+    28.58167
+   ],
+   [
+    78.42748,
+    28.57961
+   ],
+   [
+    78.46271,
+    28.56815
+   ],
+   [
+    78.47408,
+    28.56316
+   ],
+   [
+    78.48189,
+    28.55853
+   ],
+   [
+    78.51597,
+    28.53247
+   ],
+   [
+    78.51891,
+    28.52915
+   ],
+   [
+    78.52273,
+    28.52346
+   ],
+   [
+    78.53052,
+    28.50215
+   ],
+   [
+    78.53539,
+    28.49229
+   ],
+   [
+    78.54881,
+    28.47126
+   ],
+   [
+    78.55349,
+    28.46632
+   ],
+   [
+    78.55859,
+    28.46223
+   ],
+   [
+    78.56553,
+    28.45807
+   ],
+   [
+    78.57003,
+    28.45609
+   ],
+   [
+    78.60233,
+    28.44747
+   ],
+   [
+    78.61411,
+    28.44354
+   ],
+   [
+    78.62547,
+    28.43842
+   ],
+   [
+    78.63266,
+    28.43432
+   ],
+   [
+    78.63967,
+    28.4297
+   ],
+   [
+    78.66984,
+    28.4074
+   ],
+   [
+    78.70377,
+    28.38909
+   ],
+   [
+    78.71413,
+    28.38087
+   ],
+   [
+    78.73217,
+    28.36332
+   ],
+   [
+    78.73736,
+    28.35928
+   ],
+   [
+    78.74699,
+    28.35337
+   ],
+   [
+    78.75236,
+    28.35069
+   ],
+   [
+    78.76308,
+    28.34674
+   ],
+   [
+    78.78152,
+    28.34149
+   ],
+   [
+    78.78961,
+    28.3388
+   ],
+   [
+    78.80027,
+    28.33445
+   ],
+   [
+    78.80718,
+    28.33116
+   ],
+   [
+    78.81824,
+    28.32483
+   ],
+   [
+    78.84555,
+    28.30782
+   ],
+   [
+    78.85324,
+    28.30196
+   ],
+   [
+    78.85751,
+    28.29803
+   ],
+   [
+    78.88125,
+    28.27303
+   ],
+   [
+    78.88523,
+    28.27001
+   ],
+   [
+    78.88895,
+    28.26799
+   ],
+   [
+    78.89607,
+    28.26516
+   ],
+   [
+    78.92334,
+    28.25778
+   ],
+   [
+    78.95618,
+    28.24983
+   ],
+   [
+    78.96503,
+    28.24562
+   ],
+   [
+    78.9681,
+    28.24349
+   ],
+   [
+    78.97385,
+    28.23803
+   ],
+   [
+    78.99805,
+    28.20732
+   ],
+   [
+    79.01417,
+    28.1879
+   ],
+   [
+    79.01879,
+    28.18405
+   ],
+   [
+    79.02422,
+    28.18072
+   ],
+   [
+    79.03196,
+    28.17768
+   ],
+   [
+    79.03936,
+    28.17619
+   ],
+   [
+    79.07711,
+    28.17549
+   ],
+   [
+    79.08408,
+    28.17478
+   ],
+   [
+    79.09096,
+    28.17344
+   ],
+   [
+    79.10135,
+    28.17027
+   ],
+   [
+    79.14024,
+    28.15432
+   ],
+   [
+    79.1581,
+    28.14973
+   ],
+   [
+    79.18499,
+    28.14522
+   ],
+   [
+    79.19442,
+    28.14241
+   ],
+   [
+    79.20158,
+    28.1388
+   ],
+   [
+    79.22367,
+    28.12529
+   ],
+   [
+    79.22989,
+    28.12008
+   ],
+   [
+    79.23416,
+    28.11479
+   ],
+   [
+    79.24877,
+    28.09008
+   ],
+   [
+    79.25323,
+    28.08376
+   ],
+   [
+    79.25876,
+    28.07791
+   ],
+   [
+    79.2682,
+    28.07067
+   ],
+   [
+    79.27934,
+    28.06524
+   ],
+   [
+    79.3037,
+    28.05639
+   ],
+   [
+    79.3435,
+    28.03664
+   ],
+   [
+    79.36218,
+    28.02451
+   ],
+   [
+    79.37094,
+    28.01748
+   ],
+   [
+    79.37819,
+    28.00982
+   ],
+   [
+    79.39229,
+    27.99116
+   ],
+   [
+    79.39998,
+    27.98528
+   ],
+   [
+    79.42884,
+    27.97148
+   ],
+   [
+    79.45178,
+    27.95886
+   ],
+   [
+    79.48112,
+    27.94374
+   ],
+   [
+    79.48538,
+    27.94049
+   ],
+   [
+    79.48983,
+    27.93594
+   ],
+   [
+    79.49335,
+    27.93059
+   ],
+   [
+    79.49566,
+    27.92499
+   ],
+   [
+    79.50003,
+    27.90908
+   ],
+   [
+    79.5037,
+    27.89897
+   ],
+   [
+    79.51613,
+    27.87591
+   ],
+   [
+    79.5205,
+    27.87025
+   ],
+   [
+    79.52545,
+    27.86562
+   ],
+   [
+    79.53211,
+    27.86088
+   ],
+   [
+    79.53753,
+    27.85809
+   ],
+   [
+    79.58356,
+    27.83778
+   ],
+   [
+    79.5889,
+    27.83412
+   ],
+   [
+    79.60521,
+    27.81997
+   ],
+   [
+    79.6099,
+    27.81728
+   ],
+   [
+    79.66552,
+    27.79083
+   ],
+   [
+    79.67296,
+    27.78452
+   ],
+   [
+    79.67712,
+    27.77934
+   ],
+   [
+    79.68037,
+    27.77296
+   ],
+   [
+    79.68139,
+    27.76966
+   ],
+   [
+    79.68568,
+    27.74997
+   ],
+   [
+    79.69626,
+    27.72481
+   ],
+   [
+    79.69776,
+    27.71987
+   ],
+   [
+    79.70012,
+    27.70277
+   ],
+   [
+    79.70348,
+    27.66243
+   ],
+   [
+    79.70526,
+    27.65468
+   ],
+   [
+    79.72026,
+    27.62262
+   ],
+   [
+    79.72483,
+    27.61506
+   ],
+   [
+    79.74066,
+    27.59286
+   ],
+   [
+    79.74474,
+    27.5849
+   ],
+   [
+    79.74794,
+    27.57576
+   ],
+   [
+    79.75325,
+    27.55268
+   ],
+   [
+    79.75925,
+    27.51527
+   ],
+   [
+    79.75932,
+    27.50709
+   ],
+   [
+    79.7571,
+    27.49036
+   ],
+   [
+    79.75739,
+    27.48345
+   ],
+   [
+    79.75853,
+    27.47845
+   ],
+   [
+    79.76506,
+    27.45914
+   ],
+   [
+    79.77001,
+    27.45122
+   ],
+   [
+    79.78105,
+    27.4391
+   ],
+   [
+    79.7908,
+    27.42882
+   ],
+   [
+    79.81163,
+    27.40885
+   ],
+   [
+    79.81597,
+    27.40389
+   ],
+   [
+    79.8191,
+    27.39913
+   ],
+   [
+    79.82173,
+    27.39358
+   ],
+   [
+    79.82851,
+    27.36908
+   ],
+   [
+    79.8309,
+    27.36353
+   ],
+   [
+    79.8341,
+    27.35826
+   ],
+   [
+    79.83843,
+    27.35304
+   ],
+   [
+    79.85402,
+    27.33757
+   ],
+   [
+    79.87795,
+    27.3151
+   ],
+   [
+    79.89626,
+    27.29485
+   ],
+   [
+    79.91305,
+    27.27394
+   ],
+   [
+    79.92445,
+    27.25063
+   ],
+   [
+    79.9284,
+    27.24472
+   ],
+   [
+    79.93217,
+    27.24076
+   ],
+   [
+    79.9362,
+    27.23758
+   ],
+   [
+    79.94876,
+    27.22941
+   ],
+   [
+    79.95552,
+    27.2262
+   ],
+   [
+    79.96489,
+    27.22386
+   ],
+   [
+    79.99498,
+    27.2218
+   ],
+   [
+    80.00664,
+    27.21944
+   ],
+   [
+    80.01364,
+    27.2169
+   ],
+   [
+    80.05146,
+    27.2004
+   ],
+   [
+    80.05995,
+    27.19508
+   ],
+   [
+    80.06537,
+    27.18963
+   ],
+   [
+    80.0695,
+    27.18331
+   ],
+   [
+    80.07582,
+    27.16746
+   ],
+   [
+    80.0852,
+    27.14631
+   ],
+   [
+    80.08675,
+    27.14104
+   ],
+   [
+    80.09275,
+    27.10894
+   ],
+   [
+    80.09821,
+    27.08792
+   ],
+   [
+    80.10005,
+    27.08295
+   ],
+   [
+    80.10239,
+    27.07873
+   ],
+   [
+    80.11269,
+    27.06396
+   ],
+   [
+    80.12811,
+    27.03955
+   ],
+   [
+    80.13913,
+    27.02396
+   ],
+   [
+    80.14473,
+    27.02001
+   ],
+   [
+    80.15115,
+    27.01812
+   ],
+   [
+    80.15591,
+    27.01797
+   ],
+   [
+    80.17339,
+    27.01988
+   ],
+   [
+    80.17794,
+    27.01957
+   ],
+   [
+    80.18197,
+    27.01856
+   ],
+   [
+    80.22115,
+    26.99921
+   ],
+   [
+    80.26677,
+    26.98361
+   ],
+   [
+    80.27425,
+    26.98053
+   ],
+   [
+    80.28199,
+    26.9766
+   ],
+   [
+    80.30979,
+    26.95923
+   ],
+   [
+    80.31527,
+    26.95456
+   ],
+   [
+    80.34326,
+    26.92722
+   ],
+   [
+    80.34432,
+    26.92678
+   ],
+   [
+    80.34623,
+    26.92709
+   ],
+   [
+    80.34711,
+    26.92661
+   ],
+   [
+    80.34717,
+    26.92509
+   ],
+   [
+    80.34162,
+    26.91928
+   ],
+   [
+    80.34192,
+    26.90923
+   ]
+  ],
+  "interestingness": 7.6
+ }
+]

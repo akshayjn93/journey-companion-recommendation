@@ -1,5 +1,5 @@
 import { haversineMeters } from './geo';
-import { isArea, isDetour, isMustHear, isWanted, type InterestKey } from './interests';
+import { isArea, isDetour, isMustHear, isNearbyTown, isWanted, type InterestKey } from './interests';
 import type { Place } from './places';
 import type { Story } from './types';
 
@@ -24,6 +24,9 @@ export const AREA_REACH: Reach = { aheadMeters: 5000, sideMeters: 5000 };
 /** A notable place a few km off the road, worth turning off for. */
 export const DETOUR_REACH: Reach = { aheadMeters: 4000, sideMeters: 4000 };
 
+/** A town well off a road that bypasses it: told up to 15 km to the side. */
+export const NEARBY_TOWN_REACH: Reach = { aheadMeters: 10000, sideMeters: 15000 };
+
 export function reachOf(story: Story): Reach {
   let reach = SPOT_REACH;
   const widen = (other: Reach) => {
@@ -35,6 +38,7 @@ export function reachOf(story: Story): Reach {
   if (isFood(story)) widen(FOOD_REACH);
   if (isArea(story)) widen(AREA_REACH);
   if (isDetour(story)) widen(DETOUR_REACH);
+  if (isNearbyTown(story)) widen(NEARBY_TOWN_REACH);
   if (isMustHear(story)) widen(MUST_HEAR_REACH);
   return reach;
 }
