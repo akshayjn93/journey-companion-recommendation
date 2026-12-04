@@ -1,0 +1,453 @@
+[
+ {
+  "category": "history",
+  "tags": [
+   "railway",
+   "new-delhi",
+   "india-gate"
+  ],
+  "location": {
+   "lng": 77.2191,
+   "lat": 28.6428
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for New Delhi railway station (28.6428, 77.21908)",
+  "confidence": 0.9,
+  "sourceName": "FIBIS wiki; Wikipedia",
+  "sourceUrl": "https://wiki.fibis.org/w/Delhi_Railways_&_Stations",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The railway line that was moved for New Delhi",
+    "shortDescription": "Before New Delhi was built, the main railway line ran across land planned for India Gate. In 1924 the line was moved to the Yamuna river.",
+    "longDescription": "The station here is New Delhi. Before this city was built, the main railway line from Agra ran across land planned for India Gate and the avenue leading to it. So in 1924 the East Indian Railway moved its line to run along the Yamuna river. Two years later, in 1926, it approved this station. At first it was just one platform and a single-storey building.",
+    "narrationHint": "Say it slowly. The surprise is that India Gate land once had railway tracks."
+   },
+   "hi": {
+    "title": "नई दिल्ली के लिए हटाई गई रेल लाइन",
+    "shortDescription": "नई दिल्ली बनने से पहले मुख्य रेल लाइन इंडिया गेट के लिए सोची गई ज़मीन से गुज़रती थी। 1924 में इस लाइन को यमुना के किनारे ले जाया गया।",
+    "longDescription": "यहाँ का स्टेशन नई दिल्ली है। यह शहर बनने से पहले आगरा से आने वाली मुख्य रेल लाइन उस ज़मीन से गुज़रती थी, जो इंडिया गेट और उसकी ओर जाने वाली चौड़ी सड़क के लिए सोची गई थी। इसलिए 1924 में ईस्ट इंडियन रेलवे ने अपनी लाइन यमुना नदी के किनारे कर दी। दो साल बाद, 1926 में, इस स्टेशन को मंज़ूरी मिली। शुरू में यहाँ सिर्फ़ एक प्लेटफ़ॉर्म और एक मंज़िल की इमारत थी।"
+   }
+  },
+  "note": "Two sources: FIBIS wiki and Wikipedia (Patriot confirms 1926). Wikipedia says the old line cut through Lutyens' Delhi; FIBIS names the India Gate and Rajpath site. Text avoids the name Rajpath (renamed). Pin is the station itself.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "roshanara-bagh",
+   "mughal",
+   "cricket",
+   "north-delhi"
+  ],
+  "location": {
+   "lng": 77.1978,
+   "lat": 28.6731
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Roshanara Bagh (28 40 23 N, 77 11 52 E); OSM point 28.6733,77.1993 agrees",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia; Live History India; The Tribune",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Roshanara_Bagh",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Mughal garden behind India's cricket board",
+    "shortDescription": "Roshanara Bagh was laid out in 1650 and holds the tomb of Shah Jahan's daughter. A talk here in 1927 is said to have started India's cricket board.",
+    "longDescription": "This green patch beside the line is Roshanara Bagh. It was laid out in 1650 and is linked with Roshanara Begum, Shah Jahan's daughter. She died in 1671 and is buried in a pavilion in the garden. In February 1927, the Maharaja of Patiala, English captain Arthur Gilligan and Grant Govan talked here. That talk is said to have planted the idea of India's cricket board.",
+    "narrationHint": "Keep the two parts clear: the garden first, the cricket talk second."
+   },
+   "hi": {
+    "title": "मुग़ल बाग़ और क्रिकेट बोर्ड का ख़याल",
+    "shortDescription": "रोशनआरा बाग़ 1650 में बना और इसमें शाहजहाँ की बेटी की समाधि है। माना जाता है कि 1927 में यहाँ हुई बातचीत से भारत के क्रिकेट बोर्ड का ख़याल उठा।",
+    "longDescription": "पटरी के पास यह हरा इलाक़ा रोशनआरा बाग़ है। यह 1650 में बना था और शाहजहाँ की बेटी रोशनआरा बेगम से जुड़ा है। उनकी मौत 1671 में हुई और उन्हें बाग़ के एक मंडप में दफ़नाया गया। फ़रवरी 1927 में पटियाला के महाराजा, अंग्रेज़ कप्तान आर्थर गिलिगन और ग्रांट गोवन यहाँ मिले। माना जाता है कि इसी बातचीत से भारत के क्रिकेट बोर्ड का ख़याल पनपा।"
+   }
+  },
+  "note": "Garden facts: Wikipedia + Live History India. Cricket line: Tribune (2019 opinion piece, so worded 'is said to') + Outlook Luxe/Wikipedia. Formal BCCI founding date disputed (Delhi vs Bombay), so the story does not give one. The cricket talk is told as said-to, not as the founding.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "shalimar-bagh",
+   "mughal",
+   "aurangzeb",
+   "garden"
+  ],
+  "location": {
+   "lng": 77.1542,
+   "lat": 28.7206
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Shalimar Bagh Mughal garden (28 43 14 N, 77 09 15 E)",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia; The Week (PTI); Outlook Traveller",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shalimar_Bagh,_Delhi",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Aurangzeb is said to have been crowned here",
+    "shortDescription": "Shalimar Bagh was built in 1653 under Shah Jahan, with a palace of mirrors. Aurangzeb is said to have been crowned here in 1658.",
+    "longDescription": "The area you are passing is Shalimar Bagh. In 1653, in Shah Jahan's reign, a Mughal garden was made here, with a palace of mirrors called Sheesh Mahal. Aurangzeb is said to have been crowned here in 1658, after he took the throne from his father. Later, the British Resident in Delhi used the garden as a summer retreat.",
+    "narrationHint": "Stress 'is said to': the coronation is reported by historians, not proven."
+   },
+   "hi": {
+    "title": "कहा जाता है औरंगज़ेब की ताजपोशी इसी बाग़ में हुई",
+    "shortDescription": "शालीमार बाग़ 1653 में शाहजहाँ के समय बना, इसमें शीशमहल है। कहा जाता है औरंगज़ेब की ताजपोशी 1658 में यहीं हुई।",
+    "longDescription": "आप जिस इलाक़े से गुज़र रहे हैं, वह शालीमार बाग़ है। शाहजहाँ के राज में 1653 में यहाँ एक मुग़ल बाग़ बना, जिसमें शीशमहल नाम का महल है। कहा जाता है कि पिता से गद्दी लेने के बाद 1658 में औरंगज़ेब की ताजपोशी यहीं हुई। बाद में दिल्ली में अंग्रेज़ रेज़िडेंट इस बाग़ को गर्मियों में आराम के लिए इस्तेमाल करता था।"
+   }
+  },
+  "note": "Three sources agree on 1653 and the said-to-be 1658 coronation. Outlook and Wikipedia name Shah Jahan or his wife as the commissioner; text says only 'in Shah Jahan's reign'. Site is about 0.7 km from the track. Reopened to the public in 2025; the story does not mention opening hours or restoration.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "narela",
+   "grand-trunk-road",
+   "jahangir"
+  ],
+  "location": {
+   "lng": 77.0857,
+   "lat": 28.8465
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OSM point for Narela railway station; the old sarai's exact site is not known, so the town is pinned",
+  "confidence": 0.85,
+  "sourceName": "Tuzuk-i-Jahangiri (Rogers and Beveridge translation, Project Gutenberg); Wikipedia",
+  "sourceUrl": "https://www.gutenberg.org/cache/epub/53674/pg53674-images.html",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Narela rest house that a rebel prince burned",
+    "shortDescription": "Emperor Jahangir wrote that he stayed at the Narela sarai while chasing his son Khusrau, who had burned it.",
+    "longDescription": "The station here is Narela, once a stage on the Grand Trunk Road. In the first year of his reign, Emperor Jahangir was chasing his son Khusrau, who had fled Agra to rebel. Jahangir's own memoir says he stayed at the Narela sarai, a rest house for travellers. He adds that Khusrau had burned it as he passed.",
+    "narrationHint": "Tell it as a small scene from a father chasing a rebel son."
+   },
+   "hi": {
+    "title": "नरेला की वह सराय जिसे बाग़ी शहज़ादे ने जला दिया",
+    "shortDescription": "बादशाह जहाँगीर ने लिखा कि बेटे ख़ुसरो का पीछा करते हुए वे नरेला की सराय में रुके, जिसे ख़ुसरो जला गया था।",
+    "longDescription": "यहाँ का स्टेशन नरेला है, जो कभी ग्रैंड ट्रंक रोड का एक पड़ाव था। राज के पहले साल में बादशाह जहाँगीर अपने बेटे ख़ुसरो का पीछा कर रहे थे, जो आगरा से भागकर बग़ावत पर उतर आया था। जहाँगीर की अपनी लिखी यादों में है कि वे नरेला की सराय में रुके, जो मुसाफ़िरों के ठहरने की जगह थी। वे यह भी लिखते हैं कि ख़ुसरो जाते हुए उसे जला गया था।"
+   }
+  },
+  "note": "Source one is the memoir itself (Gutenberg, Rogers and Beveridge translation, vol 1, section on Khusrau's flight); source two is Wikipedia (Narela); the Weekend Leader also names the memoir. The sarai's present site is unknown, so pinned at Narela station as approximate, tagged area. Wikipedia's c.1605 date is not used; the memoir says first year of reign.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "railway",
+   "badli",
+   "delhi-kalka-line"
+  ],
+  "location": {
+   "lng": 77.1375,
+   "lat": 28.7465
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Samaypur Badli railway station (28 44 47 N, 77 08 15 E)",
+  "confidence": 0.88,
+  "sourceName": "Graces Guide; FIBIS wiki; Wikipedia",
+  "sourceUrl": "https://www.gracesguide.co.uk/Delhi-Umballa-Kalka_Railway",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "This railway line opened on 1 March 1891",
+    "shortDescription": "The Delhi to Kalka line via Ambala was built by a private company registered in 1889. The full line opened on 1 March 1891.",
+    "longDescription": "The station you are passing is Badli. The line it stands on was built by a private company, the Delhi, Umballa and Kalka Railway, registered in January 1889. Umballa is today's Ambala. The whole line, about 161 miles from Delhi to Kalka, opened on 1 March 1891. At first, the East Indian Railway worked it.",
+    "narrationHint": "Give the date clearly. Explain Umballa means Ambala."
+   },
+   "hi": {
+    "title": "यह रेल लाइन 1 मार्च 1891 को खुली थी",
+    "shortDescription": "अंबाला होकर दिल्ली से कालका जाने वाली लाइन एक निजी कंपनी ने बनाई, जो 1889 में दर्ज हुई। पूरी लाइन 1 मार्च 1891 को खुली।",
+    "longDescription": "आप जिस स्टेशन से गुज़र रहे हैं, वह बदली है। जिस लाइन पर यह खड़ा है, उसे एक निजी कंपनी ने बनाया था, जिसका नाम दिल्ली, उम्बाला और कालका रेलवे था। यह कंपनी जनवरी 1889 में दर्ज हुई। उम्बाला आज का अंबाला है। दिल्ली से कालका तक करीब 161 मील की पूरी लाइन 1 मार्च 1891 को खुली। शुरू में इसे ईस्ट इंडियन रेलवे चलाती थी।"
+   }
+  },
+  "note": "Two sources: Graces Guide and FIBIS wiki (opening March 1891; Graces gives the exact day). Wikipedia also says 1891 but its infobox says 1889 (the company year), so the text gives 1889 only as registration. This is a line story pinned at Badli station; it is not a claim that Badli station opened in 1891.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "industry",
+  "tags": [
+   "samalkha",
+   "foundry",
+   "toka",
+   "farm-tools",
+   "area"
+  ],
+  "location": {
+   "lng": 77.0033,
+   "lat": 29.2415
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap search point for Samalkha (GT Road / railway station area); town story",
+  "confidence": 0.88,
+  "sourceName": "Panipat District Gazetteer (Haryana Gazetteers Organisation)",
+  "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3d79c6256b9bdac53a55801a066b70da3/uploads/2020/10/2020101459-3.pdf",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Samalkha, the town that casts farm tools",
+    "shortDescription": "Samalkha is known for its iron foundries, which make the toka chaff cutter, cane crushers, hand pumps and tube-well fittings.",
+    "longDescription": "The town you are passing is Samalkha. Panipat is famous for blankets, but Samalkha is known for iron. Its foundries cast farm tools. The best known is the toka, a machine that chops fodder for cattle. The town also makes cane crushers, hand pumps and fittings for tube wells. The district's own records call it famous for the quality of its farm tools.",
+    "narrationHint": "Say toka as it is said locally; pause after 'iron'."
+   },
+   "hi": {
+    "title": "समालखा, जहाँ खेती के औज़ार ढलते हैं",
+    "shortDescription": "समालखा अपनी लोहे की फ़ाउंड्रियों के लिए जाना जाता है। यहाँ टोका, गन्ना कोल्हू, हैंडपंप और ट्यूबवेल के पुर्ज़े बनते हैं।",
+    "longDescription": "जिस कस्बे से आप गुज़र रहे हैं, वह समालखा है। पानीपत कंबलों के लिए मशहूर है, लेकिन समालखा लोहे के काम के लिए जाना जाता है। यहाँ की फ़ाउंड्रियों में खेती के औज़ार ढलते हैं। सबसे मशहूर है टोका, यानी पशुओं का चारा काटने की मशीन। यहाँ गन्ना कोल्हू, हैंडपंप और ट्यूबवेल के पुर्ज़े भी बनते हैं। ज़िले के सरकारी रिकॉर्ड में इसे खेती के औज़ारों की बढ़िया क्वालिटी के लिए मशहूर बताया गया है।"
+   }
+  },
+  "note": "Two sources: Panipat District Gazetteer (Haryana Gazetteers Organisation, PDF read in full text) and the official Panipat district website (panipat.gov.in/industries, page last updated 2018). Both are government, one is the gazetteer and one the district site. The gazetteer is older (data to 2011). Tied to the 'Gazetteer' wording: 'agricultural implements' used for 'farm tools'. Samalkha railway station is 0.0 km from the track, km 73.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "panipat",
+   "hali",
+   "urdu",
+   "poet",
+   "area"
+  ],
+  "location": {
+   "lng": 76.97,
+   "lat": 29.3875
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia coordinates for Panipat town centre; town story",
+  "confidence": 0.9,
+  "sourceName": "Rekhta",
+  "sourceUrl": "https://www.rekhta.org/poets/altaf-hussain-hali/profile",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Urdu poet who was born in Panipat",
+    "shortDescription": "Altaf Hussain Hali was born in Panipat in 1837. He wrote the first biography of Ghalib and a landmark book of Urdu criticism.",
+    "longDescription": "The town you are passing is Panipat. In 1837 the Urdu poet Altaf Hussain Hali was born here. He wrote the first biography of the great poet Ghalib. His book on how to judge poetry is called the first critical manifesto of Urdu poetry. He also wrote a famous long poem, the Musaddas, in 1879. Hali died in Panipat in 1914.",
+    "narrationHint": "Say Hali as 'Haa-lee'; keep Ghalib's name clear."
+   },
+   "hi": {
+    "title": "पानीपत में जन्मे उर्दू शायर हाली",
+    "shortDescription": "अल्ताफ़ हुसैन हाली का जन्म 1837 में पानीपत में हुआ। उन्होंने ग़ालिब की पहली जीवनी लिखी।",
+    "longDescription": "जिस शहर से आप गुज़र रहे हैं, वह पानीपत है। 1837 में उर्दू शायर अल्ताफ़ हुसैन हाली का जन्म यहीं हुआ था। उन्होंने मशहूर शायर ग़ालिब की पहली जीवनी लिखी। शायरी को परखने पर उनकी किताब को उर्दू की पहली आलोचना का घोषणापत्र कहा जाता है। 1879 में उन्होंने मुसद्दस नाम की मशहूर लंबी नज़्म भी लिखी। हाली का इंतक़ाल 1914 में पानीपत में हुआ।"
+   }
+  },
+  "note": "Two sources: Rekhta poet profile and Wikipedia. Musaddas 1879 is from Wikipedia only (also in a search snippet), so it is the one softer fact; delete that sentence if you want strict two-source. Some sources say 'first book' of criticism, Rekhta says 'first critical manifesto', so the text uses the Rekhta wording. Panipat Junction is about 0.7 km from this pin. Pin is the town centre, so area tag.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "panipat",
+   "k-a-abbas",
+   "cinema",
+   "writer",
+   "area"
+  ],
+  "location": {
+   "lng": 76.9641,
+   "lat": 29.3903
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Panipat Junction station, used as a stand-in for the town",
+  "confidence": 0.88,
+  "sourceName": "The Print",
+  "sourceUrl": "https://theprint.in/india/writer-filmmaker-journalist-khwaja-ahmad-abbas-was-master-of-all-trades/436923",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Awara's writer was born in Panipat",
+    "shortDescription": "Khwaja Ahmad Abbas was born in Panipat in 1914. He wrote Raj Kapoor films and won a top prize at the first Cannes festival.",
+    "longDescription": "The station you are passing is Panipat Junction. In 1914 the writer Khwaja Ahmad Abbas was born in this town. He wrote the scripts of Raj Kapoor films like Awara and Shree 420. His script for Neecha Nagar won the top prize at the first Cannes film festival, in 1946. For years he also wrote a weekly column called Last Page for the magazine Blitz.",
+    "narrationHint": "Say 'Awara' and 'Shree four-twenty' clearly."
+   },
+   "hi": {
+    "title": "आवारा के लेखक पानीपत में जन्मे",
+    "shortDescription": "ख़्वाजा अहमद अब्बास का जन्म 1914 में पानीपत में हुआ। उन्होंने राज कपूर की फ़िल्में लिखीं।",
+    "longDescription": "जिस स्टेशन से आप गुज़र रहे हैं, वह पानीपत जंक्शन है। 1914 में लेखक ख़्वाजा अहमद अब्बास का जन्म इसी शहर में हुआ था। उन्होंने राज कपूर की फ़िल्मों आवारा और श्री 420 की स्क्रिप्ट लिखी। उनकी स्क्रिप्ट नीचा नगर को 1946 में पहले कान फ़िल्म समारोह का सबसे बड़ा इनाम मिला। वे कई साल तक ब्लिट्ज़ पत्रिका में हर हफ़्ते लास्ट पेज नाम का कॉलम भी लिखते रहे।"
+   }
+  },
+  "note": "Three sources: ThePrint, Encyclopedia.com, Wikipedia. Each fact has two. Awara year differs (1951 in Wikipedia, 1952 in Encyclopedia.com) so no year is spoken. His link to Hali is disputed in sources, so it is left out. Pin is Panipat Junction as a stand-in for the town, so area tag.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "karnal",
+   "battle-of-karnal",
+   "nadir-shah",
+   "1739",
+   "area"
+  ],
+  "location": {
+   "lng": 76.989,
+   "lat": 29.686
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia coordinates for Karnal city; battle was fought near the town, exact field not pinned",
+  "confidence": 0.86,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Karnal",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The three-hour battle that opened Delhi to Nadir Shah",
+    "shortDescription": "In February 1739 the Persian king Nadir Shah beat the Mughal army near Karnal in under three hours, then took Delhi.",
+    "longDescription": "The city you are passing is Karnal. In February 1739 the Persian king Nadir Shah fought the Mughal emperor Muhammad Shah in a battle near here. It lasted less than three hours, and the Persians won. Nadir Shah then marched to Delhi. His army looted the city. The Peacock Throne and the Koh-i-Noor diamond were taken to Persia.",
+    "narrationHint": "Keep the pace steady; name Karnal at the start."
+   },
+   "hi": {
+    "title": "तीन घंटे की वह जंग, जिसने दिल्ली खोल दी",
+    "shortDescription": "फ़रवरी 1739 में नादिर शाह ने करनाल के पास तीन घंटे से कम में मुग़ल फ़ौज को हरा दिया। फिर उसने दिल्ली लूटी।",
+    "longDescription": "जिस शहर से आप गुज़र रहे हैं, वह करनाल है। फ़रवरी 1739 में ईरान के बादशाह नादिर शाह और मुग़ल बादशाह मुहम्मद शाह की जंग यहीं पास में हुई। यह तीन घंटे से भी कम चली और ईरानी जीत गए। इसके बाद नादिर शाह दिल्ली पहुँचा। उसकी फ़ौज ने शहर को लूटा। तख़्त-ए-ताउस और कोहिनूर हीरा ईरान ले जाए गए।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Drishti IAS (an exam-prep education site, weaker than a newspaper). The exact date is inconsistent inside Wikipedia (13 or 24 February), so only 'February 1739' is used. Britannica gave 403 so could not be opened; a stronger second source would be Britannica or a book (Axworthy, The Sword of Persia). Battle site is 'near Karnal', not at the track. Karnal pin is 2.1 km from track (area allowance).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "rail",
+   "kurukshetra",
+   "junction",
+   "railway-history"
+  ],
+  "location": {
+   "lng": 76.8519,
+   "lat": 29.9694
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Kurukshetra Junction railway station (29°58′10″N 76°51′07″E); nearrail.py: km 157, 0.1 km from track",
+  "confidence": 0.85,
+  "sourceName": "FIBIS wiki (Thanesar-Kaithal Railway)",
+  "sourceUrl": "https://wiki.fibis.org/w/Thanesar-Kaithal_Railway",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "This station became a junction in 1910",
+    "shortDescription": "Kurukshetra Junction sits on a line opened in 1891. A branch to Kaithal opened here in December 1910.",
+    "longDescription": "The station you are passing is Kurukshetra Junction. The main line here opened in 1891, built by the Delhi Umballa Kalka Railway Company. In December 1910, a branch line opened from here to Kaithal, about 48 kilometres away. The company had signed the contract to build it a year earlier, in 1909. A branch leaving the main line is what makes a station a junction.",
+    "narrationHint": "Say it calmly, as the train slows or passes the station."
+   },
+   "hi": {
+    "title": "1910 में यह स्टेशन जंक्शन बना",
+    "shortDescription": "कुरुक्षेत्र जंक्शन 1891 में खुली लाइन पर है। दिसंबर 1910 में यहाँ से कैथल की शाखा लाइन शुरू हुई।",
+    "longDescription": "आप जिस स्टेशन से गुज़र रहे हैं, वह कुरुक्षेत्र जंक्शन है। यहाँ की मुख्य लाइन 1891 में खुली थी। इसे दिल्ली अंबाला कालका रेलवे कंपनी ने बनाया था। दिसंबर 1910 में यहाँ से कैथल तक एक शाखा लाइन शुरू हुई, जो करीब 48 किलोमीटर लंबी थी। कंपनी ने इसे बनाने का ठेका एक साल पहले, 1909 में, किया था। जो स्टेशन मुख्य लाइन से एक और लाइन को जोड़ता है, वही जंक्शन कहलाता है।"
+   }
+  },
+  "note": "Two independent sources: FIBIS wiki and Grace's Guide (Wikipedia only for coordinates). The 1910 date is consistent in both; a FIBIS revision mentions an 1898 narrow-gauge contract that conflicts, so text only says the line opened in December 1910 and avoids gauge and who ran it. Text does not say the branch still runs. Fibis says branch is from 'Kurukshetra', Grace's says 'Thanesar'; both are the same station area.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "area",
+   "rail",
+   "thanesar",
+   "harsha",
+   "archaeology"
+  ],
+  "location": {
+   "lng": 76.82722,
+   "lat": 29.97736
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap node for Harsh Ka Tila; nearrail.py: km 159, 2.0 km from track (town story, tag area)",
+  "confidence": 0.88,
+  "sourceName": "ThePrint",
+  "sourceUrl": "https://theprint.in/feature/around-town/harshavardhana-excavation-site-report-ex-asi-official/2970228/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Thanesar was once the capital of King Harsha",
+    "shortDescription": "Thanesar was the capital of Harsha's family in the seventh century. The mound of old ruins, Harsh ka Tila, lies in the town.",
+    "longDescription": "The town beside the track here is Thanesar. In the seventh century it was the capital of the Pushyabhuti kings, the family of the great ruler Harsha. He later moved his capital to Kannauj. The old ruins lie under a mound called Harsh ka Tila, about one kilometre long. Archaeologists began digging there in 1987. They found remains from the Kushan period to the late Mughal period.",
+    "narrationHint": "Name Thanesar clearly; the mound is a short way from the line."
+   },
+   "hi": {
+    "title": "थानेसर कभी राजा हर्ष की राजधानी था",
+    "shortDescription": "सातवीं सदी में थानेसर हर्ष के परिवार की राजधानी था। शहर में पुराने खंडहरों का टीला है, जिसे हर्ष का टीला कहते हैं।",
+    "longDescription": "रेल लाइन के पास बसा यह शहर थानेसर है। सातवीं सदी में यह पुष्यभूति राजाओं की राजधानी था। यह महान राजा हर्ष का परिवार था। बाद में हर्ष ने अपनी राजधानी कन्नौज बना ली। पुराने खंडहर एक टीले के नीचे हैं, जिसे हर्ष का टीला कहते हैं। यह करीब 1 किलोमीटर लंबा है। यहाँ खुदाई 1987 में शुरू हुई थी। इसमें कुषाण काल से लेकर मुग़ल काल के आख़िर तक के अवशेष मिले।"
+   }
+  },
+  "note": "Sources: Wikipedia (Thanesar) and ThePrint (2026 feature). ThePrint says the site is linked to Harsha's ancestral place; text says only that the Pushyabhuti family ruled from Thanesar, from Wikipedia. Britannica and Haryana Tourism pages were blocked from fetch. Pin is 2.0 km from track, so tagged area. 'Mound is in the town' not 'beside the track'; text says 'town beside the track' for Thanesar (Thanesar City station is on the line).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [],
+  "location": {
+   "lng": 76.8287,
+   "lat": 30.3382
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Ambala Cantonment Junction station",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Ambala%E2%80%93Attari_line",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Ambala sat on the old Delhi to Multan railway",
+    "shortDescription": "In 1870 a line of about 483 kilometres from Amritsar through Ambala to Ghaziabad joined Delhi with Multan.",
+    "longDescription": "The station ahead is Ambala Cantonment Junction. In 1870, the Scinde, Punjab and Delhi Railway finished a line of about 483 kilometres. It ran from Amritsar through Ambala and Saharanpur to Ghaziabad, where it joined the East Indian Railway. This tied Multan, now in Pakistan, to Delhi by rail. Ambala was one of the towns along that route.",
+    "narrationHint": "Calm, as if explaining a map."
+   },
+   "hi": {
+    "title": "अंबाला कभी दिल्ली से मुल्तान की पुरानी रेल पर था",
+    "shortDescription": "1870 में अमृतसर से अंबाला होते हुए ग़ाज़ियाबाद तक करीब 483 किलोमीटर की लाइन पूरी हुई, जिसने दिल्ली को मुल्तान से जोड़ा।",
+    "longDescription": "आगे अंबाला छावनी जंक्शन स्टेशन है। 1870 में सिंध, पंजाब और दिल्ली रेलवे ने करीब 483 किलोमीटर लंबी लाइन पूरी की। यह अमृतसर से अंबाला और सहारनपुर होकर ग़ाज़ियाबाद तक जाती थी, जहाँ यह ईस्ट इंडियन रेलवे से मिलती थी। इससे अब पाकिस्तान में पड़ने वाला मुल्तान रेल से दिल्ली से जुड़ गया। अंबाला इस रास्ते के शहरों में से एक था।"
+   }
+  },
+  "note": "Sources: Wikipedia (Ambala-Attari line) and FIBIS wiki (Sind, Punjab and Delhi Railway). Wording says 'Ambala' not the Cantt station, because the 1870 station is not named. Same pin as the 1947 story. Mind: FIBIS also has 14 Nov 1868 opening to Ambala but only from one site, left out.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "partition",
+   "railway"
+  ],
+  "location": {
+   "lng": 76.8287,
+   "lat": 30.3382
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Ambala Cantonment Junction station",
+  "confidence": 0.8,
+  "sourceName": "Partition Museum (Google Arts & Culture)",
+  "sourceUrl": "https://artsandculture.google.com/story/WgVBowz-A3aTIw",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "A painter's memory of Ambala station in 1947",
+    "shortDescription": "Artist Krishen Khanna was sent to Ambala station in 1947 to meet people coming from Pakistan, and later painted what he saw.",
+    "longDescription": "You are arriving at Ambala Cantonment station. In 1947, the artist Krishen Khanna was sent here by his father to meet family members coming from Pakistan. He saw tired, sad faces on the platform. The scene stayed with him. He later painted it, including the women waiting anxiously for people who had not yet arrived. He grew up to be a well known Indian painter.",
+    "narrationHint": "Quiet and respectful."
+   },
+   "hi": {
+    "title": "अंबाला स्टेशन की 1947 की एक चित्रकार की याद",
+    "shortDescription": "कलाकार कृष्ण खन्ना को 1947 में पिता ने अंबाला स्टेशन भेजा था, पाकिस्तान से आ रहे लोगों को लेने। उन्होंने बाद में वह दृश्य चित्र में उतारा।",
+    "longDescription": "आप अंबाला छावनी स्टेशन पहुँच रहे हैं। 1947 में कलाकार कृष्ण खन्ना को उनके पिता ने यहाँ भेजा था, ताकि वे पाकिस्तान से आ रहे परिवार के लोगों को लेकर आएँ। उन्होंने प्लेटफ़ॉर्म पर थके और उदास चेहरे देखे। वह नज़ारा उनके मन में बस गया। बाद में उन्होंने उसे चित्र में उतारा, जिसमें वे औरतें भी थीं जो बेचैनी से उन लोगों की राह देख रही थीं जो अभी पहुँचे नहीं थे। आगे चलकर वे भारत के जाने-माने चित्रकार बने।"
+   }
+  },
+  "note": "Sources: Partition Museum via Google Arts and Culture (caption on the painting says the people awaited were men who worked at his father's office) and Namtech Fine Art (says family members). Text avoids the conflict by saying 'family members' for the visit and 'people' for the painting. Namtech does not state the year; the Partition Museum does. Memory-based, so storyType verified_fact with confidence 0.8. Sensitive Partition topic, no deaths mentioned. Same pin as the 1870 story.",
+  "interestingness": 8.0
+ }
+]

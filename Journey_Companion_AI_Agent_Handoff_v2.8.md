@@ -166,7 +166,7 @@ Some of these overlap or were later replaced. The database total (467) is the tr
 4. A full-screen place list with search.
 5. Bring played stories back after 14 days.
 6. Features that need a new native build (4 free EAS builds left in this period): a chime before a story, audio focus and music ducking, spoken yes or no.
-7. Bigger projects: recorded audio (it would add to app size), Android Auto and CarPlay, trains, an iOS test route.
+7. Bigger projects: recorded audio (it would add to app size), Android Auto and CarPlay, train mode, an iOS test route. See section 12.
 8. Human review of stories and Hindi.
 9. **Rotate the database password.** It was shown in chat on an earlier day. Never write it into a file.
 
@@ -211,3 +211,88 @@ Then `DATABASE_URL=postgres://postgres:journey@localhost:55432/postgres node --i
 - Ask before long jobs, and explain reasons before making changes when the user asks "why" about a problem.
 - Cover every major road to a destination, not just one.
 - Distinguish what is confirmed from what is guessed. Say what was not checked.
+
+---
+
+## 12. Ideas and future plans
+
+These are ideas we talked about. None is promised. Order is set by the user.
+
+### 12.1 Train mode (user idea, 2026-12-01)
+
+The user asked: "we covered only road trips. what about train travel?" My answer was: a good fit, in some ways better than cars. Add it after the road version feels right.
+
+**Why trains suit the app**
+- The listener is a passenger. They have hours and a window. No driving safety limits, so they can read text, look at a picture and tap.
+- Most people use earphones, so the car-voice problem is smaller.
+- A train runs on a fixed line. If we know the train, we know every place it passes and when. That is the road story idea in its cleanest form.
+
+**What already works**
+- The app picks stories from location and heading. It does not care if the person is in a car or a coach.
+- Town and area stories (Panipat, Karnal, Mathura, Agra) apply to trains too.
+
+**What needs work**
+- **Stories are in the wrong place.** Ours sit along highways. The railway often runs a few km away. With the 1 km spot rule, many stories would not play from a train.
+- **New kinds of stories:** stations and their history, big rail bridges, junctions, what each station is known for eating.
+- **Signal.** Mobile data drops a lot on trains. The app would have to download the whole line before the trip, not just 100 km around the person.
+- **GPS.** It is weaker inside a coach, away from the window. Not tested.
+- **Pace.** A passenger can take more stories than a driver, so a shorter gap makes sense.
+- Each rail line needs its own line geometry (like road lines) and the `nearby-town` idea may help for towns near the track.
+
+**Plan**
+1. Add a "Train" choice next to driving. The person picks a line or a train from a list, like the destination list.
+2. Start with one line where we already have nearby content: Delhi to Agra or Delhi to Chandigarh.
+3. Write 30 to 40 stories placed on that rail line, and reuse town stories we already have.
+
+**A free first test (not done yet)**
+- Next time the user rides a train on Delhi to Agra or Delhi to Chandigarh, run the app as it is today.
+- The play log will show how GPS behaves in a coach and which road stories still play. That tells us how much work it is.
+
+**Where it fits:** after the "Take me there" button and road stories, and not before the road ride feels right to the user.
+
+### 12.2 Ideas from RoadTales (competitor, added 2026-11-22, status checked 2026-12-05)
+
+RoadTales is the closest product we know (iPhone, CarPlay, AI-written stories from Wikipedia sources, no Hindi). Its details are in v2.7, section "Competitor reference". Those details are from its own website and were not tested by us. Some v2.7 statements about our own app are out of date (Hindi is live now; no route is needed; the distances and route coverage have changed).
+
+| Idea | Status in our app |
+|---|---|
+| Work from location and heading, no route | **Built** (Explore mode) |
+| Show the source of each story | **Built** in "Stories around you" (source name and link). Not shown in drive mode, by design. |
+| Quiet / Normal / Talkative setting | Not built. The gap between stories is fixed in code. |
+| Pause stories when the car is parked | Not built. There is a walking-pace behaviour and "Stories around you" for parked use, but no automatic pause. |
+| Wait for the navigation voice to finish, lower music | Not built. Needs a new native build (audio focus and ducking). |
+| "Something's wrong" report button on each story | Not built. Idea only. |
+| Trip journal of stories heard | Not built. |
+| Offline | **We are better here.** Stories download for 100 km and play offline. |
+| Android and Hindi | **We are better here.** |
+
+**Our edge (do not lose it):** content Wikipedia does not have (local food, small temples, dhabas), verified facts, offline use, Android and Hindi. We should not compete on coverage.
+
+### 12.3 Feature list discussed with the user (as of 2026-12-04)
+
+Waiting for the user's yes:
+- Played stories come back after 14 days.
+- Full-screen place list with search, in place of the chips.
+- Shorter gap between stories when many are in reach (for example Meerut).
+
+Planned for later:
+- **"Take me there" button for food.** Only in "Stories around you" and for a passenger. Needs the food locations checked first (there are 79 food stories now).
+- Road stories for more roads (Delhi to Nainital, Delhi to Haridwar, Karnal to Chandigarh).
+
+Need a new native build (4 free EAS builds left in this period):
+- Soft chime before a story.
+- Lower the music, and wait while Google Maps speaks.
+- Spoken "say yes" for directions (needs speech recognition).
+
+Bigger projects:
+- **Recorded audio files.** Better voice, stored on a server and fetched for nearby stories.
+- **Android Auto and CarPlay.** Needs the audio files first. CarPlay also needs an iPhone app and Apple approval.
+- **Train mode** (12.1).
+- **iOS testing** without the App Store: possible ways were discussed in chat; not set up.
+
+Content and other open items:
+- Town food stories for the Chandigarh road (waiting for the user's places or a decision on the source rule). Puran Singh Dhaba in Ambala is ready.
+- The Godavari Market story (waiting for the user's description).
+- The branch is ahead of `main` only by content files, app code and docs. The server code (road lines, nearby API) is already merged and deployed. Merge the branch when convenient to keep `main` current.
+- Rotate the database password.
+- A human read of the stories, and exact coordinates for many places.
