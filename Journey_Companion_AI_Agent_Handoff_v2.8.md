@@ -1,0 +1,213 @@
+# Journey Companion (Safarnama) — Handoff v2.8
+
+**Date:** 2026-12-05
+**Replaces:** v2.7 where the two differ. v2.7 (2026-09-27, last edited 2026-11-22) is still the long spec for the backend model. This file is the current state. Where this file and v2.7 disagree, this file wins.
+
+Written in plain English on purpose. Short sentences.
+
+---
+
+## 1. What the product is today
+
+A phone app, called Safarnama, that tells a driver short stories by voice about the places they pass. It works from the phone's position and heading. It does not need a route.
+
+There are two ways to use it:
+- **Drive mode (Explore):** stories play on their own, picked by distance, direction, and story kind.
+- **Stories around you:** a list of stories close to the person, for passengers and for people on foot or in a town.
+
+The main product idea has not changed: "Navigation tells you where to go. Journey Companion tells you what you are passing through."
+
+## 2. How the live system is set up
+
+| Part | What it is |
+|---|---|
+| Backend | Node, TypeScript, Fastify. Folder `backend/`. |
+| Database | PostgreSQL with PostGIS, on Supabase. Table `content`. |
+| Hosting | Render. It deploys from the **`main`** branch. |
+| App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
+| Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
+| Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **10**. |
+
+Live API for the app:
+`GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
+- `radiusMeters` max 300000. `limit` max 1000. `lang` is `en` or `hi`.
+- Road stories also return `routeLine`.
+- The app downloads everything within 100 km of the person and refreshes as they move.
+
+### Live content on 2026-12-05
+- **467 active stories**, all `verified` and all with Hindi.
+- Road stories (with a line): 31
+- `area`: 137, `detour`: 5, `nearby-town`: 14, `must-hear`: 30
+- Food: 79 (60 `veg`, 19 `non-veg`)
+
+(An earlier estimate of "about 427" in chat was wrong. These numbers come from the database.)
+
+## 3. How v2.8 differs from v2.7 (decisions we changed)
+
+| v2.7 said | Now |
+|---|---|
+| Journeys with a route line, simulator, ranking later. | The live app does not use a route. It uses position and heading ("Explore"). The journey simulator still exists in the backend but is not the product. |
+| No ranking. `interestingness` not needed. | Still no ranking. But the database column `interestingness` is `NOT NULL`, so the importer needs a number. We set 8.0 for normal stories, 7.5 for weaker ones, 7.6 for road stories. Nothing reads it for ordering. |
+| One distance rule for every story. | Distance rules by story kind (see section 4). |
+| Stories only about places near the road. | Added road stories (about the road itself), a destination choice, and a tier for towns up to 15 km off a road that bypasses them. |
+| Speak sentence by sentence (tried). | Reverted. The whole story is spoken in one go. Sentence-by-sentence made long pauses. The English voice is the phone default. |
+
+## 4. How the app picks a story (Explore mode)
+
+Code: `mobile-app/src/ahead.ts`, `explore.ts`, `interests.ts`, `places.ts`.
+
+The app checks two distances for each story: how far **ahead** of the car it is, and how far to the **side**. Behind the car does not count, except a small allowance for GPS error. A story gets the **widest** limit that its tags allow.
+
+| Kind | How to mark it | Ahead | Side |
+|---|---|---|---|
+| Spot (fort, bridge, temple, shop) | no tag | 2 km | 1 km |
+| Whole town or region | `area` | 5 km | 5 km |
+| Food | category `food` (also needs `veg` or `non-veg`) | 5 km | 5 km |
+| Worth a short detour | `detour` (text must say it is a short detour and how far) | 4 km | 4 km |
+| Must hear | `must-hear` (editor only, helpers never choose it) | 3 km | 3 km |
+| Town far off a bypass road | `nearby-town` (text must name the town) | 10 km | 15 km |
+| Road story | `routeLine` + tags `road` and `expressway` or `highway` | told when the car is within 400 m of its line | |
+
+Other rules:
+- **Road stories** play either direction, only as filler (a normal story always goes first), and only after **12 quiet minutes**. They are ignored at walking pace and when a destination is set.
+- **Played stories** are remembered, so a story does not repeat on the same device. Bringing played stories back after 14 days is **not built yet**.
+- **Destination ("Heading somewhere?")**: the person picks a place from `places.ts` (A to Z). Stories inside that place's radius play first, starting 20 km out, with at least 60 seconds between them. Places list has 37 entries. A place's radius is set per place in `places.ts`.
+- **Voice**: `keepVoiceWarm` plays a silent utterance every 2.5 minutes so the voice does not go cold (it took about 10 seconds to start after long silence). The English rate is 0.85. Whether the keep-warm fix works on the phone is **not confirmed**.
+- **Vegetarian setting**: when on, non-veg food stories are skipped.
+- **Play log** (`playLog.ts`, `locationTask.ts`): records `drive_started`, `drive_stopped`, a `position` event every 2 minutes (with heading and what was tellable), and `startDelaySeconds`. Maximum 1500 entries. Use it to check a drive. Two drives (2026-11-29 and 2026-12-01) shaped most of these rules.
+
+## 5. Story data and how stories get in
+
+### The row
+Table `content`: id, `content_key` (unique, made from title, source, lng and lat), category, tags, location (PostGIS point), interestingness, confidence, source name and URL, review status, `verified`, family friendly, `active`, `story_type`, `route_line` (LineString, only for road stories). English and Hindi text sit in the translation tables.
+
+- `story_type` must be `verified_fact` or `local_tradition`. Anything else makes the whole import fail. (This bit us on 2026-12-05.)
+- Migrations are in `db/migrations/`. `007_content_route_line.sql` added `route_line`. It is applied on the live database.
+
+### Import
+```bash
+cd backend
+DATABASE_URL='<the live connection string>' node --import tsx scripts/import-content.ts ../<file>.json
+```
+- Safe to run again. It matches by `content_key`.
+- All or nothing: if one story fails, nothing is written.
+- It accepts `routeLine` as `[[lng,lat], ...]` and writes it in a second UPDATE.
+- It does not read a `facts` field. `facts` and `note` are for editors only.
+
+### Writing rules (these hold for every batch)
+- **Two independent sources**, both opened and read, for every story. One may be Wikipedia. The other must not be Wikipedia or a copy of it. One source only: leave it out or word it "said to".
+- **English** `longDescription`: 45 to 80 words (aim for 75 or less). `title`: at most 9 words, no full stop. Spoken, plain, short sentences.
+- **Hindi**: simple Devanagari, no Latin letters, sentences end with "।", numbers as digits.
+- Do not name Wikipedia or "according to" inside the story text.
+- Do not write crash or death numbers, news that will go out of date (tolls, planned openings), or one-off events.
+- Legends are worded as legends (`local_tradition`).
+- Hedge claims that sources dispute ("said to", "described as").
+- Whole-road stories never say "ahead", "behind", "start", "end", "entered".
+- Religious or political places (for example Ayodhya, Sambhal): neutral, well-sourced facts only.
+- Coordinates: real, from Wikipedia or OpenStreetMap. Never guess. Mark `coordinateQuality` honestly. Town-centre pins are `approximate`.
+- Food: only famous, real, still-running places, confirmed by a major newspaper, magazine or official tourism page. Travel blogs and listing sites alone are not enough.
+
+### Road lines
+- Built from the public OSRM router (`router.project-osrm.org`), cut between named endpoints, then simplified (Douglas–Peucker, 0.0003 degrees). `location` is the middle of the line.
+- Check the line with the step names OSRM returns. Lines went through the wrong road several times when the waypoints were off the highway. Use waypoints on the highway.
+- OpenStreetMap (Overpass) can confirm a road exists. The Overpass servers time out often. Retry on the second server.
+- Lines are approximate. The 400 m rule absorbs small errors.
+
+## 6. What is covered (content files in the repo root)
+
+| File | Stories | Notes |
+|---|---|---|
+| `delhi-ncr-food-content-v1.json` | 37 | Delhi NCR food |
+| `delhi-agra-content-v1.json` | 66 | Delhi to Agra |
+| `delhi-chandigarh-nh44-content-v1.json` | 54 | Delhi to Chandigarh |
+| `delhi-nainital-content-v1.json`, `…-gap-fill-v1.json` | 99, 13 | Delhi to Nainital |
+| `delhi-rishikesh-roorkee-haridwar-content-v1.json` | 16 | |
+| `noida-extension-to-muzaffarnagar-content-v1.json` and gap fills | 184 + two files | |
+| `casa-greens-…` files | 16, 3, 11 | First test routes |
+| `weak-stories-rewritten-v1.json` | 59 | Rewrites of weak stories |
+| `delhi-jaipur-content-v1.json`, `…-gap-fill-v1.json` | 42, 7 | Delhi to Jaipur (several roads) |
+| `delhi-jaipur-road-stories-v1.json` | 8 road | |
+| `delhi-agra-chandigarh-road-stories-v1.json` | 6 road | Yamuna Expressway, Delhi to Chandigarh |
+| `delhi-meerut-road-stories-v1.json` | 4 road | |
+| `delhi-mussoorie-content-v1.json` | 30 | Delhi to Mussoorie, Dehradun |
+| `delhi-lucknow-ayodhya-content-v1.json` | 61 | Muzaffarnagar and Delhi to Lucknow, Lucknow to Ayodhya, 5 road stories (Agra–Lucknow Expressway, old Delhi to Lucknow road) |
+| `delhi-ganga-expressway-content-v1.json` | 40 | Ganga Expressway, 5 road stories |
+
+Some of these overlap or were later replaced. The database total (467) is the truth, not the sum of this table.
+
+`stories-*.md` files (repo root, not committed) are readable copies of these files for review.
+
+### Routes by road
+- **Delhi to Lucknow:** Google (2026-12) offers three, all through the Ganga Expressway. Meerut to Lucknow uses the Ganga Expressway for about 371 km, then joins the Agra–Lucknow Expressway near Unnao (about 80.34 E, 26.91 N) for the last 49 km. The older Yamuna and Agra–Lucknow route is also covered.
+- **Muzaffarnagar to Lucknow:** same road after Meerut.
+- **Ganga Expressway:** phase 1 (Meerut to Prayagraj, 594 km) opened 2026-04-29, per the user and press. OpenStreetMap maps it as a motorway from Meerut to past Unnao. Our line stops at the Unnao junction because we only cover Lucknow.
+- The expressway runs through open country and bypasses towns. Most towns are 10 to 50 km from it. That is why the `nearby-town` tier was added.
+
+## 7. Known gaps and weak spots
+
+- **Not written:** town food stories for Delhi to Chandigarh (Karnal and others) — helpers found no qualifying sources; only Puran Singh Dhaba (Ambala Cantt) is ready and not imported.
+- **Not written:** Eastern Peripheral Expressway and NH334 links for the Delhi to Lucknow routes. Meerut and Muzaffarnagar already have stories.
+- **Silence:** NH48 beyond Neemrana to Jaipur has almost nothing (about 131 minutes of quiet in a test). Karnal to Chandigarh has no road stories. Roorkee to Haridwar is thin. The Ganga Expressway stays quiet for long stretches: nearly all villages beside it are unnamed and have no history in any source.
+- **Ganga Expressway Lucknow side:** Havelock, Badarka and Nawabganj stories belong to the Kanpur–Lucknow road, 25 to 45 km from the Ganga route. They show in "Stories around you".
+- **Sources:** many stories rely on Wikipedia plus one weaker source (exam-prep sites, tourism sites). The Kakori story's second source is an exam-prep site.
+- **Pins:** many pins are town or market centres, not the exact shop or site.
+- **Human review:** most stories have never been read by a person. Hindi has not been read by a native speaker.
+- **Unverified on a phone:** the voice keep-warm fix, and the `nearby-town` tier (update 10).
+- **Kanwar story:** seasonal. Not decided how to handle.
+- **Godavari Market story:** waiting for a description from the user.
+- **Lucknow to Ayodhya:** no road story found.
+
+## 8. Open work (not started unless noted)
+
+1. Town food stories for Delhi to Chandigarh (user to send places or relax the source rule).
+2. Road stories for Delhi to Nainital, Delhi to Haridwar and Karnal to Chandigarh.
+3. "Take me there" button for "Stories around you" (passengers only, needs a check that the place is a food location).
+4. A full-screen place list with search.
+5. Bring played stories back after 14 days.
+6. Features that need a new native build (4 free EAS builds left in this period): a chime before a story, audio focus and music ducking, spoken yes or no.
+7. Bigger projects: recorded audio (it would add to app size), Android Auto and CarPlay, trains, an iOS test route.
+8. Human review of stories and Hindi.
+9. **Rotate the database password.** It was shown in chat on an earlier day. Never write it into a file.
+
+## 9. How to do common jobs
+
+**Publish a phone update** (from `mobile-app/`):
+```bash
+npx eas-cli@latest update --channel preview --environment preview --platform android --message "<text>" --non-interactive
+```
+`--environment preview` is required. Bump `UPDATE_NUMBER` in `App.tsx` first. Close and reopen the app twice to get it.
+
+**Ship server or content changes:** content goes straight into the live database with the importer (no deploy). Server code deploys when `main` is merged. Open the pull request here:
+`https://github.com/akshayjn93/journey-companion-recommendation/compare/main...safarnama-mobile-app?expand=1`
+(`gh` is not signed in on this machine.)
+
+**Run backend tests:** they need PostGIS. A throwaway container works:
+```bash
+docker run -d --name road-test-db -e POSTGRES_PASSWORD=journey -p 55432:5432 postgis/postgis:16-3.4
+```
+Then `DATABASE_URL=postgres://postgres:journey@localhost:55432/postgres node --import tsx --test <test files>` from `backend/`. (41 tests passed at the last run. The first start can race on `CREATE EXTENSION`; wait and retry.)
+
+**Typecheck:** backend `../mobile-app/node_modules/.bin/tsc --noEmit -p tsconfig.json`; app `npx tsc --noEmit` from `mobile-app/`.
+
+**Read a drive:** export the play log from the app and read `drive_started`, `position` and `startDelaySeconds` events. See `logs.txt` and `logs1.txt` in the repo root for two examples.
+
+**Write a new route's stories:** (1) list the major roads a map app offers, and cover all of them (shared stretches once); (2) check what is already live; (3) give helpers a written brief with the rules in section 5 and a coordinate box; (4) check every draft for word count, Hindi script, tags, and distance from the road; (5) show the user the titles; (6) import only after the user says go live.
+
+## 10. Things that went wrong and the fix (so they are not repeated)
+
+- A guess about the gap in NH48 silence was wrong (said 50 km, measured 147 km). Measure with a simulation (drive a road line at 70 km/h against the live stories) before claiming a gap size.
+- Helpers write 90 to 100 words when the brief is missing or vague. Put the rules in the brief itself.
+- Long-session briefs saved in a temporary folder can vanish. The rules are now in section 5 of this file.
+- Whole-road stories that said "you have just entered" were wrong. Use road-wide wording.
+- A wrong claim ("Grand Trunk Road is now India's longest highway") was caught on review. Always check "longest" and "first" claims against two sources.
+- A story far from the road never plays on that road. Check each draft's distance against the real line before promising coverage. Expressways bypass towns.
+- Do not store the live database password in any file or message.
+
+## 11. Rules the user has set
+
+- Use simple, everyday English. Short sentences.
+- Ask before: importing to the live database, pushing, merging, or sending a phone update. Wait for "yes, go live".
+- Ask before long jobs, and explain reasons before making changes when the user asks "why" about a problem.
+- Cover every major road to a destination, not just one.
+- Distinguish what is confirmed from what is guessed. Say what was not checked.
