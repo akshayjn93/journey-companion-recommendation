@@ -39,6 +39,18 @@ export const PLACES: Place[] = [
   { id: 'kurukshetra', name: 'Kurukshetra', lng: 76.8783, lat: 29.9695, radiusMeters: 7000 },
   { id: 'vrindavan', name: 'Vrindavan', lng: 77.7006, lat: 27.5806, radiusMeters: 5000 },
   { id: 'jaipur', name: 'Jaipur', lng: 75.7873, lat: 26.9124, radiusMeters: 14000 },
+  { id: 'mussoorie', name: 'Mussoorie', lng: 78.0644, lat: 30.4598, radiusMeters: 8000 },
+  { id: 'dehradun', name: 'Dehradun', lng: 78.0322, lat: 30.3165, radiusMeters: 10000 },
+  { id: 'saharanpur', name: 'Saharanpur', lng: 77.551, lat: 29.968, radiusMeters: 6000 },
+  { id: 'deoband', name: 'Deoband', lng: 77.68, lat: 29.69, radiusMeters: 5000 },
+  { id: 'lucknow', name: 'Lucknow', lng: 80.9462, lat: 26.8467, radiusMeters: 20000 },
+  { id: 'ayodhya', name: 'Ayodhya', lng: 82.1998, lat: 26.7922, radiusMeters: 9000 },
+  { id: 'kanpur', name: 'Kanpur', lng: 80.3319, lat: 26.4499, radiusMeters: 8000 },
+  { id: 'kannauj', name: 'Kannauj', lng: 79.9139, lat: 27.0514, radiusMeters: 6000 },
+  { id: 'etawah', name: 'Etawah', lng: 79.0215, lat: 26.7855, radiusMeters: 8000 },
+  { id: 'firozabad', name: 'Firozabad', lng: 78.3957, lat: 27.1591, radiusMeters: 6000 },
+  { id: 'bareilly', name: 'Bareilly', lng: 79.4304, lat: 28.367, radiusMeters: 12000 },
+  { id: 'shahjahanpur', name: 'Shahjahanpur', lng: 79.91, lat: 27.88, radiusMeters: 6000 },
   { id: 'alwar', name: 'Alwar', lng: 76.6, lat: 27.5666, radiusMeters: 8000 },
 ];
 

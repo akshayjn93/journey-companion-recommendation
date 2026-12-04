@@ -1,0 +1,2379 @@
+[
+  {
+    "category": "history",
+    "tags": [
+      "savoy",
+      "hotel",
+      "mystery",
+      "agatha-christie",
+      "ruskin-bond",
+      "mussoorie",
+      "happy-valley"
+    ],
+    "location": {
+      "lng": 78.0617,
+      "lat": 30.4601
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "Wikipedia coordinates 30°27′36″N 78°03′42″E (Savoy Hotel, Mussoorie); OSM node 30.46015, 78.06244 agrees within 0.1 km",
+    "confidence": 0.8,
+    "sourceName": "The Conversation",
+    "sourceUrl": "https://theconversation.com/strychnine-at-the-savoy-was-agatha-christies-mysterious-affair-at-styles-inspired-by-an-indian-murder-73326",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A locked room at the Savoy hotel",
+        "shortDescription": "In 1911 a woman was found dead in a locked room at the Savoy in Mussoorie. Ruskin Bond believes the case inspired Agatha Christie's first novel.",
+        "longDescription": "Look for the old wooden Gothic hotel among the trees, the Savoy. A Lucknow barrister, Cecil Lincoln, built it around 1902. In 1911 a guest, Frances Garnett-Orme, was found dead in her room. The door was locked from inside. A post-mortem found prussic acid. Her companion, Eva Mountstephen, was tried and acquitted. The writer Ruskin Bond believes the case inspired Agatha Christie's first novel. That link is a theory. It has never been proved.",
+        "narrationHint": "Look for the old wooden hotel on the slope, the Savoy. Say 'Ruskin Bond believes' and 'a theory'. Do not say the link is proven."
+      },
+      "hi": {
+        "title": "सेवॉय होटल का बंद कमरा",
+        "shortDescription": "1911 में मसूरी के सेवॉय होटल के एक बंद कमरे में एक महिला मरी मिली। रस्किन बॉन्ड मानते हैं कि इसी केस से अगाथा क्रिस्टी को अपने पहले उपन्यास का विचार मिला।",
+        "longDescription": "पेड़ों के बीच लकड़ी की पुरानी गॉथिक इमारत देखिए, यही सेवॉय होटल है। लखनऊ के वकील सेसिल लिंकन ने इसे क़रीब 1902 में बनवाया था। 1911 में यहाँ ठहरी फ़्रांसेस गार्नेट-ओर्मे अपने कमरे में मरी मिलीं। दरवाज़ा अंदर से बंद था। जाँच में प्रूसिक एसिड मिला। उनकी साथी ईवा माउंटस्टीफ़न पर मुक़दमा चला और वे बरी हो गईं। रस्किन बॉन्ड मानते हैं कि इसी केस से अगाथा क्रिस्टी के पहले उपन्यास को विचार मिला। यह बस एक अनुमान है। इसका पक्का सबूत कभी नहीं मिला।",
+        "narrationHint": "ढलान पर लकड़ी का पुराना होटल देखिए, सेवॉय। 'रस्किन बॉन्ड मानते हैं' और 'अनुमान' कहिए। इसे सच साबित हुआ मत कहिए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Hotel built by Cecil D. Lincoln, a Lucknow barrister, who acquired the estate around 1895 and built the Savoy over the next five years; English Gothic style, mostly in wood; Wikipedia gives 1902 as the year it was established.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Savoy_Hotel,_Mussoorie"
+      },
+      {
+        "fact": "Frances Garnett-Orme, a 49-year-old spinster, was found dead on her bed at the Savoy; the door was locked from inside; autopsy found prussic acid (hydrogen cyanide); companion Eva Mountstephen had left for Lucknow that morning; she was tried and acquitted for lack of evidence.",
+        "sourceUrl": "https://theconversation.com/strychnine-at-the-savoy-was-agatha-christies-mysterious-affair-at-styles-inspired-by-an-indian-murder-73326"
+      },
+      {
+        "fact": "Same case: Lady Frances Garnett-Orme found dead on 19 September 1911 in her room at the Savoy, doors locked from inside; post mortem found prussic acid; companion Eva Mountstevens, 35, arrested about two months later; acquitted of murder in March 1912.",
+        "sourceUrl": "https://www.storiesofthesupernatural.info/strangerthanfiction/death-by-suggestion"
+      },
+      {
+        "fact": "Ruskin Bond believes the case inspired Agatha Christie's The Mysterious Affair at Styles (1920); the Conversation says the link is not proven and rests on Bond's view and textual parallels.",
+        "sourceUrl": "https://theconversation.com/strychnine-at-the-savoy-was-agatha-christies-mysterious-affair-at-styles-inspired-by-an-indian-murder-73326"
+      },
+      {
+        "fact": "Ruskin Bond says the case supposedly inspired Christie's first novel; the article calls the Christie connection attributed to a single source.",
+        "sourceUrl": "https://www.storiesofthesupernatural.info/strangerthanfiction/death-by-suggestion"
+      }
+    ],
+    "note": "Two sources: The Conversation (Arup Chatterjee, 2 March 2017) and Stories of the Supernatural 'Death by suggestion' (undated); Wikipedia for the hotel. BOOM (6 March 2017) was also opened but it republishes The Conversation, so it is not counted as independent. The sources disagree on the court (Allahabad vs Calcutta), the trial year, the spelling of names and on strychnine vs prussic acid; the text uses only what both agree on (locked room, prussic acid, acquittal) and says 'tried' without naming the court or year. Exact death date (19 Sept 1911) is from one source, so only '1911' is used. The doctor-poisoned and Kipling/Doyle claims are left out. Christie link worded as a theory.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "camels-back-road",
+      "cemetery",
+      "john-lang",
+      "rani-of-jhansi",
+      "ruskin-bond",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0748,
+      "lat": 30.4635
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OSM node 'Camels Back Road' 30.46347, 78.07482 (Picture Palace end); the cemetery's own coordinates were not found in Wikipedia or OSM, so it lies somewhere along the road, within about 1.5 km",
+    "confidence": 0.8,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/John_Lang_(writer)",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Rani of Jhansi's lawyer, buried on Camel's Back Road",
+        "shortDescription": "John Lang, an Australian-born barrister believed to have acted for the Rani of Jhansi, lies in the old cemetery on Camel's Back Road. His grave was lost for almost a hundred years.",
+        "longDescription": "The old cemetery on Camel's Back Road holds the grave of John Lang, an Australian-born writer and barrister. He is believed to have been the lawyer of Rani Lakshmibai of Jhansi in her case against the East India Company. In 1845 he started a newspaper that often criticised the Company. He died in Mussoorie in 1864. His grave is said to have been lost for almost a hundred years, until the writer Ruskin Bond found it again.",
+        "narrationHint": "The cemetery lies along Camel's Back Road, near where you are. Say 'is believed to have' for the Rani's case. Say 'Wikipedia says' for Ruskin Bond finding the grave."
+      },
+      "hi": {
+        "title": "रानी झाँसी के वकील, कैमल्स बैक रोड पर दफ़न",
+        "shortDescription": "जॉन लैंग ऑस्ट्रेलिया में जन्मे वकील थे। माना जाता है कि वे झाँसी की रानी के वकील थे। उनकी क़ब्र कैमल्स बैक रोड के पुराने क़ब्रिस्तान में है और क़रीब सौ साल तक खोई रही।",
+        "longDescription": "कैमल्स बैक रोड का पुराना क़ब्रिस्तान जॉन लैंग की क़ब्र की जगह है। वे ऑस्ट्रेलिया में जन्मे लेखक और वकील थे। माना जाता है कि वे झाँसी की रानी लक्ष्मीबाई के वकील थे, जब रानी का मुक़दमा ईस्ट इंडिया कंपनी के ख़िलाफ़ चला। 1845 में उन्होंने एक अख़बार शुरू किया, जो अक्सर कंपनी की आलोचना करता था। 1864 में मसूरी में उनकी मौत हुई। कहा जाता है कि उनकी क़ब्र क़रीब सौ साल तक खोई रही, फिर लेखक रस्किन बॉन्ड ने उसे ढूँढ निकाला।",
+        "narrationHint": "क़ब्रिस्तान कैमल्स बैक रोड पर, आपके आसपास है। रानी के केस के लिए 'माना जाता है' कहिए। रस्किन बॉन्ड के लिए 'विकिपीडिया के मुताबिक़' कहिए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "John Lang (19 December 1816 - 20 August 1864) died in Mussoorie and is buried in Camel's Back Cemetery.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/John_Lang_(writer)"
+      },
+      {
+        "fact": "His grave had been lost for almost a century until it was sought out and discovered by Ruskin Bond.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/John_Lang_(writer)"
+      },
+      {
+        "fact": "Lang was a barrister who took the Rani of Jhansi (Lakshmibai) as a high-profile client against the East India Company.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/John_Lang_(writer)"
+      },
+      {
+        "fact": "Australian writer and barrister, buried at the Camel's Back Road cemetery (established 1829 per plaque); believed to have represented Rani Laxmibai; founded 'The Moffusilite' in 1845, often critical of the East India Company.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/community/men-and-memories-of-raj-lie-buried-in-mussoorie-cemeteries-176123"
+      },
+      {
+        "fact": "Australian-born author and barrister who spent his last years in Landour; defended the Rani of Jhansi in her case over the Doctrine of Lapse.",
+        "sourceUrl": "https://www.freepressjournal.in/featured-blog/letter-from-the-hills-tombstones-that-talk"
+      }
+    ],
+    "note": "Three sources opened: Wikipedia, Tribune (Ajay Ramola, 28 Dec 2015), Free Press Journal (Ganesh Saili, 21 Sept 2019). Only Wikipedia says Bond found the grave, so it is attributed to Wikipedia. Tribune and FPJ do not name Bond. The Rani link is worded 'believed' (Tribune). Cemetery location is approximate: the road point is from OSM, the cemetery itself was not found on OSM/Wikipedia. FPJ says Lang's last years were in Landour and does not state where he is buried.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "camels-back-road",
+      "cemetery",
+      "light-brigade",
+      "crimean-war",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0748,
+      "lat": 30.4635
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OSM node 'Camels Back Road' 30.46347, 78.07482; cemetery not on OSM/Wikipedia, so within about 1.5 km along the road",
+    "confidence": 0.8,
+    "sourceName": "Tribune India",
+    "sourceUrl": "https://www.tribuneindia.com/news/archive/community/men-and-memories-of-raj-lie-buried-in-mussoorie-cemeteries-176123",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "'One of the Six Hundred' is buried in Mussoorie",
+        "shortDescription": "A man who rode in the Charge of the Light Brigade in 1854 is buried in the old cemetery on Camel's Back Road. His stone says 'One of the Six Hundred'.",
+        "longDescription": "In the old cemetery on Camel's Back Road lies a man who rode in the Charge of the Light Brigade. He is John Hindmarsh. The charge took place at Balaclava in the Crimean War in 1854, and Tennyson made it famous in a poem. Hindmarsh was buried here on 16 April 1890, in his 59th year. His grave says 'One of the Six Hundred'. His wife Amelia was buried beside him in 1896.",
+        "narrationHint": "The cemetery is on Camel's Back Road, near where you are. Do not give a number of survivors; sources disagree."
+      },
+      "hi": {
+        "title": "'छह सौ में से एक' मसूरी में दफ़न है",
+        "shortDescription": "1854 में लाइट ब्रिगेड के हमले में घोड़े पर सवार एक आदमी मसूरी के कैमल्स बैक रोड वाले पुराने क़ब्रिस्तान में दफ़न है। उसके पत्थर पर लिखा है 'छह सौ में से एक'।",
+        "longDescription": "कैमल्स बैक रोड के पुराने क़ब्रिस्तान में एक ऐसा आदमी दफ़न है, जो लाइट ब्रिगेड के हमले में शामिल था। उनका नाम जॉन हिंडमार्श है। यह हमला 1854 में क्रीमिया की लड़ाई के दौरान बालाक्लावा में हुआ था, और टेनिसन ने इस पर मशहूर कविता लिखी। हिंडमार्श को यहाँ 16 अप्रैल 1890 को दफ़नाया गया, जब वे 59वें साल में थे। उनकी क़ब्र पर लिखा है 'छह सौ में से एक'। उनकी पत्नी एमेलिया को 1896 में उनके बगल में दफ़नाया गया।",
+        "narrationHint": "क़ब्रिस्तान कैमल्स बैक रोड पर, आपके आसपास है। बचे हुए सिपाहियों की गिनती मत बताइए, स्रोत अलग-अलग कहते हैं."
+      }
+    },
+    "facts": [
+      {
+        "fact": "John Hindmarsh was buried here per the Lych Gate burial book; described as a survivor of the charge of 600 British cavalry in the Crimean War, which Tennyson immortalised.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/community/men-and-memories-of-raj-lie-buried-in-mussoorie-cemeteries-176123"
+      },
+      {
+        "fact": "John A. Hindmarsh, one of the survivors of the Charge of the Light Brigade, buried 16 April 1890 in his 59th year; inscription 'One of the Six Hundred'; linked to the 1854 Battle of Balaclava.",
+        "sourceUrl": "https://www.freepressjournal.in/featured-blog/letter-from-the-hills-tombstones-that-talk"
+      },
+      {
+        "fact": "His wife Amelia Hindmarsh was buried beside him in 1896.",
+        "sourceUrl": "https://www.freepressjournal.in/featured-blog/letter-from-the-hills-tombstones-that-talk"
+      }
+    ],
+    "note": "Two sources opened: Tribune (28 Dec 2015) and Free Press Journal (21 Sept 2019). Both call him a survivor of 'the hundred'; that number looks too low against other histories, so no survivor count is used. Cemetery location approximate.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "area",
+      "mussoorie",
+      "captain-young",
+      "hill-station",
+      "camels-back-road"
+    ],
+    "location": {
+      "lng": 78.0643,
+      "lat": 30.4598
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Town centre at Library Point, OSM node 'Mussoorie Library' 30.45980, 78.06430; Wikipedia gives the town as 30.45 N, 78.08 E",
+    "confidence": 0.75,
+    "sourceName": "Tribune India",
+    "sourceUrl": "https://www.tribuneindia.com/news/archive/uttarakhand/mussoorie-nearing-200-landmarks-intact-170488",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The hunting hut that grew into Mussoorie",
+        "shortDescription": "In 1823 an army officer built a shooting hut on a ridge. Within a few years it had become the hill station of Mussoorie.",
+        "longDescription": "Mussoorie began as a hunting spot. In 1823, Captain Frederick Young of the Sirmoor Rifles built a shooting hut on the ridge where Camel's Back Road runs today. The ridge was thick forest of oak, rhododendron and deodar. Young then built a house called Mullingar, in the 1820s. A convalescent depot for sick British soldiers came up at Landour in 1827. Dates differ a little between sources.",
+        "narrationHint": "Name Mussoorie and Camel's Back Road. Use 'in the 1820s' for Mullingar. Do not give a founding year for the town."
+      },
+      "hi": {
+        "title": "वह शिकार की झोपड़ी, जिससे मसूरी बना",
+        "shortDescription": "1823 में एक फ़ौजी अफ़सर ने एक पहाड़ी पर शिकार के लिए झोपड़ी बनाई। कुछ ही सालों में वही जगह मसूरी हिल स्टेशन बन गई।",
+        "longDescription": "मसूरी की शुरुआत शिकार की एक जगह से हुई। 1823 में सिरमूर राइफ़ल्स के कैप्टन फ़्रेडरिक यंग ने उस पहाड़ी पर शिकार की झोपड़ी बनाई, जहाँ आज कैमल्स बैक रोड है। पहाड़ी पर बलूत, बुरांश और देवदार का घना जंगल था। फिर यंग ने 1820 के दशक में मुलिंगर नाम का घर बनाया। 1827 में लंढौर में बीमार अंग्रेज़ सैनिकों के लिए आराम की जगह बनी। अलग-अलग स्रोतों में तारीख़ें थोड़ी अलग मिलती हैं।",
+        "narrationHint": "मसूरी और कैमल्स बैक रोड का नाम लीजिए। मलिंगार के लिए '1820 के दशक' कहिए। शहर की स्थापना का साल मत बताइए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Captain Frederick Young of the Sirmoor Rifles built a shooting hut on present-day Camel's Back Road in 1823; he built his residence Mullingar in 1824; the site was dense forest of oak, rhododendron and deodar.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/uttarakhand/mussoorie-nearing-200-landmarks-intact-170488"
+      },
+      {
+        "fact": "Mussoorie was founded nearly two centuries ago as a convalescent depot and hunting locale.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/uttarakhand/mussoorie-nearing-200-landmarks-intact-170488"
+      },
+      {
+        "fact": "Captain Frederick Young established Mussoorie as a resort in 1825; Wikipedia's Landour page says Young built Mullingar in 1825 as the first permanent building.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mussoorie"
+      },
+      {
+        "fact": "Young built a hunting lodge in Mussoorie in 1823, which led to a convalescent depot for British soldiers at Landour in 1827.",
+        "sourceUrl": "https://wiki.fibis.org/w/Landour"
+      },
+      {
+        "fact": "Mullingar was the first house built in Landour, built by Captain Frederick Young, commandant of the first Gurkha battalion raised by the British.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/landour-colonial-getaway"
+      }
+    ],
+    "note": "Three sources opened: Tribune (Ajay Ramola, 14 Dec 2015), the FIBIS wiki, Wikipedia, plus Incredible India. They differ on Mullingar (1824 Tribune, 1825 Wikipedia) and on Young's unit (Sirmoor Rifles vs first Gurkha battalion), so the text says 'in the 1820s' and uses Sirmoor Rifles only as Tribune's wording. Area story; told from further away, so it names Mussoorie and Camel's Back Road. The 'mansur shrub' name origin was not confirmed, so left out.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "clouds-end",
+      "cloud-end",
+      "swettenham",
+      "landour-depot",
+      "heritage-hotel",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0077,
+      "lat": 30.4674
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OSM node 'Clouds End' 30.46736, 78.00773 (Tyuni-Chakrata-Mussoorie highway)",
+    "confidence": 0.8,
+    "sourceName": "Garhwal Post",
+    "sourceUrl": "https://garhwalpost.in/?p=22509",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The house built 'in a place in the clouds'",
+        "shortDescription": "Cloud's End was built in the 1800s by an army engineer who ran the Landour depot. It is said to be named after a peak near a home in Wales.",
+        "longDescription": "Cloud's End stands on the western edge of Mussoorie. Captain Edmund Swettenham, an engineer and the commandant of the Landour depot, built it. The hotel's own history gives the year as 1838. He married a local village chief's daughter. The estate is said to be named after a peak near a home in Wales. His cousin, the writer Fanny Parkes, described about sixty acres of oak. Today it is a heritage hotel.",
+        "narrationHint": "Cloud's End is on the western edge of Mussoorie. Say 'the hotel says 1838' and 'is said to'."
+      },
+      "hi": {
+        "title": "बादलों के बीच बना घर",
+        "shortDescription": "क्लाउड्स एंड को फ़ौज के एक इंजीनियर ने बनवाया, जो लंढौर डिपो के कमांडेंट थे। माना जाता है कि इसका नाम वेल्स में उनके घर के पास की एक चोटी पर पड़ा।",
+        "longDescription": "क्लाउड्स एंड मसूरी के पश्चिमी किनारे पर खड़ा है। इसे कैप्टन एडमंड स्वेटनहम ने बनवाया, जो इंजीनियर थे और लंढौर डिपो के कमांडेंट थे। होटल के अपने इतिहास में साल 1838 बताया गया है। उन्होंने गाँव के एक मुखिया की बेटी से शादी की। माना जाता है कि इस जागीर का नाम वेल्स में एक घर के पास की चोटी पर रखा गया। उनकी कज़िन, लेखिका फ़ैनी पार्क्स, ने क़रीब 60 एकड़ में फैले बलूत के जंगल का ज़िक्र किया। आज यह एक हेरिटेज होटल है।",
+        "narrationHint": "क्लाउड्स एंड मसूरी के पश्चिमी छोर पर है। 'होटल के मुताबिक़ 1838' और 'कहा जाता है' कहिए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Captain Edmund Swettenham, engineer and Commandant of the Landour Depot, 'built a place in the clouds called Cloud End'; no year stated.",
+        "sourceUrl": "https://garhwalpost.in/?p=22509"
+      },
+      {
+        "fact": "Estate of about sixty acres of oak trees, as described by Fanny Parkes, his cousin; named after a peak opposite 'his home in Wales' (peak not named).",
+        "sourceUrl": "https://garhwalpost.in/?p=22509"
+      },
+      {
+        "fact": "He married a daughter of the Chief of Rikholi village; the estate was given to Mrs Swettenham as dowry.",
+        "sourceUrl": "https://garhwalpost.in/?p=22509"
+      },
+      {
+        "fact": "Built in 1838 by Major Swetenham, Commandant of the Invalids establishment at Landour, and his wife, the daughter of a local village family, on her father's estate; named Cloud End after a peak near his home in Wales; later converted into a heritage hotel by Digvijay Agarwal.",
+        "sourceUrl": "https://www.heritagehotelsofindia.com/uttaranchal/cloud-end.html"
+      }
+    ],
+    "note": "Two sources opened: Garhwal Post (undated) and the Heritage Hotels of India page for Cloud End (hotel's own history, so 1838 is attributed to the hotel). The Garhwal Post names the builder 'Edmund Swettenham' and the hotel page 'Major Swetenham'; text uses Swettenham. They disagree on who sold the house in 1965, so that is left out. The Garhwal Post's wording on the bride's age is left out on purpose. No Wikipedia page was used for coordinates; OSM node. The Wikipedia Mussoorie page also lists Cloud End as built 1835 by a British major (conflict with 1838), so 'the hotel says 1838' is used.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "george-everest",
+      "park-estate",
+      "survey-of-india",
+      "great-trigonometrical-survey",
+      "hathipaon",
+      "mussoorie",
+      "dick-road"
+    ],
+    "location": {
+      "lng": 78.0229,
+      "lat": 30.4586
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OSM node 'George Everest's House' 30.45863, 78.02290 on Dick Road; Wikipedia says the site is about 6 km from Gandhi Chowk",
+    "confidence": 0.8,
+    "sourceName": "Incredible India",
+    "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/sir-george-everests-house",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Everest's ruined house at Park Estate, Mussoorie",
+        "shortDescription": "Sir George Everest, head of the Survey of India, lived at Park Estate in Mussoorie for about eleven years. Today only a ruined house and workshop are left.",
+        "longDescription": "On this hill is Park Estate, once the home of Sir George Everest. He was head of the Survey of India from 1830 to 1843. The house was built in 1832. It was his home, his observatory and his laboratory. He is said to have lived here for about eleven years. The world's highest mountain was later named after him. Today it is a ruin, with views over the Doon valley and the Himalayan peaks.",
+        "narrationHint": "Park Estate is on Dick Road, about 6 kilometres from Gandhi Chowk. Say 'is said to have lived here for about eleven years'."
+      },
+      "hi": {
+        "title": "एवरेस्ट का खंडहर घर, पार्क एस्टेट, मसूरी",
+        "shortDescription": "सर जॉर्ज एवरेस्ट, सर्वे ऑफ़ इंडिया के प्रमुख, क़रीब 11 साल मसूरी के पार्क एस्टेट में रहे। आज वहाँ बस एक खंडहर घर और कार्यशाला बची है।",
+        "longDescription": "इस पहाड़ी पर पार्क एस्टेट है, जो कभी सर जॉर्ज एवरेस्ट का घर था। वे 1830 से 1843 तक सर्वे ऑफ़ इंडिया के प्रमुख थे। यह घर 1832 में बना। यही उनका घर, उनकी वेधशाला और उनकी प्रयोगशाला था। माना जाता है कि वे यहाँ क़रीब 11 साल रहे। दुनिया का सबसे ऊँचा पहाड़ बाद में उन्हीं के नाम पर रखा गया। आज यह इमारत खंडहर है, जहाँ से दून घाटी और हिमालय की चोटियाँ दिखती हैं।",
+        "narrationHint": "पार्क एस्टेट डिक रोड पर, गांधी चौक से क़रीब 6 किलोमीटर दूर है। 'क़रीब ग्यारह साल रहे' के साथ 'कहा जाता है' लगाइए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built in 1832; Everest lived in the house for eleven years; it served as his home, observatory and laboratory, also called Park Estate.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/sir-george-everests-house"
+      },
+      {
+        "fact": "The peak formerly known as Peak XV was renamed Mount Everest in his honour; the house overlooks the Doon valley on one side and the Himalayan peaks to the north.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/sir-george-everests-house"
+      },
+      {
+        "fact": "Remains of Everest's building and laboratory are at Park Estate; Everest was Surveyor-General of India from 1830 to 1843; the site is 6 km from Gandhi Chowk.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mussoorie"
+      },
+      {
+        "fact": "Wikipedia: in 1832 Mussoorie was the intended terminus of the Great Trigonometric Survey, but the Survey office was placed in Dehradun.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mussoorie"
+      }
+    ],
+    "note": "Two sources opened: Incredible India (government tourism page) and Wikipedia (Mussoorie). Incredible India writes the Surveyor-General date as 'the 1930's', which is a typo; Wikipedia's 1830 to 1843 is used. 'About eleven years' is from Incredible India only, so it is 'said to'. A Pioneer article on Everest returned 404, and an 'it is now a museum' claim from search snippets is not verified, so no museum or restoration status is given. The house is described as a ruin on the basis of Wikipedia's 'remains'. Story is told within 1 km only; a driver cannot stop, so hear it climbing Dick Road.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "gun-hill",
+      "cable-car",
+      "ropeway",
+      "noon-gun",
+      "mall-road",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0748,
+      "lat": 30.4594
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OSM node 'Gun Hill Ropeway, Camels Back Road' 30.45943, 78.07479 (the lower station); the hilltop is a few hundred metres away. Wikipedia's Mussoorie page gives Gun Hill as 30.4953 N 78.0745 E, which is about 4 km north and looks wrong, so it was not used",
+    "confidence": 0.7,
+    "sourceName": "Incredible India",
+    "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/gun-hill-point",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The hill that told Mussoorie the time",
+        "shortDescription": "Gun Hill is named for a cannon that was fired to mark the time. Sources differ on when it fired.",
+        "longDescription": "This is the foot of Gun Hill. It is named for a cannon on top, which was fired in the British years to tell the town the time. One source says it fired at sunrise, noon and sunset. Another says only at noon. The firing has long stopped, but the name stayed. Trolley cars run up from Jhoolaghar on Mall Road. Gun Hill is the second highest point in Mussoorie.",
+        "narrationHint": "Say 'one source says' about sunrise, noon and sunset. Do not give a height or the cable car length; sources disagree."
+      },
+      "hi": {
+        "title": "वह पहाड़ी जो मसूरी को वक़्त बताती थी",
+        "shortDescription": "गन हिल का नाम एक तोप पर पड़ा, जो वक़्त बताने के लिए दागी जाती थी। स्रोतों में इस पर फ़र्क़ है कि वह कब दागी जाती थी।",
+        "longDescription": "यह गन हिल का निचला हिस्सा है। इसका नाम ऊपर रखी एक तोप पर पड़ा, जो अंग्रेज़ों के ज़माने में शहर को वक़्त बताने के लिए दागी जाती थी। एक स्रोत के अनुसार वह सूरज निकलने, दोपहर और सूरज डूबने पर दागी जाती थी। दूसरे स्रोत के अनुसार सिर्फ़ दोपहर को। तोप दगना बहुत पहले बंद हो गया, पर नाम रह गया। माल रोड पर झूलाघर से ट्रॉली ऊपर जाती हैं। गन हिल मसूरी की दूसरी सबसे ऊँची जगह है।",
+        "narrationHint": "'एक स्रोत के मुताबिक़' कहकर सुबह, दोपहर, शाम बताइए। ऊँचाई या केबल कार की लंबाई मत बताइए, स्रोत अलग हैं."
+      }
+    },
+    "facts": [
+      {
+        "fact": "A cannon on the hill was fired at sunrise, noon and sunset during the Raj to mark time; the firing has stopped but the name remains; ranked as the second-highest peak in Mussoorie.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/gun-hill-point"
+      },
+      {
+        "fact": "Gun Hill is the second-highest point in Mussoorie; a cable car from Mall Road reaches it; a cannon there was once used to sound midday.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mussoorie"
+      },
+      {
+        "fact": "Trolleys (cable cars) leave from Jhoolaghar for Gun Hill.",
+        "sourceUrl": "https://dailypioneer.com/dehradun/when-the-queen-of-hills-was-the-resort-of-kings"
+      }
+    ],
+    "note": "Three sources opened: Incredible India, Wikipedia (Mussoorie), Daily Pioneer (2 May 2016). Sunrise/noon/sunset (Incredible India) vs noon only (Wikipedia) is shown as a difference. The height is 2,024 m in Wikipedia and about 2,122 m in Incredible India, so no height is given. The cable car length (about 400 m) was only seen in a search snippet, not opened, so it is not used. Hukam Singh Pawar's role (Wikipedia only) is also left out. Coordinates are the lower station, approximate for the hilltop.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "st-pauls-church",
+      "landour",
+      "jim-corbett",
+      "char-dukan",
+      "church",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0952,
+      "lat": 30.4608
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OSM node 'Char Dukan, Sisters' Bazaar' 30.46080, 78.09524; St Paul's stands beside Char Dukan (Pioneer: the four shops flank the small park near the church), no separate OSM/Wikipedia coordinates found",
+    "confidence": 0.8,
+    "sourceName": "The Pioneer",
+    "sourceUrl": "https://dailypioneer.com/dehradun/the-jewel-in-mussoories-crown-st-pauls-church",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Landour church where Jim Corbett's parents married",
+        "shortDescription": "Jim Corbett's parents were married at St Paul's Church in Landour on 13 October 1859. The church was consecrated in 1840.",
+        "longDescription": "At Char Dukan in Landour, which means four shops, stands St Paul's Church. It was built in 1839 and consecrated in May 1840 by the Bishop of Calcutta. Military chaplains ran it until 1947. Look for the rifle clamps in the hall. On 13 October 1859, Christopher Corbett and Mary Jane Doyle married here. Their son Jim Corbett was born in Nainital in 1875. In 1977 the actor Tom Alter married here too.",
+        "narrationHint": "Look for the church beside the small park at Char Dukan. Say 'Jim Corbett's parents', not Jim Corbett himself."
+      },
+      "hi": {
+        "title": "लंढौर का चर्च, जहाँ जिम कॉर्बेट के माता-पिता की शादी हुई",
+        "shortDescription": "जिम कॉर्बेट के माता-पिता की शादी 13 अक्टूबर 1859 को लंढौर के सेंट पॉल चर्च में हुई थी। यह चर्च 1840 में पवित्र किया गया था।",
+        "longDescription": "लंढौर के चार दुकान में सेंट पॉल चर्च है। चार दुकान का मतलब है चार दुकानें। चर्च 1839 में बना और मई 1840 में कलकत्ता के बिशप ने इसे पवित्र किया। 1947 तक फ़ौजी पादरी इसे चलाते थे। हॉल में बंदूक़ टिकाने के कुंदे देखिए। 13 अक्टूबर 1859 को क्रिस्टोफ़र कॉर्बेट और मैरी जेन डॉयल की शादी यहीं हुई। उनके बेटे जिम कॉर्बेट 1875 में नैनीताल में पैदा हुए। 1977 में अभिनेता टॉम ऑल्टर ने भी यहीं शादी की।",
+        "narrationHint": "चार दुकान के पास छोटे पार्क के किनारे चर्च देखिए। 'जिम कॉर्बेट के माता-पिता' कहिए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Built 1839, first consecrated 1 May 1840 by Bishop Daniel Wilson of Calcutta; run by military chaplains 1840 to 1947; premier church for the cantonment; rifle clamps in the hall.",
+        "sourceUrl": "https://dailypioneer.com/dehradun/the-jewel-in-mussoories-crown-st-pauls-church"
+      },
+      {
+        "fact": "Christopher William Corbett and Mary Jane Doyle married in October 1859 (13 October 1859 in the text) at St Paul's; Jim Corbett was born in Nainital on 25 July 1875; actor Tom Alter married Carol at the church in 1977; the Char Dukan (four shops) flank the small park near the church.",
+        "sourceUrl": "https://dailypioneer.com/dehradun/the-jewel-in-mussoories-crown-st-pauls-church"
+      },
+      {
+        "fact": "Same church history: built 1839, consecrated 1 May 1840, Corbett parents' wedding 13 October 1859, Tom Alter 1977.",
+        "sourceUrl": "https://dailypioneer.com/dehradun/st-pauls-church-witness-to-mussoories-history"
+      },
+      {
+        "fact": "St Paul's Church was built in 1840 in Char Dukan (literally 'Four Shops'); Jim Corbett's parents married at the church on 13 October 1859.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Landour"
+      }
+    ],
+    "note": "Two independent sources opened: Daily Pioneer (two articles, dated 26 Oct 2014 and 6 Oct 2015, which look like the same piece reposted, so counted as one source) and Wikipedia (Landour). A Corbett link is stated by both. The Pioneer names the bride as 'Mary Jane Doyle' and also just 'Mary'; Wikipedia's Mary Jane Corbett page (not opened) was only seen in a snippet. The Pioneer says the date 'October 13, 1859'. Coordinates approximate: Char Dukan point.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "kellogg-church",
+      "landour-language-school",
+      "landour",
+      "church",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0955,
+      "lat": 30.4625
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "No OSM or Wikipedia point found. Trawell places it about 350 m from St Paul's Church on the way to Lal Tibba; point placed between OSM Char Dukan (30.4608, 78.0952) and OSM Lal Tibba (30.4667, 78.0951)",
+    "confidence": 0.7,
+    "sourceName": "Free Press Journal",
+    "sourceUrl": "https://www.freepressjournal.in/cmcm/letter-from-the-hills-a-language-school-like-no-other",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Landour church with a language school",
+        "shortDescription": "Kellogg Church in Landour was built in 1903. It houses a language school that teaches Hindi and Urdu.",
+        "longDescription": "Climb the steps to Kellogg Church, on the way up to Lal Tibba. It was built in 1903 as a Presbyterian church, in Gothic style, and named for Dr Samuel Kellogg, a missionary who wrote a Hindi grammar. Today it also holds the Landour Language School, which teaches Hindi, Urdu and Punjabi. One article says about sixteen thousand students have studied here. One writer says the church looks lifted out of the American Midwest.",
+        "narrationHint": "The church is up a flight of steps on the road to Lal Tibba, about 350 metres from St Paul's. Say 'one article says' for the student count."
+      },
+      "hi": {
+        "title": "लंढौर का चर्च, जिसमें भाषा स्कूल है",
+        "shortDescription": "लंढौर का केलॉग चर्च 1903 में बना। इसमें एक भाषा स्कूल है, जहाँ हिंदी और उर्दू सिखाई जाती है।",
+        "longDescription": "लाल टिब्बा के रास्ते पर सीढ़ियाँ चढ़कर केलॉग चर्च आता है। यह 1903 में प्रेस्बिटेरियन चर्च के रूप में गॉथिक शैली में बना, और इसका नाम डॉक्टर सैमुअल केलॉग पर पड़ा, जिन्होंने हिंदी का व्याकरण लिखा था। आज इसमें लंढौर लैंग्वेज स्कूल भी है, जहाँ हिंदी, उर्दू और पंजाबी सिखाई जाती है। एक लेख के अनुसार यहाँ क़रीब 16,000 छात्र पढ़ चुके हैं। एक लेखक कहते हैं कि यह चर्च ऐसा लगता है जैसे अमेरिका के मिडवेस्ट से उठाकर यहाँ रख दिया गया हो।",
+        "narrationHint": "चर्च लाल टिब्बा के रास्ते पर सीढ़ियों के ऊपर है, सेंट पॉल से क़रीब 350 मीटर दूर। छात्रों की गिनती के लिए 'एक लेख के मुताबिक़' कहिए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Landour Language School and church founded 1903, named after Dr Samuel H. Kellogg; languages taught: Urdu, Punjabi, Hindi, Hindustani; about 16,000 students over its history; the edifice resembles 'a church transplanted straight out of Midwest America' (author's words).",
+        "sourceUrl": "https://www.freepressjournal.in/cmcm/letter-from-the-hills-a-language-school-like-no-other"
+      },
+      {
+        "fact": "Kellogg Church built in 1903, once American Presbyterian, now non-denominational; houses the Landour Language School, founded in the late 19th century to teach newly arrived missionaries.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Landour"
+      },
+      {
+        "fact": "Built 1903 as a Presbyterian church; named for Rev. Dr Samuel H. Kellogg (1839-1899), an American Presbyterian missionary who wrote a Hindi grammar; Gothic architecture with stained glass; houses the Landour Language School; near Kasmanda Palace in Landour on the way to Lal Tibba; 350 m from St Paul's.",
+        "sourceUrl": "https://www.trawell.in/uttarakhand/mussoorie/kellogg-memorial-church"
+      }
+    ],
+    "note": "Three sources opened: Free Press Journal (Ganesh Saili, 29 May 2019), Wikipedia (Landour) and Trawell. They disagree on when the school began (FPJ 1903; Wikipedia late 19th century), so the text says only that the building houses the school. FPJ calls Kellogg Canadian; the others say American; the text says only 'missionary'. The 'cereal family' claim in FPJ is the author's assertion and is left out. No colour of stone is stated, as no opened source gives it. Coordinates are approximate, placed between OSM points.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "area",
+      "landour",
+      "mullingar",
+      "welsh-name",
+      "cantonment",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0952,
+      "lat": 30.4608
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Town centre at Char Dukan, OSM node 30.46080, 78.09524; Wikipedia gives Landour as 30.47 N, 78.10 E",
+    "confidence": 0.75,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Landour",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Landour: a Himalayan ridge with a Welsh name",
+        "shortDescription": "Landour, the quiet ridge above Mussoorie, is named after a village in Wales. The army made it a place for sick soldiers to recover in 1827.",
+        "longDescription": "Landour, the ridge above Mussoorie, takes its name from Llanddowror, a village in Carmarthenshire in Wales. It sits about 300 metres higher than Mussoorie. In 1827 a sanatorium for sick British soldiers was built on the ridge, and it became an army convalescent station. That old building is now used by a government institute. Lal Tibba, the highest point of Landour, is known for its mountain views.",
+        "narrationHint": "Name Landour, the ridge above Mussoorie. Do not give an exact altitude."
+      },
+      "hi": {
+        "title": "लंढौर: हिमालय की पहाड़ी, नाम वेल्स का",
+        "shortDescription": "मसूरी के ऊपर की पहाड़ी लंढौर का नाम वेल्स के एक गाँव पर पड़ा है। 1827 में फ़ौज ने इसे बीमार सैनिकों के आराम की जगह बनाया।",
+        "longDescription": "मसूरी के ऊपर की पहाड़ी लंढौर का नाम वेल्स के कारमार्थनशायर के एक गाँव, लैनडोवरॉर, से आया है। यह मसूरी से क़रीब 300 मीटर ऊपर है। 1827 में पहाड़ी पर बीमार अंग्रेज़ सैनिकों के लिए एक सेनेटोरियम बना, और यह फ़ौज की आराम की जगह बन गई। वह पुरानी इमारत अब एक सरकारी संस्थान के काम आती है। लंढौर की सबसे ऊँची जगह लाल टिब्बा पहाड़ों के नज़ारों के लिए जानी जाती है।",
+        "narrationHint": "लंढौर, यानी मसूरी के ऊपर की पहाड़ी, का नाम लीजिए। सटीक ऊँचाई मत बताइए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Name derived from Llanddowror, a village in Carmarthenshire, Wales; Landour sits about 300 m above Mussoorie; a sanatorium was built in 1827 and the place became a military convalescent station, now occupied by DRDO's Institute of Technology Management; Lal Tibba is the highest point in Mussoorie-Landour.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Landour"
+      },
+      {
+        "fact": "Named after Llanddowror, a village in southwest Wales; built for the British Indian Army; first sanatorium built in 1827 and now occupied by DRDO; Lal Tibba is known for mountain views and a telescope point.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/mussoorie/landour-colonial-getaway"
+      },
+      {
+        "fact": "Landour was a British military cantonment adjacent to Mussoorie; convalescent depot for British soldiers at Landour in 1827.",
+        "sourceUrl": "https://wiki.fibis.org/w/Landour"
+      }
+    ],
+    "note": "Three sources opened: Wikipedia (Landour), Incredible India and the FIBIS wiki. Wikipedia and Incredible India agree on the Welsh name; the FIBIS wiki says it does not explain the name and does not mention a sanatorium, so it is used only for the cantonment and 1827 depot. 'Quiet ridge' reflects Incredible India's 'quieter sibling of Mussoorie'. Altitude is given 'over 7,000 ft' (Incredible India) and 7,700 ft (Wikipedia), so no figure is used. Area story, so it names Landour and Mussoorie.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "culture",
+    "tags": [
+      "ruskin-bond",
+      "landour",
+      "author",
+      "char-dukan",
+      "mussoorie"
+    ],
+    "location": {
+      "lng": 78.0952,
+      "lat": 30.4608
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OSM node 'Char Dukan, Sisters' Bazaar' 30.46080, 78.09524; Outlook Traveller calls Char Dukan the town centre of Landour. His house is a private home and no coordinate is used for it",
+    "confidence": 0.7,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Ruskin_Bond",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The writer of Landour",
+        "shortDescription": "Ruskin Bond moved to Mussoorie in 1963 and has made Landour his home since 1980. These lanes appear in many of his stories.",
+        "longDescription": "You are in Landour, the village of the writer Ruskin Bond. He was born in Kasauli in 1934 and moved to Mussoorie in 1963 to work as a freelance writer. He settled at Ivy Cottage here in 1980. He began his first novel, The Room on the Roof, in London at 17. His house is private, so please do not go looking for it.",
+        "narrationHint": "Say 'Wikipedia says' for Ivy Cottage and 1980. Ask listeners to respect his privacy. Do not say where the house is."
+      },
+      "hi": {
+        "title": "लंढौर का लेखक",
+        "shortDescription": "रस्किन बॉन्ड 1963 में मसूरी आए और 1980 से लंढौर में रह रहे हैं। उनकी कई कहानियों में यहाँ की गलियाँ आती हैं।",
+        "longDescription": "आप लंढौर में हैं, जो लेखक रस्किन बॉन्ड का गाँव है। उनका जन्म 1934 में कसौली में हुआ और वे 1963 में मसूरी आए, फ़्रीलांस लेखक के तौर पर काम करने। वे 1980 में यहाँ आइवी कॉटेज में बस गए। अपना पहला उपन्यास, द रूम ऑन द रूफ़, उन्होंने 17 साल की उम्र में लंदन में शुरू किया था। उनका घर निजी है, इसलिए उसे ढूँढने मत जाइए।",
+        "narrationHint": "आइवी कॉटेज और 1980 के लिए 'विकिपीडिया के मुताबिक़' कहिए। उनकी निजता का सम्मान करने को कहिए। घर कहाँ है, यह मत बताइए."
+      }
+    },
+    "facts": [
+      {
+        "fact": "Born 19 May 1934 in Kasauli; moved to Mussoorie in 1963 and has worked there as a freelance writer; has lived in Landour since 1980 at Ivy Cottage.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ruskin_Bond"
+      },
+      {
+        "fact": "The Room on the Roof was begun in London at age 17; Sahitya Akademi Award 1992, Padma Shri 1999, Padma Bhushan 2014.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Ruskin_Bond"
+      },
+      {
+        "fact": "Ivy Cottage is Bond's home in Landour, next to Domas Cafe; Char Dukan is the town centre with a bank, post office, shops and St Paul's Church; Bond lived at Sisters' Bazaar before moving to Ivy Cottage; Maplewood Lodge was his first home after leaving his Delhi job.",
+        "sourceUrl": "https://www.outlooktraveller.com/explore/hills/mussoorie-day-ruskin-land"
+      },
+      {
+        "fact": "Ivy Cottage described as the residence of Ruskin Bond, near Doma's Inn (Incredible India) and in Landour; no date for when he moved in.",
+        "sourceUrl": "https://thebetterindia.com/travel/homestays-la-villa-bethany-the-fern-cottage-landour-emilys-char-dukan-restaurants-landour-bakehouse-ivy-cottage-10567250"
+      }
+    ],
+    "note": "Two sources opened for the main facts: Wikipedia and Outlook Traveller (Dhritipriya Ray Dasgupta, 9 Mar 2017); The Better India (18 Oct 2025) confirms Ivy Cottage but gives no dates. The year 1980 and the Sahitya/Padma awards are from Wikipedia alone, so the text says 'Wikipedia says' for 1980. Wikipedia's page gives two dates for The Room on the Roof (1956 and 1957), so no publication year is used. The text speaks of 'has made Landour his home' to stay true whatever his current situation; the editor should check he is still living there before use. The Cambridge Book Depot Saturday signings were not confirmed by any opened source, so there is no book-shop story. Story is told from Char Dukan, the Landour centre.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "architecture",
+    "tags": [
+      "dehradun",
+      "fri",
+      "heritage"
+    ],
+    "location": {
+      "lng": 77.9994,
+      "lat": 30.3439
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia coordinates of the Forest Research Institute (30°20′38″N 77°59′58″E); OSM puts the institute at 30.3441, 77.9978",
+    "confidence": 0.85,
+    "sourceName": "The Tribune",
+    "sourceUrl": "https://www.tribuneindia.com/2001/20010916/spectrum/main5.htm",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "This one building covers 2.5 hectares at its base",
+        "shortDescription": "The main building of the Forest Research Institute was finished in 1929. Its base alone covers about 2.5 hectares.",
+        "longDescription": "This is the Forest Research Institute in Dehradun. Its main building was finished in 1929. The base of the building alone covers about 2.5 hectares. It is built in a Greco-Roman style. The institute was set up here in 1906. It became a deemed university in 1991. Inside, museums show timber, insects and forestry. The whole campus is about 450 hectares.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "यह एक इमारत अपनी नींव में ढाई हेक्टेयर में फैली है",
+        "shortDescription": "वन अनुसंधान संस्थान की मुख्य इमारत 1929 में पूरी हुई। अकेली इसकी नींव क़रीब 2.5 हेक्टेयर में फैली है।",
+        "longDescription": "यह देहरादून का वन अनुसंधान संस्थान है। इसकी मुख्य इमारत 1929 में पूरी हुई। अकेली इमारत की नींव क़रीब 2.5 हेक्टेयर में फैली है। यह यूनानी-रोमन शैली में बनी है। संस्थान यहाँ 1906 में शुरू हुआ। 1991 में इसे डीम्ड यूनिवर्सिटी का दर्जा मिला। अंदर के संग्रहालयों में लकड़ी, कीड़े और वानिकी के बारे में दिखाया जाता है। पूरा परिसर क़रीब 450 हेक्टेयर का है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Main building completed 1929; plinth area 2.5 hectares; Graeco-Roman and Oriental architecture; institute founded at Dehra Dun 1906; deemed university 1991; six museums including Social Forestry, Pathology, Silviculture, Timber, Non-wood Forest and Entomology; campus 'about 500 hectares' (The Tribune, 2001).",
+        "sourceUrl": "https://www.tribuneindia.com/2001/20010916/spectrum/main5.htm"
+      },
+      {
+        "fact": "Main building plinth area 2.5 hectares; grounds 450 hectares; Greco-Roman and Colonial styles; 1906 founding of the institute as Imperial Forest Research Institute; deemed university 1991 (Wikipedia).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Forest_Research_Institute_(India)"
+      },
+      {
+        "fact": "Campus 450 hectares; main building Greco-Roman and colonial, national heritage site, inaugurated 1929; institute founded 1906 (FRI official site).",
+        "sourceUrl": "https://fri.icfre.gov.in/the-institute/institute-campus/"
+      }
+    ],
+    "note": "Two sources: The Tribune (2001) and Wikipedia; FRI official page agrees on 450 ha, 1929 and style. Left out: who opened the building (Willingdon vs Irwin in different sources), the architect (Blomfield on Wikipedia only), early dates (1878 vs 1906 conflict), and the 'largest brick building' claim, which has no reliable source. Campus size: 450 ha (Wikipedia, FRI) vs about 500 ha (Tribune); text says about 450. Coordinates from Wikipedia, approximate for the main building.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "dehradun",
+      "army",
+      "ima"
+    ],
+    "location": {
+      "lng": 77.9808,
+      "lat": 30.3319
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia coordinates of the Indian Military Academy (30°19′55″N 77°58′51″E)",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Military_Academy",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "40 cadets began training here in 1932",
+        "shortDescription": "The academy opened on 1 October 1932 on the old Railway Staff College campus, with 40 cadets known as the Pioneers.",
+        "longDescription": "This is the Indian Military Academy. The army took over the old Railway Staff College campus here in April 1932. The academy opened on 1 October 1932. One account says there were no playing fields, no drill square and no mess at first. The first batch had 40 cadets, called the Pioneers. Sam Manekshaw was one of them. Field Marshal Sir Philip Chetwode formally opened the academy on 10 December 1932.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "1932 में यहाँ 40 कैडेटों की ट्रेनिंग शुरू हुई",
+        "shortDescription": "अकादमी 1 अक्टूबर 1932 को पुराने रेलवे स्टाफ़ कॉलेज परिसर में शुरू हुई। पहले बैच में 40 कैडेट थे, जिन्हें पायनियर्स कहा जाता है।",
+        "longDescription": "यह भारतीय सैन्य अकादमी है। सेना ने अप्रैल 1932 में यहाँ का पुराना रेलवे स्टाफ़ कॉलेज परिसर अपने हाथ में लिया। अकादमी 1 अक्टूबर 1932 को शुरू हुई। एक विवरण के अनुसार शुरू में यहाँ खेल के मैदान, परेड ग्राउंड और मेस नहीं थे। पहले बैच में 40 कैडेट थे, जिन्हें पायनियर्स कहा जाता है। सैम मानेकशॉ उनमें से एक थे। फ़ील्ड मार्शल सर फ़िलिप चेटवुड ने 10 दिसंबर 1932 को अकादमी का औपचारिक उद्घाटन किया।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Inaugurated 10 December 1932; first batch of 40 gentleman cadets began training 1 October 1932; Pioneers included Sam Manekshaw; Chetwode Hall built 1930; credo from Chetwode's 1932 speech (Wikipedia).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Indian_Military_Academy"
+      },
+      {
+        "fact": "Army Department took over the Railway Staff College campus in April 1932; the campus had no playing fields, drill square or mess; the Pioneers reported 30 September 1932, 40 cadets with Manekshaw among them; academy opened 1 October 1932; Chetwode inaugurated it 10 December 1932 (post on the veteransindia Google group, quoting an account of IMA history).",
+        "sourceUrl": "https://groups.google.com/g/veteransindia/c/mCOI_6B0eHY"
+      },
+      {
+        "fact": "Founded 1932, first batch joined October 1932; Chetwode spoke on 10 December 1932; Chetwode Hall displays his three principles (salute.co.in).",
+        "sourceUrl": "https://salute.co.in/?p=18541"
+      }
+    ],
+    "note": "Two sources besides Wikipedia: a veterans' Google group post (a forum post, so weaker) and salute.co.in. Dates agree across all three. Left out: the wording of the credo (only Wikipedia gives it) and the 'no playing fields' detail is worded 'one account says'. Coordinates are Wikipedia's, approximate for the campus.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "science",
+    "tags": [
+      "dehradun",
+      "survey-of-india",
+      "mapping"
+    ],
+    "location": {
+      "lng": 78.0501,
+      "lat": 30.3446
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap point 'Survey Of India, New Contontment Road, Dehradun'; the headquarters estate is Hathibarkala",
+    "confidence": 0.8,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Survey_of_India",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "India's official mapmakers work from Dehradun",
+        "shortDescription": "The Survey of India has its headquarters at the Hathibarkala Estate. Its survey measured a Himalayan peak at 29,002 feet in 1852.",
+        "longDescription": "The Survey of India is the country's main mapping agency. Its headquarters is here in Dehradun, at the Hathibarkala Estate. It checks maps that show India's borders and coastline. Its Great Trigonometrical Survey began in 1802 under William Lambton and was finished under George Everest. In 1852 the survey worked out that one Himalayan peak stood 29,002 feet high. Radhanath Sikdar is credited with the measurement.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "भारत के सरकारी नक़्शे बनाने वाला दफ़्तर देहरादून में है",
+        "shortDescription": "सर्वे ऑफ़ इंडिया का मुख्यालय हाथीबड़कला एस्टेट में है। 1852 में उसके सर्वेक्षण ने हिमालय की एक चोटी की ऊँचाई 29,002 फ़ीट नापी।",
+        "longDescription": "सर्वे ऑफ़ इंडिया देश की मुख्य नक़्शा बनाने वाली संस्था है। उसका मुख्यालय यहीं देहरादून में हाथीबड़कला एस्टेट में है। वह उन नक़्शों की जाँच करती है जिनमें भारत की सीमाएँ और तट दिखाए जाते हैं। उसका महान त्रिकोणमितीय सर्वेक्षण 1802 में विलियम लैम्बटन के नेतृत्व में शुरू हुआ और जॉर्ज एवरेस्ट के नेतृत्व में पूरा हुआ। 1852 में सर्वेक्षण ने हिमालय की एक चोटी की ऊँचाई 29,002 फ़ीट निकाली। इस माप का श्रेय राधानाथ सिकदर को दिया जाता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Headquarters in Dehradun, Hathibarkala Estate; certifies national boundaries and coastlines on maps; Great Trigonometrical Survey 1802 to 1852 began under William Lambton and was completed under George Everest; Radhanath Sikdar measured Everest in 1852 at 29,002 feet (Wikipedia).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Survey_of_India"
+      },
+      {
+        "fact": "Himalayan Club 'Survey of India through the ages': Everest completed the Great Meridional Arc in 1841; the peak was observed in 1852 and its height declared 29,002 ft; uncertainty over whether Radhanath Sickdhar or John Hennessey made the key calculations; a map factory was set up at Hathibarkala, Dehra Dun, during World War II.",
+        "sourceUrl": "https://himalayanclub.org/hj/47/2/survey-of-india-through-the-ages/"
+      },
+      {
+        "fact": "OSM point for Survey of India on New Cantonment Road, Dehradun, 30.3446, 78.0501.",
+        "sourceUrl": "https://nominatim.openstreetmap.org/search?q=Survey+of+India+Dehradun&format=json"
+      }
+    ],
+    "note": "Two sources: Wikipedia and the Himalayan Club journal. Left out as single-source: Everest moving his office to Dehra Dun in 1834 (Himalayan Club 'What George Everest did' only), the WWII map factory, the 1954 height of 8848 m. Did not say Everest worked on this estate: his house and office were on Park Estate near Mussoorie, outside this area. The credit to Radhanath Sikdar is worded 'is credited' because the Himalayan Club notes doubt. Coordinates are an OSM point, approximate for the estate.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "nature",
+    "tags": [
+      "dehradun",
+      "cave",
+      "guchhupani"
+    ],
+    "location": {
+      "lng": 78.0635,
+      "lat": 30.3787
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point 'Robber's Cave, Dehradun'; Wikipedia gives 30°22′31″N 78°03′35″E, within about 200 m",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Robber%27s_Cave,_India",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A cave where the stream goes underground",
+        "shortDescription": "Robber's Cave, called Guchhupani by locals, is a narrow limestone gorge about 600 metres long. Its stream disappears in places.",
+        "longDescription": "This is Robber's Cave. Locals call it Guchhupani. It is a narrow limestone gorge about 600 metres long, in two main parts. A cold stream runs through it, and in places the water goes underground. The highest waterfall inside is about 10 metres. It is said that robbers hid here in the 1800s. That is local tradition, not a proven record. The cave is about 8 kilometres from the centre of Dehradun.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "एक गुफा जहाँ धारा ज़मीन के नीचे चली जाती है",
+        "shortDescription": "रॉबर्स केव, जिसे लोग गुच्छुपानी कहते हैं, चूना पत्थर की क़रीब 600 मीटर लंबी संकरी घाटी है। इसकी धारा जगह-जगह गायब हो जाती है।",
+        "longDescription": "यह रॉबर्स केव है। स्थानीय लोग इसे गुच्छुपानी कहते हैं। यह चूना पत्थर की क़रीब 600 मीटर लंबी संकरी घाटी है, जो दो मुख्य हिस्सों में बँटी है। इसमें ठंडे पानी की धारा बहती है और कई जगह पानी ज़मीन के नीचे चला जाता है। अंदर सबसे ऊँचा झरना क़रीब 10 मीटर का है। कहा जाता है कि 1800 के दशक में लुटेरे यहाँ छिपते थे। यह स्थानीय मान्यता है, पक्का रिकॉर्ड नहीं। गुफा देहरादून शहर के केंद्र से क़रीब 8 किलोमीटर दूर है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "About 600 m long in two main parts; narrow gorge in conglomerate limestone; highest fall about 10 m; broken fort-wall structure in the central part; about 8 km from central Dehradun; known locally as Guchhu pani; locals believe robbers used it in the late 1800s (Wikipedia).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Robber%27s_Cave,_India"
+      },
+      {
+        "fact": "About 600 m, two parts; stream vanishes underground only to reappear a few hundred metres away; highest fall about 10 m; robbers' hideout tale presented as folklore (Outlook Traveller).",
+        "sourceUrl": "https://outlooktraveller.com/destinations/india/why-robbers-cave-is-one-of-the-best-places-to-visit-in-dehradun"
+      },
+      {
+        "fact": "Locally Guchhupani; the British named it Robber's Cave; cold springs go underground at some points; about 8 km from the city centre (CPREEC Eco Heritage).",
+        "sourceUrl": "https://ecoheritage.cpreec.org/robbers-cave/"
+      },
+      {
+        "fact": "Guchhupani (Robbers' Cave) about 8 km from Dehradun (Nagar Nigam Dehradun, About Dehradun page).",
+        "sourceUrl": "https://nndehradun.uk.gov.in/?p=6136"
+      }
+    ],
+    "note": "Sources: Wikipedia and Outlook Traveller, plus CPREEC and the Dehradun municipal page. Robber story is folklore and is worded 'it is said'. Did not explain the meaning of 'Guchhupani' (no source gives one). Distance quoted by one source as 10 km; 8 km used (three sources). Coordinates from OSM, close to Wikipedia's.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "dehradun",
+      "shiva",
+      "cave-temple"
+    ],
+    "location": {
+      "lng": 78.0162,
+      "lat": 30.3573
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point 'Tapkeshwar Mandir, Tapkeshwar Road, Dehradun'; Wikipedia gives 30°21′26″N 78°01′00″E",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Tapkeshwar_Temple",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Water drips on a Shiva lingam inside a cave",
+        "shortDescription": "Tapkeshwar is a cave temple of Shiva. The name comes from tapak, to drip, for the water that falls on the lingam.",
+        "longDescription": "This is the Tapkeshwar temple, a temple of Shiva built over a natural cave. In the cave, water drips from the ceiling onto the Shiva lingam. The word tapak means to drip, and that gives the temple its name. The cave is called Drona Cave. The story says Ashwatthama, son of the teacher Dronacharya, prayed to Shiva here. Milk then dripped onto the lingam. A big fair is held here at Mahashivratri.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "एक शिव मंदिर जहाँ गुफा में शिवलिंग पर पानी टपकता है",
+        "shortDescription": "टपकेश्वर शिव का गुफा मंदिर है। 'टपकना' शब्द से इसका नाम पड़ा, क्योंकि शिवलिंग पर पानी की बूँदें गिरती हैं।",
+        "longDescription": "यह टपकेश्वर मंदिर है, जो एक प्राकृतिक गुफा के ऊपर बना शिव मंदिर है। गुफा में छत से शिवलिंग पर पानी टपकता रहता है। 'टपकना' का मतलब बूँद-बूँद गिरना है, और इसी से मंदिर का नाम पड़ा। गुफा को द्रोण गुफा कहा जाता है। कथा है कि गुरु द्रोणाचार्य के बेटे अश्वत्थामा ने यहाँ शिव की तपस्या की। तब शिवलिंग पर दूध की बूँदें गिरीं। महाशिवरात्रि पर यहाँ बड़ा मेला लगता है।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Shiva temple built on top of a natural cave holding the main shivalinga; cave called Drona Cave; Ashwatthama prayed to Shiva and reportedly received milk dripping from the shivalinga; Mahashivratri fair runs for over a week (Wikipedia).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Tapkeshwar_Temple"
+      },
+      {
+        "fact": "Dronacharya did penance for 12 years in the cave; Ashwatthama prayed to Shiva, who sent milk drops that fell on the Shivling; the main Shivling sits in a natural cave and water drops from the ceiling onto it; 'Tapkeshwar' comes from 'tapak', to drip; large fair each Shivratri (CPREEC Eco Heritage).",
+        "sourceUrl": "https://ecoheritage.cpreec.org/drona-cave/"
+      },
+      {
+        "fact": "Temple of Lord Shiva with a Shivling in a cave; water droplets fall continuously on the shivling, giving the name 'Tapkeshwar' (Nagar Nigam Dehradun).",
+        "sourceUrl": "https://nndehradun.uk.gov.in/places-centres/tapkeshwar-temple/"
+      }
+    ],
+    "note": "Wikipedia, CPREEC and the Dehradun municipal page agree on the cave, the dripping water and the Drona and Ashwatthama legend. The legend is told as a story ('the story says'). Left out the river beside the temple: sources say Tons in one place and seasonal Asan in others. Left out distances and fair length. All sources are reference or government pages, not newspapers.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "dehradun",
+      "area",
+      "basmati",
+      "paltan-bazaar"
+    ],
+    "location": {
+      "lng": 78.04,
+      "lat": 30.3236
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Paltan Bazaar, central Dehradun, next to the Clock Tower (OSM Ghanta Ghar 30.3243, 78.0419); the story covers the whole Doon valley",
+    "confidence": 0.75,
+    "sourceName": "Madras Courier",
+    "sourceUrl": "https://madrascourier.com/insight/the-curious-connection-between-afghanistan-dehradun-basmati-rice/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Doon basmati came with an exiled Afghan ruler",
+        "shortDescription": "Doon valley basmati is linked to Afghan exiles in the 1800s. A historian says the seed went to a trader in Paltan Bazaar.",
+        "longDescription": "The Doon valley is known for its basmati rice. The story begins with Afghan exiles in the 1800s. Dost Mohammad Khan, the ruler of Kabul, was held by the British near Mussoorie. His people are said to have brought Afghan basmati seed to the valley. Yaqub Khan settled in Dehradun in 1879. A historian says he gave seed to a trader in Paltan Bazaar, and the crop did better in the Doon.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "दून बासमती एक निर्वासित अफ़ग़ान शासक के साथ आई",
+        "shortDescription": "दून घाटी की बासमती का नाता 1800 के दशक के अफ़ग़ान निर्वासितों से जोड़ा जाता है। एक इतिहासकार के अनुसार बीज पलटन बाज़ार के एक व्यापारी को दिया गया।",
+        "longDescription": "दून घाटी अपने बासमती चावल के लिए जानी जाती है। कहानी 1800 के दशक के अफ़ग़ान निर्वासितों से शुरू होती है। काबुल के शासक दोस्त मोहम्मद ख़ान को अंग्रेज़ों ने मसूरी के पास रखा था। कहा जाता है कि उनके लोग अफ़ग़ानी बासमती के बीज घाटी में लाए। याक़ूब ख़ान 1879 में देहरादून में बस गए। एक इतिहासकार के अनुसार उन्होंने पलटन बाज़ार के एक व्यापारी को बीज दिए, और फ़सल दून में बेहतर हुई।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Historian Lokesh Ohri: Dost Mohammad Khan brought basmati to the Doon valley; Yaqub Khan arrived in Dehradun in 1879; he gave the seeds to a trader in Paltan Bazaar; harvest superior due to the weather; the rice grows only in the Doon with running water; authentic type Oryza sativa Type 3 has almost disappeared as irrigated land is lost to urbanisation (Madras Courier).",
+        "sourceUrl": "https://madrascourier.com/insight/the-curious-connection-between-afghanistan-dehradun-basmati-rice/"
+      },
+      {
+        "fact": "Dost Mohammad Khan exiled to Barlowganj near Mussoorie; his retinue introduced the Afghan basmati variety to the Dehradun valley; Yaqub Khan settled in Dehradun in 1879 (Live History India).",
+        "sourceUrl": "https://livehistoryindia.com/story/places/dehraduns-afghan-connection"
+      }
+    ],
+    "note": "Two sources: Madras Courier and Live History India. They agree on Dost Mohammad Khan, the Afghan seed and 1879 for Yaqub Khan. The Paltan Bazaar trader, the 'better crop' and the near-extinction rest on the Madras Courier (historian Lokesh Ohri) alone and are worded 'said' or 'a historian says'. Exile years are not given by either source, so none are stated. Did not use an acreage drop figure (headline only). Not tagged detour: whole-valley story, told from Paltan Bazaar. Neither source is a news desk; both are history magazines.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "dehradun",
+      "buddhist",
+      "stupa",
+      "tibetan"
+    ],
+    "location": {
+      "lng": 77.9973,
+      "lat": 30.2618
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point 'Mindrolling Monastery, Tibet Market Road, Dehradun'",
+    "confidence": 0.85,
+    "sourceName": "Mindrolling Monastery (official site)",
+    "sourceUrl": "https://www.mindrolling.org/the-great-peace-stupa/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A 185-foot Buddhist stupa rises beside this Tibetan monastery",
+        "shortDescription": "The Great Peace Stupa at Mindrolling was opened on 28 October 2002 and is about 185 feet tall.",
+        "longDescription": "This is Mindrolling monastery, in the Clement Town area. The tall building here is the Great Peace Stupa. The monastery says it is 185 feet high. Other sources give different heights. It was opened on 28 October 2002. It remembers the day the Buddha came down from the heaven of the thirty-three gods. The monastery is said to have been re-founded here in 1965 by Khochhen Rinpoche and a small group of monks.",
+        "narrationHint": "Calm and clear, like a local guide."
+      },
+      "hi": {
+        "title": "इस तिब्बती मठ के पास 185 फ़ीट ऊँचा बौद्ध स्तूप खड़ा है",
+        "shortDescription": "मिंड्रोलिंग का महान शांति स्तूप 28 अक्टूबर 2002 को खोला गया और क़रीब 185 फ़ीट ऊँचा है।",
+        "longDescription": "यह मिंड्रोलिंग मठ है, क्लेमेंट टाउन इलाक़े में। यहाँ की ऊँची इमारत महान शांति स्तूप है। मठ के अनुसार इसकी ऊँचाई 185 फ़ीट है। दूसरे स्रोत अलग ऊँचाई बताते हैं। यह 28 अक्टूबर 2002 को खोला गया। यह उस दिन की याद में है जब बुद्ध तैंतीस देवताओं के स्वर्ग से उतरे थे। कहा जाता है कि मठ की यहाँ 1965 में खोचेन रिनपोछे और कुछ भिक्षुओं ने दोबारा स्थापना की।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Stupa is 185 feet; inaugurated 28 October 2002; commemorates the Buddha's descent from the heaven of the thirty-three gods; built under Mindrolling Trichen with guidance from Khochhen Rinpoche; shrine rooms (Mindrolling official site).",
+        "sourceUrl": "https://www.mindrolling.org/the-great-peace-stupa/"
+      },
+      {
+        "fact": "Indian monastery established in 1965 by Khochhen Rinpoche and a small group of monks near Clement Town; Stupa of the Buddha's Descent from the God Realms, 190 feet, inaugurated in 2002; original monastery in Tibet (Wikipedia).",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Mindrolling_Monastery"
+      }
+    ],
+    "note": "Two sources: the monastery's own site and Wikipedia. The official site says 185 feet, Wikipedia says 190, travel sites say more; the text uses the monastery's figure and says others differ. The 1965 re-founding rests on Wikipedia only and is worded 'is said'. The official site is a religious body's own page, so the height is its own claim. Location is near Clement Town, about 8 km south of the clock tower, outside the main sights.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "food",
+    "tags": [
+      "mussoorie",
+      "landour",
+      "char-dukan",
+      "non-veg"
+    ],
+    "location": {
+      "lng": 78.0952379,
+      "lat": 30.4608016
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap node 'Char Dukan', Landour (node 3160886809)",
+    "confidence": 0.85,
+    "sourceName": "Outlook Traveller",
+    "sourceUrl": "https://www.outlooktraveller.com/explore/food-and-drink/landours-food-culture-will-give-you-nostalgia",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Landour's Char Dukan began as four shops",
+        "shortDescription": "Char Dukan, beside St Paul's Church in Landour, is said to have started as four shops after 1840. Order the bun omelette.",
+        "longDescription": "Char Dukan means four shops. It sits beside St Paul's Church in Landour, above Mussoorie. A market of four shops is said to have grown there after the church was consecrated in 1840. Today Char Dukan has five or six small places, all serving food. The writer Ruskin Bond has written about the bun omelette, so order that. Also try the pancakes at Anil's Cafe and the ginger-lemon-honey tea at Tip Top.",
+        "narrationHint": "Warm and brief; name Char Dukan since it is told from a distance."
+      },
+      "hi": {
+        "title": "लैंडौर के चार दुकान की शुरुआत चार दुकानों से हुई",
+        "shortDescription": "लैंडौर में सेंट पॉल चर्च के पास चार दुकान, कहा जाता है, 1840 के बाद चार दुकानों से शुरू हुई। यहाँ बन ऑमलेट मँगाइए।",
+        "longDescription": "चार दुकान का मतलब है चार दुकानें। यह मसूरी के ऊपर लैंडौर में सेंट पॉल चर्च के पास है। कहा जाता है कि 1840 में चर्च बनने के बाद वहाँ चार दुकानों का बाज़ार बसा। आज चार दुकान में पाँच-छह छोटी दुकानें हैं और सब में खाना मिलता है। लेखक रस्किन बॉन्ड ने बन ऑमलेट के बारे में लिखा है, इसलिए वही मँगाइए। अनिल्स कैफ़े के पैनकेक और टिप टॉप की अदरक-नींबू-शहद की चाय भी आज़माइए।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Outlook Traveller (Manek S. Kohli, updated 19 May 2023): Char Dukan is the area next to St Paul's Church, Landour; a market of four shops came up after the church was consecrated in 1840; now about five or six shops, all serving food; bun omelette is the notable dish and Ruskin Bond has written about it; Anil's Cafe pancakes, waffles, butter-fried Maggi; Tip Top ginger-lemon-honey tea.",
+        "sourceUrl": "https://www.outlooktraveller.com/explore/food-and-drink/landours-food-culture-will-give-you-nostalgia"
+      },
+      {
+        "fact": "The Quint (Jaskiran Chopra, 28 Jul 2017): Char Dukaan near St Paul's Church is a cluster of four shops (Vipin's Tiptop Teashop, Anil's Coffee Joint, a bank, Surbir's Cyber Cafe) serving waffles, bun omelettes, noodles, parathas, tea and coffee; called 'the little heart of Landour'.",
+        "sourceUrl": "https://www.thequint.com/lifestyle/life/landour-has-a-200-year-old-history-of-peace-tranquility-cheese-peanut-butter-but-are-tourists-destroying-its-quiet"
+      }
+    ],
+    "note": "Two sources: Outlook Traveller (2023) and The Quint (2017). The 1840 'four shops after the church' origin rests on Outlook Traveller only, so the text says 'said to'. Names of staff differ between articles, so none are used. Non-veg because the main dish is egg.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "food",
+    "tags": [
+      "mussoorie",
+      "landour",
+      "sisters-bazaar",
+      "veg"
+    ],
+    "location": {
+      "lng": 78.1023649,
+      "lat": 30.4567271
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap node 'A. Prakash & Co', Sisters Bazaar, Landour (node 4211923371)",
+    "confidence": 0.75,
+    "sourceName": "The Quint",
+    "sourceUrl": "https://www.thequint.com/lifestyle/life/landour-has-a-200-year-old-history-of-peace-tranquility-cheese-peanut-butter-but-are-tourists-destroying-its-quiet",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Landour's Prakash shop sells handmade cheese and peanut butter",
+        "shortDescription": "A. Prakash and Co in Landour's Sisters Bazaar is about a hundred years old. Buy the handmade cheese and the peanut butter.",
+        "longDescription": "A. Prakash and Co sits in Sisters Bazaar in Landour, above Mussoorie. It says it was set up in 1918 as Prakash Stores. The shop is known for cheese made by hand, about 45 kilos a day from November to March. Order the cheddar, gouda, parmesan or mascarpone. Also buy the peanut butter, jams and chutneys. The shop is said to have been among the first in India to sell American-style peanut butter.",
+        "narrationHint": "Calm; name Sisters Bazaar."
+      },
+      "hi": {
+        "title": "लैंडौर की प्रकाश की दुकान हाथ का बना चीज़ और पीनट बटर बेचती है",
+        "shortDescription": "लैंडौर के सिस्टर्स बाज़ार में ए. प्रकाश एंड कंपनी लगभग सौ साल पुरानी है। यहाँ हाथ का बना चीज़ और पीनट बटर खरीदिए।",
+        "longDescription": "ए. प्रकाश एंड कंपनी मसूरी के ऊपर लैंडौर के सिस्टर्स बाज़ार में है। दुकान का कहना है कि वह 1918 में प्रकाश स्टोर्स के नाम से शुरू हुई। यह हाथ से बने चीज़ के लिए जानी जाती है, जो नवंबर से मार्च तक रोज़ करीब 45 किलो बनता है। चेडर, गौडा, पार्मेसान या मस्कारपोन मँगाइए। पीनट बटर, जैम और चटनी भी लीजिए। कहा जाता है कि यह भारत में अमेरिकी ढंग का पीनट बटर बेचने वाली पहली दुकानों में से थी।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "The Quint (Jaskiran Chopra, 28 Jul 2017): A. Prakash & Co, Sisters' Bazar, known for peanut butter, cheese, chutneys and jams; founded by Shobha Ram over a hundred years ago; visited by Nehru; claims first shop in India to sell American-style peanut butter commercially.",
+        "sourceUrl": "https://www.thequint.com/lifestyle/life/landour-has-a-200-year-old-history-of-peace-tranquility-cheese-peanut-butter-but-are-tourists-destroying-its-quiet"
+      },
+      {
+        "fact": "Village Square (Teesta Rajan, dated 01/03/2024): Prakash Stores set up in Landour in 1918; cheese made by hand, about 45 kg a day from November to March; cheeses include bocconcini, mascarpone, edam, parmesan, gouda, cheddar; also fruit preserves; Sister's Bazaar, next to Landour Bakehouse.",
+        "sourceUrl": "https://www.villagesquare.in/cheese-shop-in-landour-uttarakhand/"
+      }
+    ],
+    "note": "Two sources: The Quint (2017) and Village Square (2024). They agree on about 100 years. Founder Shobha Ram is from the Quint only and left out. Peanut-butter-first and Nehru claims are Quint only (Village Square calls Nehru a legend), so worded 'said to'. One more site (Wanderlog) says 1928; not used. Cheese and peanut butter are vegetarian.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "food",
+    "tags": [
+      "dehradun",
+      "rajpur-road",
+      "bakery",
+      "veg"
+    ],
+    "location": {
+      "lng": 78.0462097,
+      "lat": 30.3287593
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap node 'Ellora's', Rajpur-Mussoorie Road, Dehradun (node 6269080954)",
+    "confidence": 0.85,
+    "sourceName": "The Better India",
+    "sourceUrl": "https://thebetterindia.com/462867/dehradun-bakery-elloras-rajpur-road-started-by-shri-krishan-lal-gulati-retails-plum-cakes-stick-jaws-pista-biscuits/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Ellora's on Rajpur Road, a refugee's bakery since 1953",
+        "shortDescription": "Ellora's bakery on Dehradun's Rajpur Road was started in 1953 by an ex-army man. Buy the stick jaw toffees and pista biscuits.",
+        "longDescription": "Ellora's is a bakery on Rajpur Road in Dehradun. It was started in 1953 by Krishan Lal Gulati, an ex-army man who came to Dehradun as a refugee. His idea was inspired by the chefs left behind when the British officials left in 1947. The third generation of the family runs it now. Buy the stick jaw toffees and the butter pista biscuits. Its fans are said to include Kapil Dev and Sachin Tendulkar.",
+        "narrationHint": "Warm; name Ellora's and Rajpur Road."
+      },
+      "hi": {
+        "title": "राजपुर रोड का एलोरा, 1953 से एक शरणार्थी की बेकरी",
+        "shortDescription": "देहरादून की राजपुर रोड पर एलोरा बेकरी 1953 में एक पूर्व सैनिक ने शुरू की। यहाँ स्टिक जॉ टॉफ़ी और पिस्ता बिस्कुट खरीदिए।",
+        "longDescription": "एलोरा देहरादून की राजपुर रोड पर एक बेकरी है। इसे 1953 में कृष्ण लाल गुलाटी ने शुरू किया, जो पूर्व सैनिक थे और शरणार्थी बनकर देहरादून आए थे। 1947 में अंग्रेज़ अफ़सरों के जाने के बाद पीछे छूटे बावर्चियों से उन्हें विचार मिला। अब परिवार की तीसरी पीढ़ी इसे चलाती है। स्टिक जॉ टॉफ़ी और बटर पिस्ता बिस्कुट खरीदिए। कहा जाता है कि कपिल देव और सचिन तेंदुलकर इसके प्रशंसक हैं।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "The Better India (Krystelle Dsouza, 11 Jul 2025, updated 12 Feb 2026): founded 1953 by Shri Krishan Lal Gulati, an ex-army man who settled in Dehradun as a refugee; idea inspired by chefs left behind when the British officials left in 1947; run by third generation (Drona and Mudit Gulati); known for plum cakes, stick jaws and pista biscuits; customers named include Kapil Dev, Sachin Tendulkar, MS Dhoni, Sanjeev Kapoor.",
+        "sourceUrl": "https://thebetterindia.com/462867/dehradun-bakery-elloras-rajpur-road-started-by-shri-krishan-lal-gulati-retails-plum-cakes-stick-jaws-pista-biscuits/"
+      },
+      {
+        "fact": "Outlook Traveller (Antaraa Chatterjee, 28 Jun 2023): Ellora's Confectioners and Bakers, 1953, Rajpur Road, Dehradun, first Ellora's reached going from the Clock Tower toward Rajpur Road; plum cake, fruit cake, sticky-jaw toffees, cheese sandwich.",
+        "sourceUrl": "https://www.outlooktraveller.com/explore/food-and-drink/3-of-the-oldest-bakeries-in-dehradun"
+      },
+      {
+        "fact": "En Route Indian History: Ellora's Melting Moments founded 1953 by ex-armyman Krishan Lal Gulati; known for butter pista biscuits, plum cakes, rusks and stick jaws.",
+        "sourceUrl": "https://enrouteindianhistory.com/baking-through-time-dehraduns-enduring-legacy"
+      }
+    ],
+    "note": "Sources: The Better India, Outlook Traveller, En Route Indian History (date not shown). Celebrity list is from The Better India only; text says 'said to'. Ellora's and Ellora's Melting Moments are separate shops (Nominatim shows both near each other on Rajpur Road). Veg: story names only toffees and biscuits; plum cake left out because egg use is not stated.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "religion",
+    "tags": [
+      "deoband",
+      "darul uloom",
+      "seminary",
+      "1866"
+    ],
+    "location": {
+      "lng": 77.6757,
+      "lat": 29.6975
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point 'Darul Uloom Deoband', SH59, Deoband (Wikipedia gives 29.6975 N, 77.6761 E)",
+    "confidence": 0.8,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Darul_Uloom_Deoband",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A famous seminary began here under a pomegranate tree",
+        "shortDescription": "Darul Uloom in Deoband was founded in 1866. Tradition says the first lessons were held under a pomegranate tree.",
+        "longDescription": "Deoband is home to Darul Uloom, an Islamic seminary founded in 1866, after the revolt of 1857. Tradition says the first lessons were held under a pomegranate tree in the courtyard of the Chhatta Mosque. Among its founders were Maulana Muhammad Qasim Nanautavi and Maulana Rashid Ahmad Gangohi. The course was the Dars-i-Nizami, with stress on hadith, Arabic grammar and Islamic law.",
+        "narrationHint": "Calm and respectful; say 'tradition says' for the tree."
+      },
+      "hi": {
+        "title": "एक मशहूर मदरसा यहाँ अनार के पेड़ के नीचे शुरू हुआ",
+        "shortDescription": "देवबंद का दारुल उलूम 1866 में बना। कहा जाता है कि पहली पढ़ाई अनार के पेड़ के नीचे हुई।",
+        "longDescription": "देवबंद में दारुल उलूम है। यह इस्लामी मदरसा 1857 की बग़ावत के बाद, 1866 में बना। कहा जाता है कि पहली पढ़ाई छत्ता मस्जिद के आँगन में अनार के पेड़ के नीचे हुई। इसके संस्थापकों में मौलाना मुहम्मद क़ासिम नानौतवी और मौलाना रशीद अहमद गंगोही थे। यहाँ दर्स-ए-निज़ामी पढ़ाया जाता था, जिसमें हदीस, अरबी व्याकरण और इस्लामी क़ानून पर ज़ोर था।",
+        "narrationHint": "शांत और आदर के साथ; पेड़ के लिए 'कहा जाता है' बोलें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Darul Uloom Deoband was established in 1866 (31 May 1866 per Wikipedia, which notes some sources say 30 May), after the 1857 revolt; Muhammad Qasim Nanautawi and Rashid Ahmad Gangohi are among the founders; it began under a pomegranate tree with the Dars-i-Nizami curriculum; it first operated in a mosque.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Darul_Uloom_Deoband"
+      },
+      {
+        "fact": "Opened in May 1866 under a pomegranate tree in the courtyard of the Chattah Mosque in Deoband; founders Qasim Nanautavi and Rashid Ahmad Gangohi; Dars-i-Nizami with emphasis on Hadith, Arabic grammar, Fiqh and theology; meant to stay independent of government funding and rely on small public contributions (this last point from this source only).",
+        "sourceUrl": "https://www.gktoday.in/deoband-movement-and-islamic-reform/"
+      }
+    ],
+    "note": "Two sources: Wikipedia and GKToday (Britannica returned 403). The pomegranate tree is a traditional account; the text says 'tradition says'. Wikipedia lists the founders differently in two places; the text names only the two that GKToday and the Wikipedia infobox share. Government-money point rests on GKToday only and is worded 'one account says'.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "saharanpur",
+      "company bagh",
+      "garden",
+      "botanical",
+      "mughal"
+    ],
+    "location": {
+      "lng": 77.5569,
+      "lat": 29.9714
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point 'Company Garden, Saharanpur'",
+    "confidence": 0.75,
+    "sourceName": "Saharanpur District Administration",
+    "sourceUrl": "https://saharanpur.nic.in/tourist-place/company-bagh-saharanpur/",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Saharanpur's Company Bagh began as a Mughal-era garden",
+        "shortDescription": "The Company Bagh is older than its British name. It was a pleasure garden called Farhatbakhsh before the East India Company took it over.",
+        "longDescription": "Saharanpur's Company Bagh is older than its name. It began as a pleasure garden called Farhatbakhsh. The district website says it dates to the Mughal period and that in 1750 a local ruler, Itizam-ud-Daula, restored it. The East India Company acquired it in 1817, and that is how it became the Company Bagh. The state has declared ten of its trees, about 100 years old, as heritage trees.",
+        "narrationHint": "Warm; land on the name change from Farhatbakhsh to Company Bagh."
+      },
+      "hi": {
+        "title": "सहारनपुर का कंपनी बाग़ मुग़ल दौर का बाग़ था",
+        "shortDescription": "कंपनी बाग़ अपने नाम से पुराना है। ईस्ट इंडिया कंपनी से पहले यह फ़रहत बख़्श नाम का सैरगाह था।",
+        "longDescription": "सहारनपुर का कंपनी बाग़ अपने नाम से कहीं पुराना है। शुरू में यह फ़रहत बख़्श नाम का सैरगाह था। ज़िले की वेबसाइट के अनुसार यह मुग़ल काल का है और 1750 में स्थानीय शासक इतिज़ाम-उद-दौला ने इसे सँवारा। 1817 में ईस्ट इंडिया कंपनी ने इसे ले लिया, और तभी से यह कंपनी बाग़ कहलाया। राज्य सरकार ने यहाँ के 10 पेड़, जो लगभग 100 साल पुराने हैं, हेरिटेज पेड़ घोषित किए हैं।",
+        "narrationHint": "गर्मजोशी से; फ़रहत बख़्श से कंपनी बाग़ बनने पर बात ख़त्म करें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Originally established in the 17th century in the Mughal period; in 1750 AD Itizam-ud-Daula restored and developed it and named it Farhatbakhsh; later under the Marathas and then the East India Company; ten trees about 100 years old are declared heritage trees by the UP government.",
+        "sourceUrl": "https://saharanpur.nic.in/tourist-place/company-bagh-saharanpur/"
+      },
+      {
+        "fact": "Known as Company Garden; acquired by the British East India Company in 1817; began as Farahat-Bakhsh, a pleasure ground set out by a local chief, Intazam ud-ullah.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Saharanpur"
+      }
+    ],
+    "note": "Two sources: Saharanpur district website and Wikipedia (Saharanpur, Company Garden section). They agree on Farah/Farhatbakhsh and Itizam-ud-Daula. 1750 date and 17th-century origin are from the district site only and are attributed to it; 1817 is from Wikipedia only (not given by the district site), left in as it is a plain date but editor may want to cut it. Dr Royle and the botanical garden history were not added because the King's College page returned 403.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "behat",
+      "cautley",
+      "buddhist",
+      "canal",
+      "archaeology",
+      "area"
+    ],
+    "location": {
+      "lng": 77.6152,
+      "lat": 30.1713
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap place 'Behat, Saharanpur' (town centre); Wikipedia gives 30.167 N, 77.617 E. Exact site of the buried town is not given by the sources.",
+    "confidence": 0.8,
+    "sourceName": "Saharanpur: A Gazetteer (1908)",
+    "sourceUrl": "https://archive.org/stream/in.ernet.dli.2015.48115/2015.48115.Saharanpur---A-Gazetteer_djvu.txt",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "A buried Buddhist-era town was found under Behat",
+        "shortDescription": "In 1834 canal diggers at Behat found a town buried 17 feet deep, with Indo-Scythian coins.",
+        "longDescription": "Behat lies on the road from Saharanpur towards the Shivalik hills. In 1834 Captain Cautley was digging the Eastern Yamuna canal at Behat when he found a buried town, about 17 feet below the ground. He found old buildings and many Indo-Scythian coins, which pointed to a large Buddhist settlement. The old gazetteer says there was no chance to explore the whole site.",
+        "narrationHint": "Curious tone, like a small discovery story."
+      },
+      "hi": {
+        "title": "बेहट के नीचे बौद्ध काल का दबा हुआ शहर मिला था",
+        "shortDescription": "1834 में बेहट में नहर खोदते समय 17 फ़ुट नीचे एक शहर मिला, जिसमें इंडो-सीथियन सिक्के थे।",
+        "longDescription": "बेहट सहारनपुर से शिवालिक की ओर जाने वाली सड़क पर है। 1834 में कैप्टन कॉटली बेहट में पूर्वी यमुना नहर खुदवा रहे थे, तभी उन्हें एक दबा हुआ शहर मिला। वह ज़मीन से करीब 17 फ़ुट नीचे था। इमारतों के अवशेष और बहुत से इंडो-सीथियन सिक्के मिले, जो एक बड़ी बौद्ध बस्ती की ओर इशारा करते हैं। पुराने गज़ेटियर के अनुसार पूरी जगह की खुदाई का मौक़ा नहीं मिला।",
+        "narrationHint": "जिज्ञासा भरा लहजा, छोटी खोज की कहानी जैसा।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Buried town discovered in 1834 at Behat by Captain Cautley, 17 feet below the present ground level, with remains of buildings and numerous coins of the Buddhist era and Indo-Scythic type (Saharanpur gazetteer, history chapter). The Behat entry adds that he found a large Buddhist settlement and there was no opportunity for a full exploration, and that the town lies on the Saharanpur to Timli pass road with the Jumna canal to the east.",
+        "sourceUrl": "https://archive.org/stream/in.ernet.dli.2015.48115/2015.48115.Saharanpur---A-Gazetteer_djvu.txt"
+      },
+      {
+        "fact": "Cautley found a buried town while redesigning the Eastern Yamuna Canal in 1834; Indo-Scythian coins and evidence of a large Buddhist settlement; town on the Eastern Yamuna Canal.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Behat"
+      }
+    ],
+    "note": "Two sources: the 1908 Saharanpur District Gazetteer (government, read via archive.org text) and Wikipedia. Wikipedia probably draws on the gazetteer, so independence is partial. The gazetteer gives 17 feet in one place and also '25 feet below the existing site'; the text uses 17 feet (also Wikipedia). Tagged area because the exact dig site is not known.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "nature",
+    "tags": [
+      "rajaji",
+      "national park",
+      "shivalik",
+      "elephant",
+      "tiger",
+      "area"
+    ],
+    "location": {
+      "lng": 77.907,
+      "lat": 30.1798
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "OpenStreetMap place 'Mohand'; the park is large and this point sits in the Shivalik forest on the Saharanpur to Dehradun road",
+    "confidence": 0.85,
+    "sourceName": "Rajaji Tiger Reserve (Uttarakhand Forest Department)",
+    "sourceUrl": "https://rajajitigerreserve.uk.gov.in/About.aspx",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Rajaji National Park joins three sanctuaries under one name",
+        "shortDescription": "The forests between Mohand and Dehradun, and around Haridwar, belong to Rajaji National Park, created in 1983.",
+        "longDescription": "The forest on the Mohand pass, and the forest around Haridwar and Dehradun, belongs to Rajaji National Park. It was created in 1983 by joining three sanctuaries: Rajaji, Motichur and Chilla. The name honours C. Rajagopalachari, known as Rajaji. The park covers about 820 square kilometres of the Shivalik hills. It is known for Asian elephants and tigers, and was declared a tiger reserve in 2015.",
+        "narrationHint": "Plain and steady; name the three sanctuaries clearly."
+      },
+      "hi": {
+        "title": "राजाजी राष्ट्रीय उद्यान तीन अभयारण्यों को जोड़कर बना",
+        "shortDescription": "मोहंड दर्रे के जंगल, और हरिद्वार व देहरादून के आसपास का जंगल, 1983 में बने राजाजी राष्ट्रीय उद्यान का हिस्सा है।",
+        "longDescription": "मोहंड दर्रे का जंगल, और हरिद्वार व देहरादून के आसपास का जंगल, राजाजी राष्ट्रीय उद्यान का हिस्सा है। यह 1983 में तीन अभयारण्यों को जोड़कर बना: राजाजी, मोतीचूर और चीला। नाम सी. राजगोपालाचारी, यानी राजाजी, के सम्मान में रखा गया। उद्यान शिवालिक पहाड़ियों में करीब 820 वर्ग किलोमीटर में फैला है। यह एशियाई हाथियों और बाघों के लिए जाना जाता है, और 2015 में इसे बाघ अभयारण्य घोषित किया गया।",
+        "narrationHint": "सीधा और धीमा; तीनों अभयारण्यों के नाम साफ़ बोलें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Park created by merging three sanctuaries (Rajaji, Motichur, Chilla) from a 1983 notification; named after C. Rajagopalachari 'Rajaji'; 820.42 sq km; tiger reserve declared 2015; tigers, Asian elephants, leopards, about 315 bird species.",
+        "sourceUrl": "https://rajajitigerreserve.uk.gov.in/About.aspx"
+      },
+      {
+        "fact": "Rajaji, Motichur and Chilla declared a national park in 1983; area about 820 sq km in the Sivalik Hills; over 315 bird species; tiger reserve status approved 2015. Incredible India: honours C. Rajagopalachari (Rajaji), combination of Chilla, Motichur and Rajaji sanctuaries, known for wild elephants and tigers.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Rajaji_National_Park"
+      },
+      {
+        "fact": "Incredible India page for the park: honours C. Rajagopalachari (Rajaji); combination of the Chilla, Motichur and Rajaji sanctuaries; 820.42 sq km; known for significant populations of wild elephants and tigers.",
+        "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/dehradun/rajaji-national-park"
+      }
+    ],
+    "note": "Three sources read: forest department, Wikipedia, Incredible India. District lists differ between sources (one says Saharanpur, others Haridwar), so the text names no district. 'First' vs 'last' Governor-General differs between sources, so it is left out. Tagged area; location is a point in the Mohand forest, not the park centre.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "haridwar",
+      "canal",
+      "cautley",
+      "upper ganga canal",
+      "1854"
+    ],
+    "location": {
+      "lng": 78.1802,
+      "lat": 29.9567
+    },
+    "coordinateQuality": "exact",
+    "coordinateSource": "OpenStreetMap point 'Bhimgoda Barrage, Har Ki Pauri, Haridwar'",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Upper_Ganges_Canal",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Haridwar priests got a gap left in the dam",
+        "shortDescription": "The Upper Ganga Canal starts at Bhimgoda barrage. Priests feared the dam would imprison the Ganga, so Cautley left a gap.",
+        "longDescription": "The Upper Ganga Canal starts at the Bhimgoda barrage, near Har ki Pauri in Haridwar. The priests of Haridwar feared the dam would imprison the holy Ganga. Proby Cautley agreed to leave a gap in the dam so water could flow unchecked, and he repaired the bathing ghats. The canal was opened on 8 April 1854. Today it still waters farms across ten districts of Uttar Pradesh and Uttarakhand.",
+        "narrationHint": "A short story of a compromise; land on the gap in the dam."
+      },
+      "hi": {
+        "title": "हरिद्वार के पंडों ने बाँध में खाली जगह छुड़वाई",
+        "shortDescription": "ऊपरी गंगा नहर भीमगोडा बैराज से शुरू होती है। पंडों को डर था कि बाँध गंगा को क़ैद कर देगा, इसलिए कॉटली ने खुला रास्ता छोड़ा।",
+        "longDescription": "ऊपरी गंगा नहर हरिद्वार में हर की पैड़ी के पास भीमगोडा बैराज से शुरू होती है। हरिद्वार के पंडों को डर था कि बाँध से पवित्र गंगा क़ैद हो जाएगी। प्रॉबी कॉटली ने बाँध में एक खुली जगह छोड़ना मान लिया, ताकि पानी बिना रुकावट बहता रहे, और नहाने के घाटों की मरम्मत भी करवाई। नहर 8 अप्रैल 1854 को खोली गई। आज भी यह उत्तर प्रदेश और उत्तराखंड के 10 ज़िलों के खेतों को पानी देती है।",
+        "narrationHint": "समझौते की छोटी कहानी; बाँध की खुली जगह पर ख़त्म करें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Canal starts at the Bhimgoda Barrage near Har ki Pauri in Haridwar; Haridwar priests initially opposed the project; Cautley left a gap in the dam so water could flow unchecked and repaired the bathing ghats; formal opening 8 April 1854; irrigation now across ten districts of Uttar Pradesh and Uttarakhand.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Upper_Ganges_Canal"
+      },
+      {
+        "fact": "Haridwar priests feared the dam would 'imprison' the Ganga; Cautley left an opening so water flowed unchecked and repaired bathing ghats to ease their concerns; the canal opened on 8 April 1854.",
+        "sourceUrl": "https://www.livehistoryindia.com/story/eras/ganga-canal-offering-deliverance"
+      },
+      {
+        "fact": "Hindu priests at Haridwar opposed the project; Cautley agreed to leave a gap in the dam for water to flow unchecked and won them over by repairing the bathing ghats.",
+        "sourceUrl": "https://www.engineeringcivil.com/the-ganges-canal.html"
+      }
+    ],
+    "note": "Three sources read: Wikipedia, Live History India (magazine), engineeringcivil.com (which may itself copy Wikipedia). The ICE page returned 403. Start dates differ (1840 vs April 1842) so no start year is given. Not Roorkee-Haridwar road itself: the barrage is in Haridwar near Har ki Pauri, but Haridwar has no canal story live (live Haridwar stories: mascot, aarti, Kumbh, eggs, cable car). The Solani aqueduct is live under Roorkee so is not repeated. Ten-district line is from Wikipedia only.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "history",
+    "tags": [
+      "mohand",
+      "shivalik",
+      "old road",
+      "tunnel",
+      "asarori",
+      "dehradun"
+    ],
+    "location": {
+      "lng": 77.9632,
+      "lat": 30.2382
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Wikipedia 'Mohan Pass' 30.23821 N, 77.96316 E; OSM Daat Kali Mandir is at 30.2383 N, 77.9585 E, so the tunnel and temple are within about 0.5 km of this point",
+    "confidence": 0.7,
+    "sourceName": "Garhwal Post",
+    "sourceUrl": "https://garhwalpost.in/?p=38307",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "The Mohand pass was the old road into Dehradun",
+        "shortDescription": "Before the railway, the road over the Mohand pass, with a short tunnel at Asarori, was the way into Dehradun from Saharanpur.",
+        "longDescription": "This is the Mohand pass in the Shivalik hills, the old road into Dehradun from Saharanpur. A short tunnel goes through the top of the range at Asarori, beside the Daat Kali temple. One history of the Doon says the tunnel was built in 1861 as famine relief work under Captain Cautley, and that before it travellers had to scramble over the crest. Railways reached Dehradun via Haridwar in 1900, and traffic over Mohand fell.",
+        "narrationHint": "Slow and picturesque; say 'one history says' for the 1861 date."
+      },
+      "hi": {
+        "title": "मोहंड दर्रा देहरादून जाने का पुराना रास्ता था",
+        "shortDescription": "रेल से पहले सहारनपुर से देहरादून आने का रास्ता मोहंड दर्रे से होकर जाता था, जहाँ असारोड़ी में एक छोटी सुरंग है।",
+        "longDescription": "यह शिवालिक का मोहंड दर्रा है, सहारनपुर से देहरादून आने का पुराना रास्ता। असारोड़ी में, डाट काली मंदिर के पास, पहाड़ के ऊपरी हिस्से से एक छोटी सुरंग निकलती है। दून के एक इतिहास के अनुसार सुरंग 1861 में अकाल राहत कार्य के तौर पर कैप्टन कॉटली की देखरेख में बनी, और उससे पहले यात्रियों को चोटी पर चढ़कर पार करना पड़ता था। 1900 में हरिद्वार होकर देहरादून रेल पहुँची, और मोहंड के रास्ते पर आवाजाही घट गई।",
+        "narrationHint": "धीमे और चित्र जैसा; 1861 के लिए 'एक इतिहास के अनुसार' बोलें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Garhwal Post column on the Daat Mandir tunnel: Northam (1884) wrote of 'the short tunnel, pierced through the crown of that part of the range'; travelled Saharanpur to Rajpur by horse or mule gharry, about nine hours for 42 miles; stages included Mohand, Asaruri, Dehra; the Forest Rest House at Asaruri stands just before the tunnel near the Daat Mandir temple.",
+        "sourceUrl": "https://garhwalpost.in/?p=38307"
+      },
+      {
+        "fact": "S. Lal, The Doon Valley Down the Ages (1993): the famine relief of 1861 was put into effect by broadening the road and building the tunnel of the Mohand pass, under the charge of Capt. Cautley, and before the tunnel travellers had to scramble over the hill crest; the tunnel is at Asarori; after the Hardwar-Dehra railway opened, the old route through the Mohand pass was used less.",
+        "sourceUrl": "https://pdfcoffee.com/1993-the-doon-valley-down-the-ages-by-lal-s-pdf-free.html"
+      },
+      {
+        "fact": "In 1900 railways made their way to Dehradun via Haridwar.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/History_of_Dehradun"
+      }
+    ],
+    "note": "Sources: Garhwal Post (opened), S. Lal's book (read through the pdfcoffee text copy), Wikipedia History of Dehradun (1900 railway only). The 1861 date, Cautley and the scramble over the crest rest on Lal's book alone and are worded 'one history of the Doon says'. The nine-hour trip is one traveller's account (Northam, 1884) via Garhwal Post only, attributed in the text. A temple site (ETV Bharat) gives 1804 for the temple and 'tunnel', which conflicts with 1861, so the temple's age and the 1804 date are not used. Frederick Shore's 1824 causeway is from Garhwal Post only, so left out. Tunnel position is approximate.",
+    "interestingness": 8.0
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "expressway",
+      "rajaji",
+      "elevated",
+      "wildlife-corridor"
+    ],
+    "location": {
+      "lng": 77.9161,
+      "lat": 30.20182
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Midpoint of the straight line between Ganeshpur (OpenStreetMap) and Asarori (OpenStreetMap)",
+    "confidence": 0.85,
+    "sourceName": "Construction World",
+    "sourceUrl": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/delhi-dehradun-expressway-opens-with-11-km-wildlife-corridor/90191",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "This road is lifted so elephants can walk below",
+        "shortDescription": "Between Ganeshpur and Asarori this road goes through Rajaji forest. About eleven kilometres of it is built as an animal underpass, with the road raised on pillars.",
+        "longDescription": "Between Ganeshpur and Asarori, this expressway passes through reserve forest and Rajaji National Park, close to twenty kilometres in all. Nearly eleven kilometres of it is built as an animal underpass, with the road lifted on pillars. The space below is six to seven metres high on average, tall enough for the largest animals, like elephants. A forty-day camera study under the road recorded 18 wild species, and sixty records of elephants.",
+        "narrationHint": "Calm and a little proud; slow down on 'six to seven metres' so the height is felt."
+      },
+      "hi": {
+        "title": "यहाँ सड़क ऊँची उठाई गई है, ताकि नीचे से हाथी निकल सकें",
+        "shortDescription": "गणेशपुर और असारोड़ी के बीच यह सड़क राजाजी के जंगल से गुज़रती है। करीब 11 किलोमीटर हिस्सा जानवरों के लिए अंडरपास की तरह बना है, सड़क खंभों पर उठी हुई है।",
+        "longDescription": "गणेशपुर और असारोड़ी के बीच यह एक्सप्रेसवे रिज़र्व फ़ॉरेस्ट और राजाजी नेशनल पार्क से गुज़रता है, कुल करीब 20 किलोमीटर। इसमें लगभग 11 किलोमीटर हिस्सा जानवरों के अंडरपास की तरह बना है, यानी सड़क खंभों पर ऊँची उठी है। नीचे की जगह औसतन 6 से 7 मीटर ऊँची है, इतनी कि सबसे बड़े जानवर, जैसे हाथी, निकल सकें। सड़क के नीचे 40 दिन चले कैमरा अध्ययन में 18 तरह के जंगली जानवर दर्ज हुए, और हाथी 60 बार दर्ज हुए।",
+        "narrationHint": "शांत और थोड़ा गर्व के साथ; 'छह से सात मीटर' पर धीमे बोलें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "The wildlife corridor through Reserve Forest and Rajaji National Park is 20 km long; the animal underpass is 10.97 km; the elevated wildlife corridor averages 6 to 7 metres high, designed for the largest mammals; the Daat Kali tunnel is 340 m long; the NHAI/WII 40-day study recorded 40,444 images of 18 wild species and 60 elephant records.",
+        "sourceUrl": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/delhi-dehradun-expressway-opens-with-11-km-wildlife-corridor/90191"
+      },
+      {
+        "fact": "The study stretch runs between Ganeshpur and Asharodi; total animal underpass length is 10.97 km; elevated corridor height averages 6 to 7 m for the largest mammals; 18 unique wild species recorded; elephants 60 recorded instances; 40 days of monitoring with 150 camera traps. The article cites both 18 km and 20 km for the stretch.",
+        "sourceUrl": "https://www.nbmcw.com/news/nhai-and-wii-study-highlights-effectiveness-of-wildlife-mitigation-measures-on-delhi-dehradun-economic-corridor"
+      },
+      {
+        "fact": "The Daat Kali tunnel is 340 metres; the corridor is described as an elevated corridor with multiple underpasses and tunnels. Wikipedia also gives a 340 m single-tube Datkali tunnel.",
+        "sourceUrl": "https://www.tribuneindia.com/news/himachal/delhi-dehradun-expressway-corridor-set-to-reduce-human-wildlife-conflicts"
+      }
+    ],
+    "note": "Two sources read: Construction World and NBMCW (both report the NHAI/WII study); the 340 m tunnel is also in the Tribune and Wikipedia. Sources disagree on the 'elevated' length (12, 14 or 16 km) and on the stretch length (18 or 20 km), so the story says 'close to twenty' and 'nearly eleven' (the underpass figure). 'Asia's longest' left out because outlets word it differently. Stretch ends are OpenStreetMap points for Ganeshpur and Asarori, about 16 km apart in a straight line. The tunnel is placed 'near the Mohand pass' only (temple point in OSM is at Mohand); the story does not claim an exact spot.",
+    "routeLine": [
+      [
+        77.86542,
+        30.13904
+      ],
+      [
+        77.88754,
+        30.16257
+      ],
+      [
+        77.89035,
+        30.16715
+      ],
+      [
+        77.89183,
+        30.16861
+      ],
+      [
+        77.90225,
+        30.17729
+      ],
+      [
+        77.90494,
+        30.17807
+      ],
+      [
+        77.90949,
+        30.18118
+      ],
+      [
+        77.91037,
+        30.18295
+      ],
+      [
+        77.91009,
+        30.18631
+      ],
+      [
+        77.91223,
+        30.18877
+      ],
+      [
+        77.91242,
+        30.19041
+      ],
+      [
+        77.91408,
+        30.19154
+      ],
+      [
+        77.91226,
+        30.19413
+      ],
+      [
+        77.91306,
+        30.19553
+      ],
+      [
+        77.91269,
+        30.19685
+      ],
+      [
+        77.91331,
+        30.19838
+      ],
+      [
+        77.9143,
+        30.19888
+      ],
+      [
+        77.91509,
+        30.20091
+      ],
+      [
+        77.9175,
+        30.20307
+      ],
+      [
+        77.91831,
+        30.20308
+      ],
+      [
+        77.9197,
+        30.20475
+      ],
+      [
+        77.91883,
+        30.20588
+      ],
+      [
+        77.91943,
+        30.21131
+      ],
+      [
+        77.92199,
+        30.21116
+      ],
+      [
+        77.92358,
+        30.21256
+      ],
+      [
+        77.9255,
+        30.21311
+      ],
+      [
+        77.92763,
+        30.2124
+      ],
+      [
+        77.92926,
+        30.21246
+      ],
+      [
+        77.9325,
+        30.21445
+      ],
+      [
+        77.93382,
+        30.21475
+      ],
+      [
+        77.93513,
+        30.21888
+      ],
+      [
+        77.93789,
+        30.2199
+      ],
+      [
+        77.93959,
+        30.22188
+      ],
+      [
+        77.93892,
+        30.2242
+      ],
+      [
+        77.94081,
+        30.22572
+      ],
+      [
+        77.94148,
+        30.22746
+      ],
+      [
+        77.94423,
+        30.22816
+      ],
+      [
+        77.9454,
+        30.22913
+      ],
+      [
+        77.94646,
+        30.23038
+      ],
+      [
+        77.94758,
+        30.23476
+      ],
+      [
+        77.94953,
+        30.23535
+      ],
+      [
+        77.951,
+        30.23687
+      ],
+      [
+        77.95201,
+        30.23687
+      ],
+      [
+        77.95338,
+        30.23837
+      ],
+      [
+        77.95451,
+        30.23845
+      ],
+      [
+        77.95434,
+        30.2398
+      ],
+      [
+        77.95488,
+        30.24038
+      ],
+      [
+        77.95681,
+        30.23954
+      ],
+      [
+        77.95826,
+        30.23941
+      ],
+      [
+        77.95865,
+        30.23976
+      ],
+      [
+        77.96356,
+        30.23851
+      ],
+      [
+        77.96595,
+        30.23866
+      ],
+      [
+        77.96759,
+        30.23952
+      ],
+      [
+        77.97457,
+        30.24601
+      ]
+    ],
+    "interestingness": 7.6
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "highway",
+      "rajaji",
+      "haridwar",
+      "doiwala",
+      "elephant-corridor",
+      "flyover"
+    ],
+    "location": {
+      "lng": 78.18989,
+      "lat": 30.08293
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Rough middle between Motichur (OpenStreetMap, 29.981, 78.177) and Doiwala (OpenStreetMap, 30.176, 78.125)",
+    "confidence": 0.75,
+    "sourceName": "Journal of Threatened Taxa",
+    "sourceUrl": "https://threatenedtaxa.org/index.php/JoTT/article/download/9621/10283?inline=1",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "This highway has flyovers where elephants cross underneath",
+        "shortDescription": "Between Motichur and Doiwala the highway runs through Rajaji National Park. At Motichur and Teen Pani the traffic goes over flyovers and the space below is left for animals.",
+        "longDescription": "Between Motichur and Doiwala, the highway from Haridwar to Dehradun passes through the forests of Rajaji National Park. Highways and railway lines between the two cities block wildlife movement. So at Motichur, in the Chilla-Motichur elephant corridor, and at Teen Pani, in the Kansrao-Barkot corridor, the traffic runs over flyovers and the ground below is left open for animals. Wildlife scientists have studied how elephants use these underpasses.",
+        "narrationHint": "Light and curious; keep the two place names clear."
+      },
+      "hi": {
+        "title": "इस हाईवे पर ऐसे फ़्लाईओवर हैं जिनके नीचे से हाथी निकलते हैं",
+        "shortDescription": "मोतीचूर और डोईवाला के बीच हाईवे राजाजी नेशनल पार्क से गुज़रता है। मोतीचूर और तीन पानी में गाड़ियाँ फ़्लाईओवर पर चलती हैं और नीचे की जगह जानवरों के लिए खुली रहती है।",
+        "longDescription": "मोतीचूर और डोईवाला के बीच हरिद्वार-देहरादून हाईवे राजाजी नेशनल पार्क के जंगलों से गुज़रता है। दोनों शहरों के बीच हाईवे और रेल लाइन जंगली जानवरों की आवाजाही रोकती हैं। इसलिए मोतीचूर में, चिल्ला-मोतीचूर हाथी गलियारे में, और तीन पानी में, कांसरो-बरकोट गलियारे में, गाड़ियाँ फ़्लाईओवर पर चलती हैं और नीचे की ज़मीन जानवरों के लिए खुली छोड़ी गई है। वन्यजीव वैज्ञानिकों ने यह भी जाँचा है कि हाथी इन अंडरपास का कैसे इस्तेमाल करते हैं।",
+        "narrationHint": "हल्के और जिज्ञासु ढंग से; दोनों जगहों के नाम साफ़ बोलें।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "Highways and railways connecting Haridwar and Dehradun block wildlife movement between protected areas; underpasses on the highway include Chilla-Motichur, Teenpani and Laltappar; camera traps ran April to November 2022 (Journal of Threatened Taxa, 2025).",
+        "sourceUrl": "https://threatenedtaxa.org/index.php/JoTT/article/download/9621/10283?inline=1"
+      },
+      {
+        "fact": "Motichur and Teen Pani underpasses lie along the NH-72 corridor, in the Chilla-Motichur and Kansrao-Barkot corridors respectively; they carry vehicle traffic on flyovers and leave space below for animals; described as newly commissioned in a 2022 WII and Uttarakhand Forest Department report (Scroll).",
+        "sourceUrl": "https://scroll.in/article/1092982/scroll_in"
+      }
+    ],
+    "note": "Two sources read: Journal of Threatened Taxa (2025) and Scroll. Left out because only one source gives them: underpass lengths (the journal says about 900 m for Chilla-Motichur and about 500 m for Teenpani) and the year built (the journal says 2021; Scroll says only 'newly commissioned' in a 2022 report). Also left out: an older 2008 report of an overpass at Motichur and a Wire report that a Motichur structure stopped in 2016; these conflict, so the story names no length, date or count. Highway number left out (Scroll says NH-72, which has likely been renumbered; not confirmed). Teen Pani coordinates not found, so the stretch ends are Motichur and Doiwala and the location is approximate; some of the structures may lie between them but this is not checked on a map.",
+    "routeLine": [
+      [
+        78.18263,
+        29.98028
+      ],
+      [
+        78.18357,
+        29.98431
+      ],
+      [
+        78.18613,
+        29.98914
+      ],
+      [
+        78.1891,
+        29.99326
+      ],
+      [
+        78.18989,
+        29.99537
+      ],
+      [
+        78.19045,
+        29.99808
+      ],
+      [
+        78.19019,
+        30.00916
+      ],
+      [
+        78.19113,
+        30.01043
+      ],
+      [
+        78.19629,
+        30.01436
+      ],
+      [
+        78.20009,
+        30.01832
+      ],
+      [
+        78.21033,
+        30.03543
+      ],
+      [
+        78.21034,
+        30.04213
+      ],
+      [
+        78.21086,
+        30.04373
+      ],
+      [
+        78.21895,
+        30.05293
+      ],
+      [
+        78.21957,
+        30.05433
+      ],
+      [
+        78.21417,
+        30.05823
+      ],
+      [
+        78.20559,
+        30.07002
+      ],
+      [
+        78.19179,
+        30.08026
+      ],
+      [
+        78.16807,
+        30.11369
+      ],
+      [
+        78.16759,
+        30.115
+      ],
+      [
+        78.16632,
+        30.1318
+      ],
+      [
+        78.16431,
+        30.13379
+      ],
+      [
+        78.15796,
+        30.13492
+      ],
+      [
+        78.15587,
+        30.13608
+      ],
+      [
+        78.14988,
+        30.14848
+      ],
+      [
+        78.14483,
+        30.15553
+      ],
+      [
+        78.14437,
+        30.1575
+      ],
+      [
+        78.14538,
+        30.16488
+      ],
+      [
+        78.14667,
+        30.16896
+      ],
+      [
+        78.14646,
+        30.17062
+      ],
+      [
+        78.14488,
+        30.17414
+      ],
+      [
+        78.14481,
+        30.17789
+      ],
+      [
+        78.14023,
+        30.1848
+      ],
+      [
+        78.13562,
+        30.18823
+      ]
+    ],
+    "interestingness": 7.6
+  },
+  {
+    "category": "infrastructure",
+    "tags": [
+      "road",
+      "highway",
+      "mussoorie",
+      "rajpur",
+      "bridle-path",
+      "history"
+    ],
+    "location": {
+      "lng": 78.07539,
+      "lat": 30.42098
+    },
+    "coordinateQuality": "approximate",
+    "coordinateSource": "Midpoint of the straight line between Rajpur (OpenStreetMap 30.382, 78.089) and Mussoorie Library (OpenStreetMap 30.460, 78.064)",
+    "confidence": 0.85,
+    "sourceName": "Wikipedia",
+    "sourceUrl": "https://en.wikipedia.org/wiki/Kipling_Trail",
+    "familyFriendly": true,
+    "storyType": "verified_fact",
+    "translations": {
+      "en": {
+        "title": "Mussoorie's old way up was a steep Rajpur path",
+        "shortDescription": "Before cart roads and motor roads, people reached Mussoorie by a steep path from Rajpur through Jharipani. Mules and other traditional transport paid a toll on the way.",
+        "longDescription": "Between Rajpur and the Mussoorie Library, the way up the hill was once a steep path, often called the Bridle Path. It was the only route to Mussoorie before cart roads, tongas and motor roads. It climbed through Jharipani, the halfway point, at about forty degrees in places. Mules and other traditional transport paid a toll at an old barrier. The original Doon to Mussoorie road also went through Barlowganj and Jharipani.",
+        "narrationHint": "Slow and storytelling, like a grandfather's tale."
+      },
+      "hi": {
+        "title": "मसूरी का रास्ता राजपुर से एक खड़ी पगडंडी के रूप में शुरू हुआ",
+        "shortDescription": "बैलगाड़ी वाली सड़कों और मोटर सड़कों से पहले लोग राजपुर से झड़ीपानी होकर खड़ी पगडंडी से मसूरी पहुँचते थे। रास्ते में खच्चर और दूसरे पारंपरिक साधनों से टोल लिया जाता था।",
+        "longDescription": "राजपुर और मसूरी लाइब्रेरी के बीच पहाड़ पर चढ़ने का रास्ता कभी एक खड़ी पगडंडी था, जिसे अक्सर ब्रिडल पाथ कहते हैं। बैलगाड़ी वाली सड़कें, तांगे और मोटर सड़कें आने से पहले मसूरी जाने का यही अकेला रास्ता था। यह झड़ीपानी से होकर गुज़रता था, जो बीच का पड़ाव है, और कई जगह इसकी चढ़ाई करीब 40 डिग्री की थी। खच्चर और दूसरे पारंपरिक साधनों को एक पुराने नाके पर टोल देना पड़ता था। देहरादून से मसूरी की पहली सड़क भी बारलोगंज और झड़ीपानी से होकर ही जाती थी।",
+        "narrationHint": "धीमे, किस्से सुनाने के अंदाज़ में।"
+      }
+    },
+    "facts": [
+      {
+        "fact": "The trail runs from Rajpur to the Mussoorie Library via Jharipani (the halfway point); it was the only route to Mussoorie before cart roads, tongas and automobile roads; it has steep inclines of about forty degrees in places.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Kipling_Trail"
+      },
+      {
+        "fact": "The seven-mile Bridle Path between Rajpur and Mussoorie climbs at about forty degrees; Jharipani is on it; mules and other traditional transport paid tolls at the Old Toll Barrier.",
+        "sourceUrl": "https://pioneeredge.in/walking-the-jharipani-kipling-trail/"
+      },
+      {
+        "fact": "The original Doon-Mussoorie road ran via Barlowganj and Jharipani.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/uttarakhand/mussoorie-nearing-200-landmarks-intact-170488"
+      },
+      {
+        "fact": "Travellers to Mussoorie went on foot, by pony and by dandi; a British-era toll booth stood on the road toward Rajpur; Halfway House stood near Jharipani.",
+        "sourceUrl": "https://www.tribuneindia.com/news/archive/community/the-journey-of-mussoorie-from-ponies-to-audis-176122"
+      }
+    ],
+    "note": "Two or more sources read: Wikipedia (Kipling Trail), Pioneer Edge, and two Tribune articles. Length left out because sources differ (5.5 miles or 9 km on Wikipedia, seven miles on Pioneer Edge). Also left out: the claim that Kipling walked it (Wikipedia says no firm evidence), toll rates (one article), and the date of the first motor road (not confirmed). 'Original Doon-Mussoorie road' via Barlowganj and Jharipani is the Tribune's wording; this old road is not the same as today's main Mussoorie road via Bhatta Falls, and the story does not say that it is. Told as a stretch, with the ends as OpenStreetMap points for Rajpur and Mussoorie Library; the path itself is only roughly the line between them.",
+    "routeLine": [
+      [
+        78.07646,
+        30.37909
+      ],
+      [
+        78.07472,
+        30.38255
+      ],
+      [
+        78.07413,
+        30.38658
+      ],
+      [
+        78.07473,
+        30.38958
+      ],
+      [
+        78.07249,
+        30.3906
+      ],
+      [
+        78.07312,
+        30.39411
+      ],
+      [
+        78.07783,
+        30.39736
+      ],
+      [
+        78.0792,
+        30.39963
+      ],
+      [
+        78.07828,
+        30.40157
+      ],
+      [
+        78.07861,
+        30.40223
+      ],
+      [
+        78.07915,
+        30.40267
+      ],
+      [
+        78.08084,
+        30.40262
+      ],
+      [
+        78.08148,
+        30.40443
+      ],
+      [
+        78.08426,
+        30.40615
+      ],
+      [
+        78.08654,
+        30.40596
+      ],
+      [
+        78.08665,
+        30.40664
+      ],
+      [
+        78.08566,
+        30.40702
+      ],
+      [
+        78.0859,
+        30.40728
+      ],
+      [
+        78.08825,
+        30.40695
+      ],
+      [
+        78.08635,
+        30.40783
+      ],
+      [
+        78.08763,
+        30.40864
+      ],
+      [
+        78.08738,
+        30.40948
+      ],
+      [
+        78.088,
+        30.40919
+      ],
+      [
+        78.08782,
+        30.41005
+      ],
+      [
+        78.08625,
+        30.41082
+      ],
+      [
+        78.08567,
+        30.4106
+      ],
+      [
+        78.08518,
+        30.41143
+      ],
+      [
+        78.08221,
+        30.41297
+      ],
+      [
+        78.08146,
+        30.41224
+      ],
+      [
+        78.07936,
+        30.41268
+      ],
+      [
+        78.07889,
+        30.41211
+      ],
+      [
+        78.07889,
+        30.41398
+      ],
+      [
+        78.07834,
+        30.41503
+      ],
+      [
+        78.07692,
+        30.41506
+      ],
+      [
+        78.07647,
+        30.41581
+      ],
+      [
+        78.07798,
+        30.4184
+      ],
+      [
+        78.0764,
+        30.41786
+      ],
+      [
+        78.07579,
+        30.41826
+      ],
+      [
+        78.07463,
+        30.41812
+      ],
+      [
+        78.07669,
+        30.41819
+      ],
+      [
+        78.07817,
+        30.42037
+      ],
+      [
+        78.07853,
+        30.41946
+      ],
+      [
+        78.07877,
+        30.42029
+      ],
+      [
+        78.07907,
+        30.41957
+      ],
+      [
+        78.07916,
+        30.42112
+      ],
+      [
+        78.07961,
+        30.42039
+      ],
+      [
+        78.0793,
+        30.41878
+      ],
+      [
+        78.07987,
+        30.41839
+      ],
+      [
+        78.07961,
+        30.41701
+      ],
+      [
+        78.07993,
+        30.41884
+      ],
+      [
+        78.081,
+        30.42029
+      ],
+      [
+        78.08005,
+        30.42098
+      ],
+      [
+        78.08029,
+        30.42286
+      ],
+      [
+        78.07963,
+        30.42295
+      ],
+      [
+        78.07777,
+        30.42166
+      ],
+      [
+        78.07677,
+        30.42201
+      ],
+      [
+        78.07605,
+        30.42062
+      ],
+      [
+        78.07475,
+        30.42133
+      ],
+      [
+        78.07407,
+        30.42107
+      ],
+      [
+        78.07258,
+        30.41951
+      ],
+      [
+        78.07016,
+        30.42086
+      ],
+      [
+        78.07218,
+        30.42269
+      ],
+      [
+        78.07354,
+        30.4249
+      ],
+      [
+        78.07494,
+        30.42543
+      ],
+      [
+        78.0756,
+        30.42699
+      ],
+      [
+        78.07533,
+        30.42838
+      ],
+      [
+        78.07651,
+        30.42819
+      ],
+      [
+        78.07824,
+        30.42879
+      ],
+      [
+        78.07941,
+        30.42793
+      ],
+      [
+        78.08034,
+        30.42828
+      ],
+      [
+        78.08104,
+        30.42944
+      ],
+      [
+        78.07897,
+        30.43034
+      ],
+      [
+        78.07983,
+        30.43167
+      ],
+      [
+        78.07802,
+        30.43111
+      ],
+      [
+        78.07738,
+        30.43137
+      ],
+      [
+        78.07829,
+        30.43203
+      ],
+      [
+        78.07876,
+        30.43372
+      ],
+      [
+        78.08073,
+        30.43413
+      ],
+      [
+        78.08053,
+        30.435
+      ],
+      [
+        78.0816,
+        30.43587
+      ],
+      [
+        78.07838,
+        30.43589
+      ],
+      [
+        78.07657,
+        30.43639
+      ],
+      [
+        78.0792,
+        30.43629
+      ],
+      [
+        78.08132,
+        30.43688
+      ],
+      [
+        78.0802,
+        30.43705
+      ],
+      [
+        78.08003,
+        30.43863
+      ],
+      [
+        78.0816,
+        30.43887
+      ],
+      [
+        78.08191,
+        30.44026
+      ],
+      [
+        78.0825,
+        30.44049
+      ],
+      [
+        78.08214,
+        30.44155
+      ],
+      [
+        78.08323,
+        30.44206
+      ],
+      [
+        78.08225,
+        30.44256
+      ],
+      [
+        78.08024,
+        30.4416
+      ],
+      [
+        78.0794,
+        30.44201
+      ],
+      [
+        78.07947,
+        30.4432
+      ],
+      [
+        78.07896,
+        30.44372
+      ],
+      [
+        78.07988,
+        30.4454
+      ],
+      [
+        78.07879,
+        30.44742
+      ],
+      [
+        78.07948,
+        30.44708
+      ],
+      [
+        78.08024,
+        30.45034
+      ],
+      [
+        78.08099,
+        30.45019
+      ],
+      [
+        78.08174,
+        30.45076
+      ],
+      [
+        78.08239,
+        30.45002
+      ],
+      [
+        78.08174,
+        30.45116
+      ],
+      [
+        78.08096,
+        30.45062
+      ],
+      [
+        78.07993,
+        30.45148
+      ],
+      [
+        78.07842,
+        30.45121
+      ],
+      [
+        78.0785,
+        30.45235
+      ],
+      [
+        78.07793,
+        30.45314
+      ],
+      [
+        78.07893,
+        30.45219
+      ],
+      [
+        78.07802,
+        30.45338
+      ],
+      [
+        78.07663,
+        30.45355
+      ],
+      [
+        78.07603,
+        30.45453
+      ],
+      [
+        78.07473,
+        30.45473
+      ],
+      [
+        78.07231,
+        30.45657
+      ],
+      [
+        78.07169,
+        30.45795
+      ],
+      [
+        78.07,
+        30.45845
+      ],
+      [
+        78.06907,
+        30.45773
+      ],
+      [
+        78.06771,
+        30.45836
+      ],
+      [
+        78.0666,
+        30.45997
+      ],
+      [
+        78.06443,
+        30.45987
+      ]
+    ],
+    "interestingness": 7.6
+  }
+]

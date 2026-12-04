@@ -59,7 +59,7 @@ installGlobalErrorHandler();
 
 // Changes sent through Expo Update keep the same version and build number, so
 // this counter is the only way to see on the phone that an update arrived.
-const UPDATE_NUMBER = 7;
+const UPDATE_NUMBER = 10;
 
 const VERSION = `${appConfig.expo.version} (build ${appConfig.expo.android.versionCode}, update ${UPDATE_NUMBER})`;
 

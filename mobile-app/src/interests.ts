@@ -94,6 +94,18 @@ export function isDetour(story: Story): boolean {
   return Array.isArray(story.tags) && story.tags.includes(DETOUR_TAG);
 }
 
+/**
+ * Editors give this tag to the story of a town that lies well off a road that
+ * bypasses it (an expressway, for example), up to about 15 km to the side.
+ * Its story is told from much further away than an area story, so the text
+ * must name the town. Any story can carry it.
+ */
+export const NEARBY_TOWN_TAG = 'nearby-town';
+
+export function isNearbyTown(story: Story): boolean {
+  return Array.isArray(story.tags) && story.tags.includes(NEARBY_TOWN_TAG);
+}
+
 // ---- Vegetarian or not ----------------------------------------------------
 
 /** What the listener eats. */
