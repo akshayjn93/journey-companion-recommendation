@@ -38,8 +38,9 @@ Live API for the app:
 ### Live content on 2026-12-05
 - **467 active stories**, all `verified` and all with Hindi.
 - Road stories (with a line): 31
-- `area`: 137, `detour`: 5, `nearby-town`: 14, `must-hear`: 30
+- `area`: 137, `detour`: 5, `nearby-town`: 43 (14 Ganga Expressway stories + 29 older whole-town stories tagged on 2026-12-05), `must-hear`: 30
 - Food: 79 (60 `veg`, 19 `non-veg`)
+- The 29 older stories were whole-town (`area`) stories 5 to 15 km from an expressway or highway line: Amroha 7, Rewari 5, Kannauj 3, Mathura 2, and others. 36 spot stories in towns off the road (Mathura, Vrindavan, Tijara, Abhaneri and more) were left untagged on purpose. The list is in `nearby-town-candidates.md`.
 
 (An earlier estimate of "about 427" in chat was wrong. These numbers come from the database.)
 
