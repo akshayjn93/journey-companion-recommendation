@@ -27,7 +27,7 @@ The main product idea has not changed: "Navigation tells you where to go. Journe
 | App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
 | Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
 | Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
-| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **14** (update 15 is built, not yet published). |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **15** (update 16 is built, not yet published). |
 
 Live API for the app:
 `GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
@@ -77,7 +77,7 @@ Other rules:
 - **Destination ("Heading somewhere?")**: the person picks a place from `places.ts` (A to Z). Stories inside that place's radius play first, starting 20 km out, with at least 60 seconds between them. Places list has 39 entries (Shimla and Solan added in update 11). A place's radius is set per place in `places.ts`.
 - **Voice**: `keepVoiceWarm` plays a silent utterance every 2.5 minutes so the voice does not go cold (it took about 10 seconds to start after long silence). The English rate is 0.85. Whether the keep-warm fix works on the phone is **not confirmed**.
 - **Vegetarian setting**: when on, non-veg food stories are skipped.
-- **Review of every story (developer menu, update 15, built 2026-12-07):** Settings, then Developer menu, then "Review all stories". It lists every active story (532 on that day, all with Hindi), in English or Hindi, with search and filters (All, Not reviewed, Food, Good, Needs a change, Remove). Tap a story to read it in full, see its tags, pin, source and id, mark it Good, Change or Remove, and add a note. Marks are saved on the phone (`journey-companion:review-marks`). "Share my review" sends a tab-separated text (verdict, id, category, title, note) that can be pasted back to match stories by id. Server: `GET /v1/content/all?lang=en|hi` returns every active, verified story (no radius, no confidence floor, copies collapsed by title). Files: `src/review.ts` (logic), `src/reviewStore.ts` (download and saving), `src/screens/Review.tsx`. Needs the branch merged to `main` first.
+- **Review of every story (developer menu, update 15, built 2026-12-07):** Settings, then Developer menu, then "Review all stories". It lists every active story (532 on that day, all with Hindi), in English or Hindi, with search and filters (All, Not reviewed, Food, Good, Needs a change, Remove). Tap a story to read it in full, see its tags, pin, source and id, open the pin on the map (update 16: "Show the pin on the map", to check where a pin really is), mark it Good, Change or Remove, and add a note. Marks are saved on the phone (`journey-companion:review-marks`). "Share my review" sends a tab-separated text (verdict, id, category, title, note) that can be pasted back to match stories by id. Server: `GET /v1/content/all?lang=en|hi` returns every active, verified story (no radius, no confidence floor, copies collapsed by title). Files: `src/review.ts` (logic), `src/reviewStore.ts` (download and saving), `src/screens/Review.tsx`. Needs the branch merged to `main` first.
 - **Play log** (`playLog.ts`, `locationTask.ts`): from update 13 each story event also records the voice used (`voice`, `voiceNeedsInternet`) and whether the last story download reached the server (`lastDownloadOk`, `lastDownloadMinutesAgo`; a clue to whether the phone had internet, with no extra package). It records `drive_started`, `drive_stopped`, a `position` event every 2 minutes (with heading and what was tellable), and `startDelaySeconds`. Maximum 1500 entries. Use it to check a drive. Two drives (2026-11-29 and 2026-12-01) shaped most of these rules.
 
 ## 5. Story data and how stories get in
@@ -308,3 +308,6 @@ Content and other open items:
 - The branch is ahead of `main` only by content files, app code and docs. The server code (road lines, nearby API) is already merged and deployed. Merge the branch when convenient to keep `main` current.
 - Rotate the database password.
 - A human read of the stories, and exact coordinates for many places.
+
+
+(Update 16 also raised the bottom padding of every screen to 120 so the three-button Android navigation bar does not cover the last buttons. Note: "Take me there" is only on the story card in "Stories around you", not on the review card.)
