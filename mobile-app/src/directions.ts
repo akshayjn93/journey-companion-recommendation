@@ -1,15 +1,17 @@
 import type { Story } from './types';
 
 /**
- * "Take me there": a link that opens driving directions to a story's place in
- * the maps app. It is offered only when the story's pin is exact, so nobody is
- * sent to the wrong lane. This file has no phone-specific code, so it is easy
- * to test.
+ * "Take me there": a link that opens driving directions to a food story's place
+ * in the maps app. It is offered only for food stories whose pin is exact, so
+ * nobody is sent to the wrong lane. This file has no phone-specific code, so it
+ * is easy to test.
  */
 
-/** True when the story has an exact pin and a place to go to. */
+/** True when the story is a food story with an exact pin and a place to go to. */
 export function canTakeMeThere(story: Story | null | undefined): boolean {
   if (!story || story.coordinateQuality !== 'exact') return false;
+  // Food stories only: a place to eat is a place a passenger may want to go to.
+  if (story.category !== 'food') return false;
   // A road story is about a whole road, so it has no one place to drive to.
   if (story.routeLine && story.routeLine.length) return false;
   const point = story.point;
