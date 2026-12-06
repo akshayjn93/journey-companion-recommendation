@@ -1,0 +1,104 @@
+[
+ {
+  "category": "food",
+  "tags": [
+   "dehradun",
+   "veg",
+   "bakery"
+  ],
+  "location": {
+   "lng": 78.0417269,
+   "lat": 30.3230758
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Ghosi Gali, the lane where the shop stands",
+  "confidence": 0.85,
+  "sourceName": "Outlook Traveller",
+  "sourceUrl": "https://www.outlooktraveller.com/experiences/food-and-drink/3-of-the-oldest-bakeries-in-dehradun",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Sunrise Bakers, a narrow-lane biscuit shop in Paltan Bazaar",
+    "shortDescription": "Sunrise Bakers in Ghosi Gali, Paltan Bazaar, is said to have opened in 1956. It was started by Harnam Singh Jolly.",
+    "longDescription": "Tucked into Ghosi Gali, a narrow lane of Paltan Bazaar in Dehradun, is Sunrise Bakers. It was started by Harnam Singh Jolly and is said to have opened in 1956. Its butter pista biscuits are described as the top seller. Rusks are a favourite too, plain or with fennel. Buy a bag to have with tea on the road.",
+    "narrationHint": "Calm, warm tone, like a local pointing out a favourite old shop."
+   },
+   "hi": {
+    "title": "पलटन बाज़ार की तंग गली में सनराइज़ बेकर्स",
+    "shortDescription": "पलटन बाज़ार की घोसी गली में सनराइज़ बेकर्स है। कहा जाता है कि यह दुकान 1956 में खुली थी।",
+    "longDescription": "देहरादून के पलटन बाज़ार की तंग घोसी गली में सनराइज़ बेकर्स है। इसे हरनाम सिंह जॉली ने शुरू किया था। कहा जाता है कि दुकान 1956 में खुली। यहाँ के बटर पिस्ता बिस्कुट सबसे ज़्यादा बिकने वाली चीज़ बताए जाते हैं। सादे और सौंफ वाले रस्क भी लोगों को पसंद हैं। चाय के साथ खाने के लिए एक पैकेट ले लीजिए।"
+   }
+  },
+  "note": "Sources: Outlook Traveller (page updated 28 June 2023) and The Nod magazine guide (10 Sep 2026). Both say 1956 and name Harnam Singh Jolly; a Tribune piece reportedly says around 1954, so the year is hedged. Exact shop point not in OpenStreetMap, so the Ghosi Gali lane point is used.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "dehradun",
+   "veg",
+   "breakfast"
+  ],
+  "location": {
+   "lng": 78.0335288,
+   "lat": 30.3185181
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Hanuman Chowk, where the shop stands",
+  "confidence": 0.79,
+  "sourceName": "district.in",
+  "sourceUrl": "https://www.district.in/blog/iconic-street-food-spots-dehradun",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Chetan Puri Wala, a Paltan Bazaar breakfast stop",
+    "shortDescription": "A breakfast shop at Hanuman Chowk in Paltan Bazaar, known for kachori and puri served on a leaf plate with several sabzis.",
+    "longDescription": "Near Hanuman Chowk in Paltan Bazaar, Dehradun, Chetan Puri Wala is said to be a breakfast favourite of locals. Food writers describe a plate of kachori or puri served on a leaf plate. It comes with dry potato, wet potato, chole and a sweet and sour pumpkin sabzi. Locals say the sabzi refills are free. Come hungry, and early.",
+    "narrationHint": "Say it warmly, like a tip from a local friend."
+   },
+   "hi": {
+    "title": "चेतन पूरी वाला, पलटन बाज़ार का नाश्ता",
+    "shortDescription": "पलटन बाज़ार के हनुमान चौक पर नाश्ते की दुकान। यहाँ पत्तल में कचौड़ी और पूरी कई सब्ज़ियों के साथ मिलती है।",
+    "longDescription": "देहरादून के पलटन बाज़ार में हनुमान चौक के पास चेतन पूरी वाला है। कहते हैं कि यह स्थानीय लोगों की पसंदीदा नाश्ते की दुकान है। खाने के लेखक बताते हैं कि यहाँ पत्तल में कचौड़ी या पूरी मिलती है। साथ में सूखे आलू, रसीले आलू, छोले और खट्टी मीठी कद्दू की सब्ज़ी होती है। लोग कहते हैं कि सब्ज़ी दोबारा मुफ़्त मिलती है। सुबह जल्दी और भूखे पेट आइए।"
+   }
+  },
+  "note": "relaxed source rule. Sources: district.in street food blog (dated Sep 16, 2026, lists the shop as running) and finelychopped.net (Apr 24, 2025); Dehra Talkies (Nov 5, 2020) used only for the free refill claim. Founding year left out: district.in says about 40 years, Dehra Talkies says 1984, and neither gives a firm source. Prices left out. Coordinate is Hanuman Chowk, not the shop door. Hindi uses a pattal as a leaf plate.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "dehradun",
+   "veg",
+   "sweets"
+  ],
+  "location": {
+   "lng": 78.0430935,
+   "lat": 30.325182
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Kumar Sweet Shop on Rajpur-Mussoorie Road near the Clock Tower",
+  "confidence": 0.78,
+  "sourceName": "district.in",
+  "sourceUrl": "https://www.district.in/blog/iconic-street-food-spots-dehradun",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Kumar Sweet Shop near the Clock Tower",
+    "shortDescription": "A sweet shop near the Clock Tower that locals link to desi ghee mithai, lauki laddoo and falooda kulfi.",
+    "longDescription": "Close to the Clock Tower in Dehradun, Kumar Sweet Shop is said to have sold sweets since the early 1950s. Food guides name its desi ghee sweets, kesar rasmalai and ghee samosas. A local guide also names the lauki laddoo and falooda kulfi. Ask what is fresh that day.",
+    "narrationHint": "Keep it light, like pointing out a sweet shop."
+   },
+   "hi": {
+    "title": "घंटाघर के पास कुमार स्वीट शॉप",
+    "shortDescription": "घंटाघर के पास की मिठाई की दुकान। लोग इसे देसी घी की मिठाई, लौकी के लड्डू और फालूदा कुल्फी के लिए जानते हैं।",
+    "longDescription": "देहरादून में घंटाघर के पास कुमार स्वीट शॉप है। कहते हैं कि यह दुकान 1950 के दशक की शुरुआत से मिठाई बेच रही है। खाने की गाइड में इसकी देसी घी की मिठाई, केसर रसमलाई और घी के समोसे का नाम आता है। एक स्थानीय गाइड लौकी के लड्डू और फालूदा कुल्फी का भी नाम लेती है। पूछ लीजिए कि आज क्या ताज़ा है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: district.in (dated Sep 16, 2026, shows shop running) and Dehra Talkies (Nov 5, 2020). They disagree on the year (1951 vs 1950), so the text says early 1950s. Founder name left out (one source only). Migration and founder claims left out. Kumar has several outlets; this is the Clock Tower one. Lauki laddoo and falooda kulfi come from Dehra Talkies only; Hindustan Times 2019 (blocked, 403) also reportedly names lauki laddoo.",
+  "interestingness": 7.5
+ }
+]

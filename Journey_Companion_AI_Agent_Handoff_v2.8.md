@@ -72,6 +72,7 @@ The app checks two distances for each story: how far **ahead** of the car it is,
 
 Other rules:
 - **Road stories** play either direction, only as filler (a normal story always goes first), and only after **12 quiet minutes**. They are ignored at walking pace and when a destination is set.
+- **Gap between stories** is the listener's setting: Quiet 8, Normal 5, Talkative 3 minutes (`settings.ts`; Normal is the default). Close stories at walking pace use 2 minutes at most; destination stories 60 seconds. Idea not built: halve the gap when 8 or more stories are in reach (a Delhi ride on 2026-12-06 showed 7 to 18 stories in reach but one story per 8.6 minutes; the user wants to re-test and check which setting was on).
 - **Played stories** are remembered, so a story does not repeat on the same device. Bringing played stories back after 14 days is **not built yet**.
 - **Destination ("Heading somewhere?")**: the person picks a place from `places.ts` (A to Z). Stories inside that place's radius play first, starting 20 km out, with at least 60 seconds between them. Places list has 37 entries. A place's radius is set per place in `places.ts`.
 - **Voice**: `keepVoiceWarm` plays a silent utterance every 2.5 minutes so the voice does not go cold (it took about 10 seconds to start after long silence). The English rate is 0.85. Whether the keep-warm fix works on the phone is **not confirmed**.
@@ -134,6 +135,7 @@ DATABASE_URL='<the live connection string>' node --import tsx scripts/import-con
 | `delhi-mussoorie-content-v1.json` | 30 | Delhi to Mussoorie, Dehradun |
 | `delhi-lucknow-ayodhya-content-v1.json` | 61 | Muzaffarnagar and Delhi to Lucknow, Lucknow to Ayodhya, 5 road stories (Agra–Lucknow Expressway, old Delhi to Lucknow road) |
 | `delhi-ganga-expressway-content-v1.json` | 40 | Ganga Expressway, 5 road stories |
+| `dehradun-food-v1.json` | 3 | Dehradun food under a relaxed source rule (live 2026-12-06): two readable sources, which may be local food blogs, local news or city guides; one dated within 18 months; every claim hedged; confidence 0.78 to 0.85 |
 | `delhi-ambala-rail-stories-v1.json` | 13 | First train-passenger batch, Delhi to Ambala railway (live 2026-12-05) |
 
 Some of these overlap or were later replaced. The database total (467) is the truth, not the sum of this table.
@@ -262,7 +264,7 @@ RoadTales is the closest product we know (iPhone, CarPlay, AI-written stories fr
 |---|---|
 | Work from location and heading, no route | **Built** (Explore mode) |
 | Show the source of each story | **Built** in "Stories around you" (source name and link). Not shown in drive mode, by design. |
-| Quiet / Normal / Talkative setting | Not built. The gap between stories is fixed in code. |
+| Quiet / Normal / Talkative setting | **Built** (Settings). The gap between stories is 8, 5 or 3 minutes; Normal is the default. |
 | Pause stories when the car is parked | Not built. There is a walking-pace behaviour and "Stories around you" for parked use, but no automatic pause. |
 | Wait for the navigation voice to finish, lower music | Not built. Needs a new native build (audio focus and ducking). |
 | "Something's wrong" report button on each story | Not built. Idea only. |
