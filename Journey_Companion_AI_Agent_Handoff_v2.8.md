@@ -27,7 +27,7 @@ The main product idea has not changed: "Navigation tells you where to go. Journe
 | App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
 | Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
 | Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
-| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **10**. |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **11**. |
 
 Live API for the app:
 `GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
@@ -74,7 +74,7 @@ Other rules:
 - **Road stories** play either direction, only as filler (a normal story always goes first), and only after **12 quiet minutes**. They are ignored at walking pace and when a destination is set.
 - **Gap between stories** is the listener's setting: Quiet 8, Normal 5, Talkative 3 minutes (`settings.ts`; Normal is the default). Close stories at walking pace use 2 minutes at most; destination stories 60 seconds. Idea not built: halve the gap when 8 or more stories are in reach (a Delhi ride on 2026-12-06 showed 7 to 18 stories in reach but one story per 8.6 minutes; the user wants to re-test and check which setting was on).
 - **Played stories** are remembered, so a story does not repeat on the same device. Bringing played stories back after 14 days is **not built yet**.
-- **Destination ("Heading somewhere?")**: the person picks a place from `places.ts` (A to Z). Stories inside that place's radius play first, starting 20 km out, with at least 60 seconds between them. Places list has 37 entries. A place's radius is set per place in `places.ts`.
+- **Destination ("Heading somewhere?")**: the person picks a place from `places.ts` (A to Z). Stories inside that place's radius play first, starting 20 km out, with at least 60 seconds between them. Places list has 39 entries (Shimla and Solan added in update 11). A place's radius is set per place in `places.ts`.
 - **Voice**: `keepVoiceWarm` plays a silent utterance every 2.5 minutes so the voice does not go cold (it took about 10 seconds to start after long silence). The English rate is 0.85. Whether the keep-warm fix works on the phone is **not confirmed**.
 - **Vegetarian setting**: when on, non-veg food stories are skipped.
 - **Play log** (`playLog.ts`, `locationTask.ts`): records `drive_started`, `drive_stopped`, a `position` event every 2 minutes (with heading and what was tellable), and `startDelaySeconds`. Maximum 1500 entries. Use it to check a drive. Two drives (2026-11-29 and 2026-12-01) shaped most of these rules.
@@ -135,6 +135,7 @@ DATABASE_URL='<the live connection string>' node --import tsx scripts/import-con
 | `delhi-mussoorie-content-v1.json` | 30 | Delhi to Mussoorie, Dehradun |
 | `delhi-lucknow-ayodhya-content-v1.json` | 61 | Muzaffarnagar and Delhi to Lucknow, Lucknow to Ayodhya, 5 road stories (Agra–Lucknow Expressway, old Delhi to Lucknow road) |
 | `delhi-ganga-expressway-content-v1.json` | 40 | Ganga Expressway, 5 road stories |
+| `chandigarh-shimla-v1.json` | 33 | Chandigarh to Shimla on NH5 (Kalka, Parwanoo, Solan, Shimla): 7 Chandigarh to Kalka, 8 Solan to Taradevi, 11 Shimla sights, 4 Shimla food (relaxed source rule), 3 road stories (NH5 line, 118 km). Live 2026-12-06. Not written: Parwanoo, Dharampur, Kaithlighat, Shoghi, Kufri, Mashobra (no two sources), Baljees (closed), Trishool Bakers (newest source over 18 months). Second road not checked |
 | `town-food-v2.json` | 8 | Mussoorie 3 (Landour Bakehouse, Chick Chocolate, Kalsang), Nainital 2 (Sakley's, Mamu's bal mithai), Mathura 2 (Oma Pehlwan kachori, Brijwasi Mithai Wala), Agra 1 (Bhagat Halwai). Relaxed source rule, live 2026-12-06. Skipped as weak: Shankar Mithai Wala, Govinda's thali. Not written: Mama Chicken and the Sadar Bazaar chaat lane in Agra (sources older than 18 months), Lovely Omelette Centre and The Tavern in Mussoorie (two sources but no map pin) |
 | `haridwar-food-v1.json` | 4 | Hoshiyar Puri, Mohan Ji Puri Wale, Mathura Walon Ki Pracheen Dukan, Prakash Lok (relaxed source rule, live 2026-12-06; the newest sources are tour-operator pages and a shop site). Not written: Pandit Sevaram Doodhwale, Kashyap Kachori, Pehlwan ki Kachori (no recent or second source), langar and ashram food (no readable source) |
 | `rishikesh-food-v1.json` | 3 | Chotiwala, Pappu Lassi, Geeta Bhawan (relaxed source rule, live 2026-12-06). Not written: Madras Cafe, Beatles Cafe, German bakeries, Pandit Ji Puri Bhandar (no recent or second source) |
