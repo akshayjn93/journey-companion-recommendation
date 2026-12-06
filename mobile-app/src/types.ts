@@ -19,6 +19,8 @@ export type Story = {
   language?: string;
   /** Explore mode: where the place really is. */
   point?: TriggerPoint | null;
+  /** How sure the pin is. Missing or null when not known (stories saved by an older version, or not checked yet). */
+  coordinateQuality?: 'exact' | 'approximate' | null;
   /**
    * Road stories only: points [lng, lat] along the road (or stretch) the story
    * is about. The story is told whenever the traveller is on this line.

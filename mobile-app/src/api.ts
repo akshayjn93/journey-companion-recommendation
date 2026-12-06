@@ -135,6 +135,10 @@ export async function fetchNearbyStories(
         sourceUrl: item.sourceUrl ?? undefined,
         triggerPoint: null,
         point: { lng: item.point.lng, lat: item.point.lat },
+        coordinateQuality:
+          item.coordinateQuality === 'exact' || item.coordinateQuality === 'approximate'
+            ? item.coordinateQuality
+            : null,
         routeLine: cleanLine(item.routeLine),
         approxKm: null,
       }));
