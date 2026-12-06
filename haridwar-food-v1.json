@@ -1,0 +1,140 @@
+[
+ {
+  "category": "food",
+  "tags": [
+   "haridwar",
+   "veg",
+   "puri",
+   "kachori"
+  ],
+  "location": {
+   "lng": 78.1680733,
+   "lat": 29.9545288
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Hoshiyar Puri, Old NH58, Har Ki Pauri",
+  "confidence": 0.76,
+  "sourceName": "Triveni Cabs Haridwar food guide",
+  "sourceUrl": "https://www.trivenicabs.in/haridwar-food-tour",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Hoshiyar Puri, a breakfast stop near Har Ki Pauri",
+    "shortDescription": "Hoshiyar Puri is a vegetarian eatery near Har Ki Pauri that food guides list for kachori, puri and parathas.",
+    "longDescription": "Hoshiyar Puri is a vegetarian eatery on the old highway near Har Ki Pauri in Haridwar. Food guides list it for hot kachori with sabzi, aloo puri and jalebi. Some also mention its stuffed parathas, served with butter and curd. One travel guide says it has run since the 1930s, but this is not confirmed. It is an easy stop for a filling breakfast near the ghat.",
+    "narrationHint": "Warm, relaxed tone, like a local suggesting breakfast."
+   },
+   "hi": {
+    "title": "हर की पौड़ी के पास होशियार पुरी का नाश्ता",
+    "shortDescription": "होशियार पुरी हर की पौड़ी के पास शाकाहारी भोजनालय है। खाने के गाइड इसे कचौड़ी, पूरी और पराठों के लिए बताते हैं।",
+    "longDescription": "होशियार पुरी हरिद्वार में हर की पौड़ी के पास पुराने हाईवे पर एक शाकाहारी भोजनालय है। खाने के गाइड इसे सब्ज़ी के साथ गरम कचौड़ी, आलू पूरी और जलेबी के लिए बताते हैं। कुछ गाइड इसके भरवां पराठों का भी ज़िक्र करते हैं, जो मक्खन और दही के साथ मिलते हैं। एक गाइड के अनुसार यह 1930 के दशक से चल रहा है, पर इसकी पुष्टि नहीं है। घाट के पास भरपेट नाश्ते के लिए यह आसान ठिकाना है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: Triveni Cabs food guide (page says last updated 26 Nov 2026, newest) and TravelTriangle street food guide (updated 13 Dec 2024); also seen: Slurrp 2023 and Veena World 2020 list it as Hoshiarpuri Dhaba on Upper Road. Triveni's 1930s claim is single-source, so the text hedges it. Name and exact spot vary between guides. Both sources are travel guides, not newspapers.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "haridwar",
+   "veg",
+   "puri"
+  ],
+  "location": {
+   "lng": 78.1709,
+   "lat": 29.9566
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Har Ki Pauri; shop is said to be next to the ghat",
+  "confidence": 0.78,
+  "sourceName": "India Today Hindi",
+  "sourceUrl": "https://www.indiatodayhindi.com/magazine/special/story/20181219-uttarakhand-haridwar-zayke-ka-jahan-chandrakala-malai-ke-samoose-591800-2018-12-13",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Mohan Ji Puri Wale, aloo puri at the ghat",
+    "shortDescription": "A small puri shop beside Har Ki Pauri, Haridwar. Pilgrims often eat here after a dip in the Ganga.",
+    "longDescription": "Near Har Ki Pauri in Haridwar is Mohan Ji Puri Wale. Food writers say it began at the ghat and has sold puris for decades. It is known for hot puri with aloo sabzi. Locals also eat kachori and halwa here. Many pilgrims stop after a bath in the Ganga. Check opening hours first.",
+    "narrationHint": "Hot puri with aloo sabzi, near the ghat."
+   },
+   "hi": {
+    "title": "मोहन जी पूरी वाले, हर की पैड़ी के पास आलू पूरी",
+    "shortDescription": "हरिद्वार में हर की पैड़ी के पास पूरी की एक छोटी दुकान। गंगा स्नान के बाद लोग यहाँ नाश्ता करते हैं।",
+    "longDescription": "हरिद्वार में हर की पैड़ी के पास मोहन जी पूरी वाले की दुकान है। खाने के लेखक बताते हैं कि यह दुकान घाट पर शुरू हुई और दशकों से पूरी बेच रही है। यहाँ की गरमागरम पूरी और आलू की सब्ज़ी मशहूर है। कचौड़ी और हलवा भी मिलता है। गंगा स्नान के बाद कई यात्री यहाँ रुकते हैं। जाने से पहले समय देख लें।"
+   }
+  },
+  "note": "relaxed source rule. Sources: India Today Hindi (Dec 2018, magazine) and Slurrp kachori guide (Jul 2024), independent. Recent proof it runs: Triveni Cabs city guide (page dated 26 Nov 2026, a tour-operator page that wrongly places it at Moti Bazaar) and Sillysuitcase (Jul 2026) which names it for aloo puri. Owner claim of 100 years and founder name left out. Exact shop coordinates not in OSM, so Har Ki Pauri point used. Recency is the weak spot.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "haridwar",
+   "veg",
+   "sweets",
+   "lassi"
+  ],
+  "location": {
+   "lng": 78.1709,
+   "lat": 29.9566
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Har Ki Pauri; shop is on Moti Bazaar Road near Thanda Kuan, a short walk away",
+  "confidence": 0.75,
+  "sourceName": "India Today Hindi",
+  "sourceUrl": "https://www.indiatodayhindi.com/magazine/special/story/20181219-uttarakhand-haridwar-zayke-ka-jahan-chandrakala-malai-ke-samoose-591800-2018-12-13",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Mathura Walon Ki Pracheen Dukan, Moti Bazaar sweets",
+    "shortDescription": "An old-style sweet shop on Moti Bazaar Road near Thanda Kuan, known for malai samosa and chandrakala.",
+    "longDescription": "Mathura Walon Ki Pracheen Dukan sits on Moti Bazaar Road, near Thanda Kuan, a short walk from Har Ki Pauri in Haridwar. The family says it is very old and came from Mathura. It is known for sweets like chandrakala. It also sells puri and kachori. Its malai samosa is said to sell for just an hour each evening.",
+    "narrationHint": "Old sweet shop near Thanda Kuan, Haridwar."
+   },
+   "hi": {
+    "title": "मथुरा वालों की प्राचीन दुकान, मोती बाज़ार की मिठाई",
+    "shortDescription": "मोती बाज़ार रोड पर ठंडा कुआँ के पास की पुरानी मिठाई की दुकान। मलाई समोसा और चंद्रकला के लिए जानी जाती है।",
+    "longDescription": "हरिद्वार में हर की पैड़ी से थोड़ी दूर, ठंडा कुआँ के पास मोती बाज़ार रोड पर मथुरा वालों की प्राचीन दुकान है। परिवार का कहना है कि दुकान बहुत पुरानी है और मथुरा से आई है। यहाँ चंद्रकला जैसी मिठाइयाँ मशहूर हैं। पूरी और कचौड़ी भी मिलती है। कहते हैं मलाई समोसा शाम को सिर्फ एक घंटे बिकता है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: India Today Hindi (Dec 2018, magazine) and Slurrp (Jul 2024), independent on location and items. Newest source: Sillysuitcase (published 23 Jul 2026) only names the shop in an FAQ, so proof it still runs is thin; another Mathura-named shop is listed near Har Ki Pauri and listings disagree on which is original. Founding year (1930, family claim) left out because the second source gives none. Approximate coordinates. Doubts: recency, original-branch dispute.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "haridwar",
+   "veg",
+   "lassi"
+  ],
+  "location": {
+   "lng": 78.1675,
+   "lat": 29.9535
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Prakash Lok near Har Ki Pauri; shop has two branches (Moti Bazar and Upper Road)",
+  "confidence": 0.78,
+  "sourceName": "India Today Hindi",
+  "sourceUrl": "https://www.indiatodayhindi.com/magazine/special/story/20181219-uttarakhand-haridwar-zayke-ka-jahan-chandrakala-malai-ke-samoose-591800-2018-12-13",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Prakash Lok, thick malai lassi near Har Ki Pauri",
+    "shortDescription": "A lassi shop near Har Ki Pauri, Haridwar, with branches on Moti Bazar and Upper Road.",
+    "longDescription": "Prakash Lok is a lassi shop near Har Ki Pauri in Haridwar, with branches on Moti Bazar and Upper Road. India Today Hindi says the lassi is so thick it can be eaten with a spoon. It is known for malai lassi in a clay cup. The family says it has been at it for decades. Kulfi and milk are sold too.",
+    "narrationHint": "Thick lassi in a clay cup near the ghat."
+   },
+   "hi": {
+    "title": "प्रकाश लोक, हर की पैड़ी के पास मोटी मलाई लस्सी",
+    "shortDescription": "हरिद्वार में हर की पैड़ी के पास लस्सी की दुकान। मोती बाज़ार और अपर रोड पर इसकी शाखाएँ हैं।",
+    "longDescription": "हरिद्वार में हर की पैड़ी के पास प्रकाश लोक लस्सी की मशहूर दुकान है। इसकी शाखाएँ मोती बाज़ार और अपर रोड पर हैं। इंडिया टुडे हिंदी के अनुसार यहाँ की लस्सी इतनी गाढ़ी है कि चम्मच से खाई जाती है। मलाई लस्सी कुल्हड़ में मिलती है। परिवार कहता है कि दुकान दशकों से चल रही है। कुल्फी और दूध भी बिकता है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: India Today Hindi (Dec 2018, magazine) and Slurrp (Mar 2024), independent. Recent proof it runs: official site prakashlok.com (copyright 2026, undated page; owner claims since 1965, left out because India Today says about 55 years in 2018, so years disagree). Spoon claim is Sanjay Saini's per India Today, hedged. OSM point is for Prakash Lok near Har Ki Pauri; marked approximate because of two branches.",
+  "interestingness": 7.5
+ }
+]
