@@ -85,7 +85,7 @@ Other rules:
 Table `content`: id, `content_key` (unique, made from title, source, lng and lat), category, tags, location (PostGIS point), interestingness, confidence, source name and URL, review status, `verified`, family friendly, `active`, `story_type`, `route_line` (LineString, only for road stories). English and Hindi text sit in the translation tables.
 
 - `story_type` must be `verified_fact` or `local_tradition`. Anything else makes the whole import fail. (This bit us on 2026-12-05.)
-- Migrations are in `db/migrations/`. `007_content_route_line.sql` added `route_line`. It is applied on the live database.
+- Migrations are in `db/migrations/`. `007_content_route_line.sql` added `route_line`; `008_content_coordinate_quality.sql` added `coordinate_quality` (`exact`, `approximate`, or empty = not known). Both are applied on the live database (008 on 2026-12-06). The nearby API returns `coordinateQuality` once the branch is merged to `main` and deployed (the server code reads the new column, so run the migration before merging). The importer saves `coordinateQuality` when a file has it. `npm run backfill-quality -- <files>` copies it from content files into stories already live, changing only that column (use `xargs`, not a shell variable, to pass many files in zsh). On 2026-12-06 it set 263 stories (112 exact, 151 approximate); 269 active stories stay not known, most of them older food stories. Purpose: the planned "Take me there" button shows only for exact pins.
 
 ### Import
 ```bash

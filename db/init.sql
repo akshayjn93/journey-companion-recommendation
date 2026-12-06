@@ -18,6 +18,8 @@ CREATE TABLE IF NOT EXISTS content (
   location geometry(Point, 4326) NOT NULL,
   -- Road stories only (see migration 007): the line of the road the story is about.
   route_line geometry(LineString, 4326),
+  -- How sure the pin is (see migration 008): 'exact', 'approximate', or empty when not known.
+  coordinate_quality TEXT CHECK (coordinate_quality IS NULL OR coordinate_quality IN ('exact', 'approximate')),
   interestingness NUMERIC(4,2) NOT NULL CHECK (interestingness >= 0 AND interestingness <= 10),
   confidence NUMERIC(4,3) NOT NULL CHECK (confidence >= 0 AND confidence <= 1),
   source_name TEXT NOT NULL,
