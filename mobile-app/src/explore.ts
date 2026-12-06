@@ -14,6 +14,7 @@ import {
   WALK_RADIUS_METERS,
 } from './ahead';
 import { fetchNearbyStories } from './api';
+import { recordDownload } from './connection';
 import { keepVoiceWarm } from './narration';
 import { markStep, recordError } from './diagnostics';
 import { haversineMeters } from './geo';
@@ -106,6 +107,7 @@ export async function prepareExplore(
     FIRST_DOWNLOAD_TIMEOUT_MS,
     language,
   );
+  recordDownload(true);
   await markStep(`Nearby stories downloaded, ${result.stories.length} stories`);
   if (!result.stories.length) {
     return {
@@ -120,7 +122,7 @@ export async function prepareExplore(
   if (!fresh) {
     return {
       ok: false,
-      message: `You have already heard all ${result.stories.length} stories near you. Tap "Forget played stories" to hear them again.`,
+      message: `You have heard all ${result.stories.length} stories near you in the last 14 days. They come back after 14 days, or tap "Forget played stories" to hear them now.`,
     };
   }
 
@@ -169,10 +171,12 @@ function refreshIfNeeded(position: Position) {
       if (!now.isDriving || now.mode !== 'explore' || now.center !== center) return;
       // An empty answer is kept too: it means we drove out of covered areas.
       replaceNearbyStories(result.stories, newCenter);
+      recordDownload(true);
       markStep(`Nearby stories refreshed, ${result.stories.length} stories`);
     })
     .catch(() => {
       // No signal is normal on the highway. The saved stories keep working.
+      recordDownload(false);
     })
     .finally(() => {
       refreshing = false;

@@ -227,6 +227,10 @@ export async function contentRoutes(app: FastifyInstance) {
       sourceName: row.source_name,
       sourceUrl: row.source_url,
       point: { lng: Number(row.lng), lat: Number(row.lat) },
+      // 'exact' or 'approximate'; null when not known. The phone offers directions only for exact pins.
+      coordinateQuality: row.coordinate_quality === 'exact' || row.coordinate_quality === 'approximate'
+        ? row.coordinate_quality
+        : null,
       // Road stories only: the line of the road. The phone tells the story
       // whenever the traveller is on this line.
       ...(row.route_line_json

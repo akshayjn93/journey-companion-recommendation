@@ -38,6 +38,8 @@ type ContentRecord = {
   storyType?: 'verified_fact' | 'local_tradition';
   /** Road stories only: points [lng, lat] along the road the story is about. Needs migration 007. */
   routeLine?: [number, number][];
+  /** How sure the pin is. Needs migration 008. Left alone when the record has none. */
+  coordinateQuality?: 'exact' | 'approximate';
   translations: { en: Translation; [lang: string]: Translation | undefined };
 };
 
@@ -185,6 +187,13 @@ async function main() {
             rec.storyType ?? 'verified_fact',
           ],
         );
+      }
+
+      if (rec.coordinateQuality === 'exact' || rec.coordinateQuality === 'approximate') {
+        await client.query(`UPDATE content SET coordinate_quality = $2 WHERE id = $1`, [
+          contentId,
+          rec.coordinateQuality,
+        ]);
       }
 
       if (rec.routeLine) {

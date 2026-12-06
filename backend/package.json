@@ -8,6 +8,7 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "import-content": "tsx scripts/import-content.ts",
+    "backfill-quality": "tsx scripts/backfill-coordinate-quality.ts",
     "update-journey-route": "tsx scripts/update-journey-route.ts",
     "playback-report": "tsx scripts/playback-report.ts",
     "narration-frequency": "tsx scripts/narration-frequency-experiment.ts",

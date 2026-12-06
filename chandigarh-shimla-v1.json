@@ -1,0 +1,5874 @@
+[
+ {
+  "category": "architecture",
+  "tags": [
+   "pinjore",
+   "garden",
+   "mughal"
+  ],
+  "location": {
+   "lng": 76.91329,
+   "lat": 30.79331
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Yadavindra Gardens",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Yadavindra_Gardens",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "A Mughal garden at Pinjore",
+    "shortDescription": "Yadavindra Gardens at Pinjore is a Mughal-style garden built in the 17th century.",
+    "longDescription": "Yadavindra Gardens in Pinjore is a Mughal-style garden. Fidai Khan, who served Emperor Aurangzeb as master of ordnance, built it in the 17th century. Later it passed to the Patiala rulers. Maharaja Yadavindra Singh restored it, and the garden now carries his name. Pinjore is about 22 kilometres from Chandigarh.",
+    "narrationHint": "Slow down, you are close to the garden."
+   },
+   "hi": {
+    "title": "पिंजौर का मुग़ल बाग़",
+    "shortDescription": "पिंजौर का यादविंद्र बाग़ मुग़ल शैली का है। इसे 17वीं सदी में बनवाया गया था।",
+    "longDescription": "पिंजौर का यादविंद्र बाग़ मुग़ल शैली का है। औरंगज़ेब के तोपखाने के प्रमुख फ़िदाई ख़ान ने इसे 17वीं सदी में बनवाया। बाद में यह पटियाला के राजाओं के पास गया। महाराजा यादविंद्र सिंह ने इसे फिर से संवारा, और आज बाग़ उन्हीं के नाम पर है। पिंजौर चंडीगढ़ से करीब 22 किलोमीटर दूर है।"
+   }
+  },
+  "note": "Sources opened: Wikipedia (Yadavindra Gardens) and Haryana govt page / Panchkula district site. Dates differ between sources (1760s on some blogs), so no year given beyond '17th century'. Haryana page also oddly says built by Patiala rulers; left out. 22 km is the Haryana page figure (road from Chandigarh).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "pinjore",
+   "garden",
+   "folklore"
+  ],
+  "location": {
+   "lng": 76.91329,
+   "lat": 30.79331
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Yadavindra Gardens",
+  "confidence": 0.8,
+  "sourceName": "The Better India",
+  "sourceUrl": "https://thebetterindia.com/113805/pinjore-gardens-plot-outwit-mughals/amp",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "The folk tale that emptied Pinjore's garden",
+    "shortDescription": "A local story says a trick made a Mughal noble leave Pinjore.",
+    "longDescription": "Local folklore says Fidai Khan left Pinjore because of a trick. The Raja of Bhawana feared losing his land. The tale goes that he dressed people with goitre as gardeners and servants. The women of the household began to believe the air and water were bad. They refused to stay. This is a folk tale, not proven history.",
+    "narrationHint": "Say it clearly as a folk tale."
+   },
+   "hi": {
+    "title": "पिंजौर के बाग़ की लोककथा",
+    "shortDescription": "एक लोककथा कहती है कि एक चाल के कारण मुग़ल सरदार को पिंजौर छोड़ना पड़ा।",
+    "longDescription": "लोककथा के अनुसार फ़िदाई ख़ान ने एक चाल के कारण पिंजौर छोड़ा। भवाना के राजा को अपनी ज़मीन छिनने का डर था। कहते हैं उसने घेंघा के रोगियों को माली और नौकर बनाकर खड़ा कर दिया। घर की औरतों को लगा कि यहाँ की हवा और पानी खराब है। उन्होंने रुकने से मना कर दिया। यह सिर्फ़ लोककथा है, पक्का इतिहास नहीं।"
+   }
+  },
+  "note": "Two sources opened: The Better India and Live History India. Both only say 'folklore'. Live History India calls Fidai Khan governor and gives 1760-61; this conflicts with Wikipedia (17th century), so no date or title used. Worded as folk tale. Google Arts & Culture repeats the same text so not counted as independent. Lighthearted, but ends by saying it is not proven.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "pinjore",
+   "temple",
+   "archaeology"
+  ],
+  "location": {
+   "lng": 76.91444,
+   "lat": 30.79667
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Bhima Devi Temple Site Museum",
+  "confidence": 0.82,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bhima_Devi_Temple_Site_Museum",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Pinjore temple dug out of a mound",
+    "shortDescription": "Bhima Devi temple ruins at Pinjore were uncovered in 1974.",
+    "longDescription": "Near Yadavindra Gardens are the ruins of the Bhima Devi temple. Workers dug it out of a mound in 1974. Experts date it roughly to the 9th to 11th centuries. The carved stones show many gods and goddesses and are now shown in an open-air museum. Five plinths suggest a main shrine with four smaller ones around it.",
+    "narrationHint": "Keep it light and curious."
+   },
+   "hi": {
+    "title": "पिंजौर का टीले से निकला मंदिर",
+    "shortDescription": "भीमा देवी मंदिर के खंडहर 1974 में एक टीले की खुदाई से सामने आए।",
+    "longDescription": "यादविंद्र बाग़ के पास भीमा देवी मंदिर के खंडहर हैं। इसे 1974 में एक टीले की खुदाई से निकाला गया। जानकार इसे करीब 9वीं से 11वीं सदी का मानते हैं। यहाँ की नक्काशीदार पत्थर की मूर्तियों में कई देवी-देवता दिखते हैं। उन्हें खुले संग्रहालय में रखा गया है। पाँच चबूतरों से लगता है कि बीच में मुख्य मंदिर और चारों ओर चार छोटे मंदिर थे।"
+   }
+  },
+  "note": "Two sources opened: Wikipedia (Bhima Devi Temple Site Museum) and Inditales (travel blog citing ASI board). Dating varies (8th-12th in other pages), so wording is 'roughly 9th to 11th'. Left out the sculpture count, the destruction story and the 'Khajuraho of the north' nickname (one source or sensitive). Haryana Tourism pages failed (certificate error).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "geography",
+  "tags": [
+   "panchkula",
+   "area"
+  ],
+  "location": {
+   "lng": 76.85563,
+   "lat": 30.69956
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia coordinates for Panchkula (city centre)",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Panchkula",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Panchkula, the city of five canals",
+    "shortDescription": "Panchkula is a planned city next to Chandigarh. Its name is thought to mean five canals.",
+    "longDescription": "Panchkula is a planned city built right next to Chandigarh. Its name is thought to mean the city of five canals. These canals are said to have carried water from the Ghaggar river. Like Chandigarh, the city is laid out in sectors. Together with Mohali, the three cities are known as the Chandigarh Tricity.",
+    "narrationHint": "Mention the name only as 'thought to mean'."
+   },
+   "hi": {
+    "title": "पंचकूला, पाँच नहरों का शहर",
+    "shortDescription": "पंचकूला चंडीगढ़ से सटा एक योजना से बना शहर है। माना जाता है कि इसके नाम का मतलब पाँच नहरें है।",
+    "longDescription": "पंचकूला चंडीगढ़ से सटा एक योजना से बना शहर है। माना जाता है कि इसके नाम का मतलब पाँच नहरों का शहर है। कहा जाता है कि ये नहरें घग्गर नदी का पानी लाती थीं। चंडीगढ़ की तरह यह शहर भी सेक्टरों में बसा है। मोहाली के साथ ये तीनों शहर चंडीगढ़ ट्राईसिटी कहलाते हैं।"
+   }
+  },
+  "note": "Two sources opened: Wikipedia and Panchkula district (NIC) site. Both say the canal meaning is 'possibly'; one other source says five springs, so it is worded as 'thought to mean'. Pin is the city centre; it is 1.1 km from the road by the script, so area tag (5 km) fits.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "kalka",
+   "toy-train",
+   "railway"
+  ],
+  "location": {
+   "lng": 76.9319,
+   "lat": 30.8383
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for Kalka railway station",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalka%E2%80%93Shimla_railway",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Where the toy train starts its climb",
+    "shortDescription": "Kalka station is the start of the Kalka-Shimla toy train line.",
+    "longDescription": "Kalka station is where the Kalka-Shimla toy train begins. The narrow gauge line opened in 1903 and runs about 96 kilometres to Shimla. Kalka stands at about 656 metres. Shimla is at about 2,076 metres, so the train climbs more than 1,400 metres. The line has been a World Heritage Site since 2008.",
+    "narrationHint": "Say it as you pass the station area."
+   },
+   "hi": {
+    "title": "जहाँ से टॉय ट्रेन चढ़ना शुरू करती है",
+    "shortDescription": "कालका स्टेशन कालका-शिमला टॉय ट्रेन लाइन की शुरुआत है।",
+    "longDescription": "कालका स्टेशन से कालका-शिमला टॉय ट्रेन शुरू होती है। यह पतली पटरी वाली लाइन 1903 में खुली थी और शिमला तक करीब 96 किलोमीटर चलती है। कालका करीब 656 मीटर की ऊँचाई पर है। शिमला करीब 2076 मीटर पर है, यानी ट्रेन 1400 मीटर से ज़्यादा ऊपर चढ़ती है। यह लाइन 2008 से विश्व धरोहर है।"
+   }
+  },
+  "note": "Two sources opened: Wikipedia (railway and station articles) and Gulf News (2008 article, facts stable). Wikipedia gives Shimla 2,075 m, Gulf News 2,076 m; text says 'about'. Wikipedia infobox says UNESCO 1999 and body says 2008; used 2008 (Gulf News agrees). Tunnel counts differ by source so left out.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "kasauli",
+   "hill-station",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 76.96,
+   "lat": 30.9
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia coordinates for Kasauli (rounded to 0.01 degree)",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kasauli",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Kasauli, the cantonment town in the hills",
+    "shortDescription": "Kasauli is a British-era hill town about 13 km up a side road from Dharampur.",
+    "longDescription": "Kasauli is a hill town about 13 kilometres up a side road from Dharampur. The British set up a cantonment here in 1842, and it grew into a hill station. Heritage buildings such as the Kasauli Club still stand. It is about 60 kilometres from Chandigarh. It is a real detour, so plan extra time.",
+    "narrationHint": "Say the 13 km distance clearly."
+   },
+   "hi": {
+    "title": "कसौली, पहाड़ों में छावनी वाला शहर",
+    "shortDescription": "कसौली अंग्रेज़ों के समय का पहाड़ी शहर है, जो धर्मपुर से करीब 13 किलोमीटर अंदर है।",
+    "longDescription": "कसौली धर्मपुर से करीब 13 किलोमीटर अंदर सड़क पर बसा एक पहाड़ी शहर है। अंग्रेज़ों ने 1842 में यहाँ छावनी बनाई, जो आगे चलकर पहाड़ी शहर बन गई। कसौली क्लब जैसी पुरानी इमारतें आज भी खड़ी हैं। यह चंडीगढ़ से करीब 60 किलोमीटर दूर है। यह सच में लंबा मोड़ है, इसलिए समय ज़्यादा रखें।"
+   }
+  },
+  "note": "Two sources opened: Wikipedia and Incredible India (govt tourism); Millennium Post also says 1842. The 13 km from Dharampur is the lead's figure and I did not find it in a source; please check. Wikipedia says 58 km and Incredible India about 60 km from Chandigarh, text says about 60. Coordinates are 30.90, 76.96 as in Wikipedia (low precision). Altitude differs by source so omitted. Straight line it is about 3 km from the road, but the drive is long, so nearby-town and an honest distance.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "sanawar",
+   "school",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 76.9939,
+   "lat": 30.9019
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia coordinates for The Lawrence School, Sanawar",
+  "confidence": 0.82,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Lawrence_School,_Sanawar",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The school built for soldiers' orphans",
+    "shortDescription": "The Lawrence School at Sanawar, near Kasauli, was founded in 1847.",
+    "longDescription": "Near Kasauli, in the hills off the Kalka-Shimla highway, is the Lawrence School, Sanawar. Sir Henry Lawrence and his wife Honoria founded it on 15 April 1847. It began as a charity school for the orphan children of British soldiers. It is still a boarding school today.",
+    "narrationHint": "Name Kasauli so listeners know where it is."
+   },
+   "hi": {
+    "title": "सैनिकों के अनाथ बच्चों का स्कूल",
+    "shortDescription": "सनावर का लॉरेंस स्कूल कसौली के पास है और 1847 में बना था।",
+    "longDescription": "कसौली के पास पहाड़ों में कालका-शिमला सड़क से हटकर लॉरेंस स्कूल, सनावर है। सर हेनरी लॉरेंस और उनकी पत्नी होनोरिया ने इसे 15 अप्रैल 1847 को शुरू किया। यह अंग्रेज़ सैनिकों के अनाथ बच्चों के लिए एक दान वाला स्कूल था। आज भी यह बोर्डिंग स्कूल है।"
+   }
+  },
+  "note": "Two sources opened: Wikipedia and The Tribune. Honoria as co-founder is Wikipedia and the search page only; Tribune names Henry Lawrence alone, so an editor may drop her. Distance from Dharampur not found in any source, so text only says 'near Kasauli, off the highway'. Pin is 1 km from the route line by the script (km 48, just past my stretch). nearby-town tag chosen to be safe. Wikipedia names the school with 'The'.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "barog",
+   "kalka-shimla-railway",
+   "tunnel"
+  ],
+  "location": {
+   "lng": 77.0824,
+   "lat": 30.8899
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Barog railway station, which sits just after the tunnel",
+  "confidence": 0.88,
+  "sourceName": "Google Arts & Culture",
+  "sourceUrl": "https://artsandculture.google.com/story/tunnels-bridges-the-kalka-shimla-railway/FQWh_NO5CalCIQ",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Barog tunnel, the longest on the toy-train line",
+    "shortDescription": "The toy train takes about two and a half minutes to pass this tunnel at Barog.",
+    "longDescription": "Barog station sits right after the longest tunnel on the Kalka to Shimla toy train line. The tunnel is about 1,144 metres long. The small train takes around two and a half minutes to get through it, at about 25 kilometres an hour. Look for Barog station close to the road here.",
+    "narrationHint": "Tell it as the road reaches Barog."
+   },
+   "hi": {
+    "title": "बड़ोग सुरंग, टॉय ट्रेन लाइन की सबसे लंबी",
+    "shortDescription": "बड़ोग की इस सुरंग को छोटी ट्रेन करीब ढाई मिनट में पार करती है।",
+    "longDescription": "बड़ोग स्टेशन कालका से शिमला टॉय ट्रेन लाइन की सबसे लंबी सुरंग के ठीक बाद आता है। यह सुरंग करीब 1,144 मीटर लंबी है। छोटी ट्रेन इसे करीब 25 किलोमीटर प्रति घंटे की रफ्तार से ढाई मिनट में पार करती है। बड़ोग स्टेशन यहाँ सड़क के पास ही है।"
+   }
+  },
+  "note": "Two sources: Google Arts & Culture (Heritage Directorate story) and Wikipedia (Barog and Kalka-Shimla railway). Pin is the OSM station point; the tunnel mouth is next to it, exact tunnel point not taken. Wikipedia has inconsistent elevation for Barog, so none is used.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "barog",
+   "kalka-shimla-railway",
+   "legend"
+  ],
+  "location": {
+   "lng": 77.0824,
+   "lat": 30.8899
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Barog railway station",
+  "confidence": 0.78,
+  "sourceName": "Google Arts & Culture",
+  "sourceUrl": "https://artsandculture.google.com/story/tunnels-bridges-the-kalka-shimla-railway/FQWh_NO5CalCIQ",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Colonel Barog and the tunnel that missed",
+    "shortDescription": "A tale from Barog says an engineer's tunnel did not meet in the middle, and a tunnel carries his name.",
+    "longDescription": "At Barog, people tell of an engineer called Colonel Barog. He had to dig a tunnel for the toy train. Two teams were to start from opposite ends and meet in the middle. The tale says his sums were wrong and the two ends did not meet. A tunnel here is named after him. It is a local tale, and the details vary.",
+    "narrationHint": "Tell it as a legend, in a calm voice."
+   },
+   "hi": {
+    "title": "कर्नल बड़ोग और वह सुरंग जो मिल न सकी",
+    "shortDescription": "बड़ोग की एक कहानी कहती है कि एक इंजीनियर की सुरंग बीच में नहीं मिल पाई, और एक सुरंग उसके नाम पर है।",
+    "longDescription": "बड़ोग में लोग कर्नल बड़ोग नाम के एक इंजीनियर की कहानी सुनाते हैं। उन्हें टॉय ट्रेन के लिए सुरंग खोदनी थी। दो टीमों को दोनों तरफ से खोदकर बीच में मिलना था। कहानी कहती है कि उनका हिसाब गलत निकला और दोनों सिरे नहीं मिले। यहाँ की एक सुरंग उनके नाम पर है। यह स्थानीय कहानी है, और बातें अलग-अलग बताई जाती हैं।"
+   }
+  },
+  "note": "Two sources: Google Arts & Culture and The Tribune opinion piece. Both agree on the failed meeting and the name. The sad end of the tale is left out on purpose. Accounts vary on dates and details, so it is told as a tale. Tribune piece is an opinion column, so keep as local_tradition.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "history",
+  "tags": [
+   "solan",
+   "brewery"
+  ],
+  "location": {
+   "lng": 77.1142,
+   "lat": 30.9295
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Solan Brewery works",
+  "confidence": 0.8,
+  "sourceName": "Himachal Tourism",
+  "sourceUrl": "https://himachaltourism.gov.in/destination/solan/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Solan's old brewery and the Englishman who started it",
+    "shortDescription": "Solan has a brewery from the 1800s, started by an Englishman, now run by Mohan Meakin.",
+    "longDescription": "The big brewery beside the road at Solan goes back to the 1800s. An Englishman, Edward Dyer, set up breweries in these hills. In 1887 a brewer named H G Meakin bought the old Solan brewery from him. In 1949 Narendra Nath Mohan bought a majority stake in the company. Today it is run as Mohan Meakin.",
+    "narrationHint": "Tell it as the road passes Solan."
+   },
+   "hi": {
+    "title": "सोलन की पुरानी शराब फैक्ट्री और उसे शुरू करने वाला अंग्रेज",
+    "shortDescription": "सोलन की यह फैक्ट्री 1800 के दशक की है। एक अंग्रेज ने इसे शुरू किया था, और आज इसे मोहन मीकिन चलाती है।",
+    "longDescription": "सोलन में सड़क के किनारे की बड़ी शराब फैक्ट्री 1800 के दशक की है। एडवर्ड डायर नाम के एक अंग्रेज ने इन पहाड़ों में फैक्ट्रियाँ लगाई थीं। 1887 में एच जी मीकिन ने उनसे सोलन की पुरानी फैक्ट्री खरीदी। 1949 में नरेंद्र नाथ मोहन ने कंपनी में ज्यादातर हिस्सेदारी खरीदी। आज इसे मोहन मीकिन के नाम से चलाया जाता है।"
+   }
+  },
+  "note": "Sources: Himachal Tourism, Wikipedia (Kasauli Brewery and Distillery), The Tribune archive piece. Founding year and place disagree (1855 at Solan vs 1855 at Kasauli vs 1830), so no founding year is told. The Nehru/Dyer name episode is left out as sensitive and single-source. Tribune piece is old archive, not recent. The story says 'bought the old Solan brewery' per Wikipedia; Tribune says 'bought the Solan brewery'.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "solan",
+   "mushroom",
+   "area"
+  ],
+  "location": {
+   "lng": 77.0996,
+   "lat": 30.9081
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Mall Road, Solan town",
+  "confidence": 0.88,
+  "sourceName": "Himachal Tourism",
+  "sourceUrl": "https://himachaltourism.gov.in/destination/solan/",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Solan, the Mushroom City of India",
+    "shortDescription": "Solan is known as the Mushroom City of India and grows many tomatoes.",
+    "longDescription": "Solan is known as the Mushroom City of India. It is also a big tomato-growing area. A mushroom research centre stands at Chambaghat, in the town. The name Solan comes from the goddess Shoolini Devi, who is the town's guardian. The nickname is linked to the research done at that centre.",
+    "narrationHint": "Tell it as the road enters Solan."
+   },
+   "hi": {
+    "title": "सोलन, भारत का मशरूम शहर",
+    "shortDescription": "सोलन को भारत का मशरूम शहर कहा जाता है। यहाँ टमाटर भी बहुत उगते हैं।",
+    "longDescription": "सोलन को भारत का मशरूम शहर कहा जाता है। यह टमाटर उगाने का भी बड़ा इलाका है। शहर के चंबाघाट में मशरूम अनुसंधान केंद्र है। सोलन नाम देवी शूलिनी देवी से आया है। यह नाम उस केंद्र में हुए शोध से जुड़ा है।"
+   }
+  },
+  "note": "Sources: Himachal Tourism, Wikipedia (Solan), The Tribune (Dec 2019). Nickname-research link is from the Tribune only; soften if wanted. Pin is Mall Road point.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "solan",
+   "shoolini-fair",
+   "area"
+  ],
+  "location": {
+   "lng": 77.0996,
+   "lat": 30.9081
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Mall Road, Solan town; the fair ground (Thodo) was not located",
+  "confidence": 0.82,
+  "sourceName": "Himachal Tourism",
+  "sourceUrl": "https://himachaltourism.gov.in/destination/solan/",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Solan's Shoolini fair and its dancing archers",
+    "shortDescription": "Each June Solan holds a fair for its goddess. It has an old archery game called Thoda.",
+    "longDescription": "Every June, Solan holds a three-day fair for its goddess, Shoolini Devi. One highlight is Thoda, an old archery game. Players use bows, but shoot a round wooden ball, not an arrow. Teams aim at the other side's legs below the knee. Defenders dance and leap to dodge. Many believe the game goes back to the Mahabharata.",
+    "narrationHint": "Tell it as the road reaches Solan."
+   },
+   "hi": {
+    "title": "सोलन का शूलिनी मेला और नाचते तीरंदाज",
+    "shortDescription": "हर जून सोलन में अपनी देवी के लिए मेला लगता है। इसमें ठोडा नाम का पुराना तीरंदाजी खेल होता है।",
+    "longDescription": "हर जून सोलन में अपनी देवी शूलिनी देवी के लिए तीन दिन का मेला लगता है। इसमें ठोडा नाम का पुराना तीरंदाजी खेल खास होता है। खिलाड़ी धनुष से तीर नहीं, लकड़ी की गोल गेंद चलाते हैं। टीमें दूसरी टीम के घुटने के नीचे पैरों पर निशाना लगाती हैं। बचने वाले नाचते और कूदते हैं। कई लोग मानते हैं कि यह खेल महाभारत के समय से चला आ रहा है।"
+   }
+  },
+  "note": "Sources: two Tribune reports (2024 and 2025 fair) and Himachal Tourism. Himachal Tourism says 'third Sunday of June'; a 2025 date list contradicts it, so only 'every June' is used. Two Tribune articles are the same newspaper, so Himachal Tourism is the independent second source. Thoda origin is a belief, so storyType is local_tradition.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "architecture",
+  "tags": [
+   "kanoh",
+   "kalka-shimla-railway",
+   "bridge",
+   "detour"
+  ],
+  "location": {
+   "lng": 77.1175,
+   "lat": 30.9919
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Kanoh railway station; the bridge is about 50 m from it",
+  "confidence": 0.78,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bridge_No._541",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The four-level arch bridge near Kanoh",
+    "shortDescription": "A short detour from NH5 near Kandaghat leads to a four-level arch bridge on the toy-train line, built in 1898.",
+    "longDescription": "Near Kandaghat, a short detour of about 1 kilometre off the road reaches Kanoh railway station. Close to it, the toy train crosses a bridge with four levels of arches, built in 1898. It is one of the heritage bridges on the Kalka to Shimla line. Look for the toy train if you stop here.",
+    "narrationHint": "Say it is a short detour."
+   },
+   "hi": {
+    "title": "कनोह का चार मंजिला मेहराबदार पुल",
+    "shortDescription": "कंडाघाट के पास सड़क से ठोडा हटकर कनोह में 1898 का चार मंजिला पुल है, जिस पर टॉय ट्रेन चलती है।",
+    "longDescription": "कंडाघाट के पास सड़क से करीब 1 किलोमीटर का छोटा चक्कर लगाकर कनोह रेलवे स्टेशन पहुँचा जा सकता है। इसके पास टॉय ट्रेन एक पुल पार करती है, जिसमें मेहराबों की चार मंजिलें हैं। यह पुल 1898 में बना था। यह कालका शिमला लाइन के विरासत पुलों में से एक है। रुकें तो टॉय ट्रेन देखिए।"
+   }
+  },
+  "note": "Sources: Wikipedia (Bridge No. 541) and Google Arts & Culture (Heritage Directorate items). Height and arch count (23 m, 34 arches) are Wikipedia only, so left out. Bridge numbers are inconsistent across sources (493 vs 541), so no number is told. Station is about 1.3 km from NH5 in a straight line (nearshimla.py), under the 2 km for a detour; tagged detour so the text can be heard. Editor may decide. Pin is the station, not the bridge.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "religion",
+  "tags": [
+   "taradevi",
+   "temple",
+   "legend",
+   "area"
+  ],
+  "location": {
+   "lng": 77.1397,
+   "lat": 31.0762
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Taradevi railway station; temple is on the ridge above, not located",
+  "confidence": 0.78,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Tara_Devi_Temple",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Tara Devi temple on the ridge above Taradevi",
+    "shortDescription": "A temple above Taradevi is said to be about 250 years old, with tales of a vision of the goddess.",
+    "longDescription": "On the ridge above Taradevi stands the Tara Devi temple. It is said to be about 250 years old. Tradition tells of a vision of the goddess Tara. Tales differ on who saw her, a local king or a sage. The temple lies near 2,200 metres, so the air up there is cool.",
+    "narrationHint": "Tell it near Taradevi."
+   },
+   "hi": {
+    "title": "तारादेवी के ऊपर की पहाड़ी पर तारा देवी मंदिर",
+    "shortDescription": "तारादेवी के ऊपर बना एक मंदिर करीब 250 साल पुराना माना जाता है। इससे देवी के दर्शन की कथाएँ जुड़ी हैं।",
+    "longDescription": "तारादेवी के ऊपर की पहाड़ी पर तारा देवी मंदिर है। इसे करीब 250 साल पुराना माना जाता है। परंपरा में देवी तारा के दर्शन की कथा है। कथाएँ अलग-अलग बताती हैं कि देवी को किसने देखा, किसी स्थानीय राजा ने या एक साधु ने। मंदिर करीब 2,200 मीटर की ऊँचाई पर है, इसलिए वहाँ की हवा ठंडी रहती है।"
+   }
+  },
+  "note": "Sources: Wikipedia (Tara Devi Temple, Taradevi) and Incredible India (official tourism). Builder and distance from Shimla differ across sources, so neither is told. Wikipedia names a king (Bhupendra Sen) with a vision; Incredible India names a sage; the text says tales differ. 'Cool air' is a plain remark from the height. Pin is the station, so quality is approximate.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "sport",
+  "tags": [
+   "chail",
+   "cricket",
+   "nearby-town"
+  ],
+  "location": {
+   "lng": 77.199,
+   "lat": 30.9737
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Chail Palace; the cricket ground is next to the palace area but its own point was not found",
+  "confidence": 0.78,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chail_Cricket_Ground",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Chail, home of a very high cricket ground",
+    "shortDescription": "The hill town of Chail has one of the highest cricket grounds in the world.",
+    "longDescription": "About 7 kilometres off the road, the hill town of Chail has one of the highest cricket grounds in the world. The Maharaja of Patiala had it made in 1893. His summer palace is in Chail too. Today a military school uses the ground. Chail is a hill drive of over 25 kilometres up from Kandaghat.",
+    "narrationHint": "Name Chail and say it is up in the hills."
+   },
+   "hi": {
+    "title": "चैल, दुनिया के सबसे ऊँचे क्रिकेट मैदानों में से एक",
+    "shortDescription": "चैल पहाड़ी कस्बे में दुनिया के सबसे ऊँचे क्रिकेट मैदानों में से एक है।",
+    "longDescription": "सड़क से करीब 7 किलोमीटर दूर चैल पहाड़ी कस्बे में दुनिया के सबसे ऊँचे क्रिकेट मैदानों में से एक है। इसे 1893 में पटियाला के महाराजा ने बनवाया था। उनका गर्मियों का महल भी चैल में है। आज एक सैनिक स्कूल इस मैदान का इस्तेमाल करता है। चैल कंडाघाट से 25 किलोमीटर से ज्यादा की पहाड़ी चढ़ाई पर है।"
+   }
+  },
+  "note": "Sources: Wikipedia (Chail Cricket Ground, Chail) and Oneindia/ANI (2008). Sources disagree on height (2,444 m vs 7,500 ft vs 2,144 m), on which Maharaja built it, and on year (1891/1893/1983), so the text says only 'one of the highest', 1893 and 'the Maharaja of Patiala'. Oneindia piece is old (2008). The palace claim rests on Wikipedia plus Wikivoyage, which is weaker. Chail is about 7.4 km from the road in straight line but over 25 km by road, which the text says. Editor may drop the military school line if worried it dates.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "geography",
+  "tags": [
+   "shimla",
+   "ridge"
+  ],
+  "location": {
+   "lng": 77.175,
+   "lat": 31.1047
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: The Ridge, Shimla (31°06′17″N 77°10′30″E)",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/The_Ridge,_Shimla",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Ridge, Shimla's open heart",
+    "shortDescription": "The Ridge is the wide open space above Mall Road.",
+    "longDescription": "The Ridge is the wide open space in the middle of Shimla. It runs east to west, just above Mall Road. People walk here, sit in the sun and meet friends. Two old buildings stand on it. One is Christ Church, in neo-Gothic style. The other is a Tudor-style library. Fairs and the summer festival are held here.",
+    "narrationHint": "Slow down here. This is where Shimla comes out to stroll."
+   },
+   "hi": {
+    "title": "रिज, शिमला का खुला दिल",
+    "shortDescription": "रिज माल रोड के ऊपर एक बड़ा खुला मैदान है।",
+    "longDescription": "रिज शिमला के बीच में एक चौड़ा खुला मैदान है। यह पूरब से पश्चिम की ओर फैला है, माल रोड के ठीक ऊपर। लोग यहाँ टहलते हैं, धूप सेंकते हैं और दोस्तों से मिलते हैं। यहाँ दो पुरानी इमारतें हैं। एक है क्राइस्ट चर्च, जो नियो-गॉथिक शैली में बना है। दूसरी है टयूडर शैली की लाइब्रेरी। यहाँ मेले और ग्रीष्म उत्सव भी लगते हैं।"
+   }
+  },
+  "note": "Two sources: Wikipedia (The Ridge, Shimla) and Himachal Tourism (himachaltourism.gov.in), plus Victorian Web for the Tudor library. Fetched Dec 2026. Left out: views of snow peaks, reservoir, statues (one source each). Hindi uses the word टयूडर; check spelling.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "religion",
+  "tags": [
+   "shimla",
+   "christ-church",
+   "church"
+  ],
+  "location": {
+   "lng": 77.1761,
+   "lat": 31.1039
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Christ Church, Shimla (31°06′14″N 77°10′34″E)",
+  "confidence": 0.92,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Christ_Church,_Shimla",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Christ Church, a church for the hill station",
+    "shortDescription": "Christ Church on The Ridge took 13 years from first stone to opening.",
+    "longDescription": "Christ Church stands on The Ridge. Its first stone was laid in 1844. It was opened in 1857. Colonel Boileau designed it. Many call it the second oldest church in north India. Rudyard Kipling's father, Lockwood Kipling, designed the chancel window. Five stained glass windows show Christian virtues, such as faith, hope and charity.",
+    "narrationHint": "Look for the neo-Gothic church with the square tower."
+   },
+   "hi": {
+    "title": "क्राइस्ट चर्च, पहाड़ी शहर का चर्च",
+    "shortDescription": "रिज पर बने क्राइस्ट चर्च को पूरा होने में 13 साल लगे।",
+    "longDescription": "क्राइस्ट चर्च रिज पर खड़ा है। इसकी पहली नींव का पत्थर 1844 में रखा गया। यह 1857 में खुला। इसका नक्शा कर्नल बॉयलो ने बनाया था। कई लोग इसे उत्तर भारत का दूसरा सबसे पुराना चर्च मानते हैं। रुडयार्ड किपलिंग के पिता लॉकवुड किपलिंग ने वेदी की खिड़की का नक्शा बनाया था। पाँच रंगीन काँच की खिड़कियाँ आस्था, आशा और दया जैसे गुण दिखाती हैं।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Victorian Web (second also Incredible India for windows). Doubt: Incredible India calls it 'Shimla's oldest church'; Wikipedia says second oldest in north India, Victorian Web agrees. Text says 'many call it'. Chancel window is 'designed by', not the fresco claim.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "architecture",
+  "tags": [
+   "shimla",
+   "gaiety-theatre",
+   "theatre"
+  ],
+  "location": {
+   "lng": 77.1739,
+   "lat": 31.1047
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Gaiety Theatre, Shimla (31°06′17″N 77°10′26″E)",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Gaiety_Theatre,_Shimla",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The Gaiety Theatre and its old town hall",
+    "shortDescription": "A Gothic building by Henry Irwin, once a whole town hall with a theatre.",
+    "longDescription": "The Gaiety Theatre was built in the late 1880s. Henry Irwin designed it in Gothic style. It was part of a big town hall building on the Mall. Inside were a theatre, a ballroom, offices and even a police station. Early in the 1900s the upper floors were taken down for safety. The theatre stayed.",
+    "narrationHint": "Notice the slate roof and grey stone near the Mall."
+   },
+   "hi": {
+    "title": "गेयटी थिएटर और उसका पुराना टाउन हॉल",
+    "shortDescription": "हेनरी इरविन का बनाया गॉथिक भवन कभी पूरा टाउन हॉल था।",
+    "longDescription": "गेयटी थिएटर 1880 के दशक के आखिर में बना था। हेनरी इरविन ने इसे गॉथिक शैली में बनाया। यह माल पर एक बड़े टाउन हॉल भवन का हिस्सा था। अंदर थिएटर, नाचघर, दफ्तर और पुलिस थाना भी था। बाद में सुरक्षा के लिए ऊपर की मंज़िलें हटा दी गईं। थिएटर बचा रहा।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Victorian Web. Date differs (1887 opening vs 1888 completion) so text says late 1880s. Lonely Planet gives 1877, rejected. Ballroom per Wikipedia and Victorian Web.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "shimla",
+   "scandal-point",
+   "legend"
+  ],
+  "location": {
+   "lng": 77.175,
+   "lat": 31.1047
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia The Ridge: Scandal Point is where the Ridge meets Mall Road at its west side; Ridge centre point used",
+  "confidence": 0.8,
+  "sourceName": "The Tribune",
+  "sourceUrl": "https://www.tribuneindia.com/news/archive/himachal-tribune/scandal-point-and-the-power-of-rumour-846193",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Scandal Point and the story nobody can prove",
+    "shortDescription": "Guides tell a tale of a Maharaja here, but there is no proof.",
+    "longDescription": "Scandal Point is where The Ridge meets Mall Road. Guides tell a tale about it. They say a Maharaja of Patiala carried off a viceroy's daughter from this spot. Writers who checked found no record. The Maharaja was a baby or not yet born then. Still, it is a famous story.",
+    "narrationHint": "Enjoy the tale, but remember it is only a tale."
+   },
+   "hi": {
+    "title": "स्कैंडल पॉइंट और वह किस्सा जिसका सबूत नहीं",
+    "shortDescription": "गाइड यहाँ एक महाराजा की कहानी सुनाते हैं, पर इसका कोई सबूत नहीं है।",
+    "longDescription": "स्कैंडल पॉइंट वह जगह है जहाँ रिज माल रोड से मिलती है। इसके बारे में एक किस्सा सुनाया जाता है। कहते हैं कि पटियाला के एक महाराजा यहाँ से वायसराय की बेटी को ले गए थे। जाँच करने वाले लेखकों को इसका कोई रिकॉर्ड नहीं मिला। उस समय महाराजा या तो बच्चे थे या पैदा ही नहीं हुए थे। फिर भी यह मशहूर किस्सा मुस्कान के साथ सुनाया जाता है।"
+   }
+  },
+  "note": "Two sources: The Tribune and Outlook India (both opened). Himachal Tourism for the location. COORDINATE IS APPROXIMATE (no source gave a point; Ridge centre used, within about 300 m). Worded as legend and as unproven; no name blame beyond the tale. Editor may drop the 'daughter or wife' detail. Kipling 'first print' claim left out (one source).",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "shimla",
+   "viceregal-lodge",
+   "iias"
+  ],
+  "location": {
+   "lng": 77.1419,
+   "lat": 31.1036
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Rashtrapati Niwas (31°06′13″N 77°08′31″E)",
+  "confidence": 0.92,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Rashtrapati_Niwas",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Viceregal Lodge, the Scottish-looking castle",
+    "shortDescription": "Built for India's Viceroy, it later hosted the 1945 Simla Conference.",
+    "longDescription": "The Viceregal Lodge was finished in 1888. Henry Irwin designed it. Lord Dufferin, the Viceroy, was the first to live here. It is said to be the first building in Shimla with electric light. In 1945 leaders met here for the Simla Conference. Today it is home to the Indian Institute of Advanced Study.",
+    "narrationHint": "Look for the grey stone towers on Observatory Hill."
+   },
+   "hi": {
+    "title": "वायसराय लॉज, स्कॉटलैंड के किले जैसी इमारत",
+    "shortDescription": "भारत के वायसराय के लिए बनी यह इमारत 1945 के शिमला सम्मेलन की जगह बनी।",
+    "longDescription": "वायसराय लॉज 1888 में पूरा हुआ। इसका नक्शा हेनरी इरविन ने बनाया। वायसराय लॉर्ड डफरिन यहाँ रहने वाले पहले व्यक्ति थे। कहा जाता है कि यह शिमला की पहली इमारत थी जिसमें बिजली की रोशनी थी। 1945 में नेता यहाँ शिमला सम्मेलन के लिए मिले। आज यहाँ भारतीय उच्च अध्ययन संस्थान है।"
+   }
+  },
+  "note": "Two sources for every claim: Wikipedia + Victorian Web / Himachal Tourism / Live History India / IIAS. Electric light is one source (Victorian Web) so worded 'said to be'. Hindi: Simla Conference as 'shimla sammelan'. Not fully verified: no dispute on 1888. Viceregal Lodge is 5 km west of Ridge; this is a spot story at its own pin.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "religion",
+  "tags": [
+   "shimla",
+   "jakhu",
+   "hanuman",
+   "legend"
+  ],
+  "location": {
+   "lng": 77.1819,
+   "lat": 31.1011
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Jakhu Temple (31°06′04″N 77°10′55″E)",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Jakhu_Temple",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Jakhu Hill and the resting Hanuman",
+    "shortDescription": "The highest point in Shimla has a Hanuman temple and a tale from the Ramayana.",
+    "longDescription": "Jakhu Hill is the highest point in Shimla, about 2,450 metres up. A Hanuman temple sits at the top. Tradition says Hanuman rested here while carrying the Sanjeevani herb for Lakshman. Many monkeys live around the temple today. A tall Hanuman statue, 108 feet high, was put up in 2010. You can climb from The Ridge or take the ropeway.",
+    "narrationHint": "Hold your bags tight, the monkeys are bold."
+   },
+   "hi": {
+    "title": "जाखू पहाड़ी और विश्राम करते हनुमान",
+    "shortDescription": "शिमला की सबसे ऊँची जगह पर हनुमान मंदिर और रामायण की एक कथा है।",
+    "longDescription": "जाखू पहाड़ी शिमला की सबसे ऊँची जगह है, लगभग 2450 मीटर ऊपर। चोटी पर हनुमान मंदिर है। मान्यता है कि हनुमान जी लक्ष्मण के लिए संजीवनी बूटी ले जाते समय यहाँ रुके थे। आज मंदिर के आसपास बहुत से बंदर रहते हैं। 2010 में यहाँ हनुमान जी की 108 फुट ऊँची मूर्ति लगाई गई। रिज से पैदल चढ़ सकते हैं या रोपवे ले सकते हैं।"
+   }
+  },
+  "note": "Two sources for the legend: Maps of India and Bhakti Bharat (neither is Wikipedia; both opened). Statue: Wikipedia and Bhakti Bharat. Height: Himachal Tourism 2,445, Maps of India and Wikipedia text 2,455, so 'about 2,450'. Told as tradition. Ropeway wording from Himachal Tourism, may change. Temple is about 1.5 km from the Ridge.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "sport",
+  "tags": [
+   "shimla",
+   "annandale",
+   "durand-cup"
+  ],
+  "location": {
+   "lng": 77.1594,
+   "lat": 31.1125
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Annandale, Shimla (31°06′45″N 77°09′34″E)",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Annandale,_Shimla",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Annandale, where the Durand Cup began",
+    "shortDescription": "This flat ground in Shimla hosted the first Durand football tournament.",
+    "longDescription": "Annandale is the largest flat ground in Shimla, in a green valley. In British days it held fairs, polo and golf. The first Durand Football Tournament was played here in 1888. Today the ground is also used as a helipad. An Army Heritage Museum stands nearby.",
+    "narrationHint": "This flat green bowl is rare in Shimla's hills."
+   },
+   "hi": {
+    "title": "एनैंडेल, जहाँ दुरंड कप शुरू हुआ",
+    "shortDescription": "शिमला का यह समतल मैदान पहले दुरंड फुटबॉल टूर्नामेंट की जगह था।",
+    "longDescription": "एनैंडेल शिमला का सबसे बड़ा समतल मैदान है, जो हरी घाटी में है। अंग्रेज़ों के समय यहाँ मेले, पोलो और गोल्फ होते थे। पहला दुरंड फुटबॉल टूर्नामेंट 1888 में यहीं खेला गया था। आज यह मैदान हेलीपैड के रूप में भी काम आता है। पास में सेना का विरासत संग्रहालय है।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Himachal Tourism. Annandale is about 3 km from the Ridge.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "culture",
+  "tags": [
+   "shimla",
+   "museum",
+   "inverarm"
+  ],
+  "location": {
+   "lng": 77.1508,
+   "lat": 31.1033
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Himachal State Museum (31°06′12″N 77°09′03″E)",
+  "confidence": 0.85,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Himachal_State_Museum",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The State Museum in an old Raj house",
+    "shortDescription": "A British-era house on Inverarm Hill now holds the story of Himachal.",
+    "longDescription": "The Himachal State Museum sits in a British-era house called Inverarm. It was once a hot-season home for British officers. Today it keeps old paintings, stone images and carvings from the hills. Pahari miniature paintings are a highlight. It lies close to the Viceregal Lodge, so you can visit both on one trip.",
+    "narrationHint": "Pahari paintings are small, bright and full of detail."
+   },
+   "hi": {
+    "title": "राज के पुराने घर में राज्य संग्रहालय",
+    "shortDescription": "इनवरआर्म पहाड़ी का अंग्रेज़ों के समय का घर अब हिमाचल की कहानी सँजोए है।",
+    "longDescription": "हिमाचल राज्य संग्रहालय इनवरआर्म नाम के अंग्रेज़ों के समय के घर में है। यह कभी अंग्रेज़ अफसरों का गर्मियों का घर था। आज यहाँ पहाड़ों की पुरानी चित्रकला, पत्थर की मूर्तियाँ और नक्काशी रखी हैं। पहाड़ी लघु चित्र यहाँ की खास चीज़ हैं। यह वायसराय लॉज के पास है, इसलिए एक ही सैर में दोनों देख सकते हैं।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Incredible India. Opening year (1974) is Wikipedia only so not in text. 'Carvings' is Wikipedia only (wooden carvings); Incredible India says handicrafts. Hindi 'नक्काशी' ok. Museum is about 1 km west of the station.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "shimla",
+   "railway",
+   "toy-train",
+   "kalka-shimla-railway"
+  ],
+  "location": {
+   "lng": 77.1601,
+   "lat": 31.1025
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Shimla railway station (31.1025 N, 77.1601 E)",
+  "confidence": 0.93,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Kalka%E2%80%93Shimla_railway",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The toy train ends its climb here",
+    "shortDescription": "The Kalka-Shimla line gains about 1,400 metres to reach this station.",
+    "longDescription": "Shimla station is the end of the Kalka-Shimla railway. The narrow-gauge line is about 96 kilometres long. It starts at Kalka, 656 metres up, and ends here at 2,075 metres. It has 102 tunnels in use. The British built it to reach their summer capital. It opened in 1903 and is now a World Heritage site.",
+    "narrationHint": "Hear the toy train whistle from the hill below."
+   },
+   "hi": {
+    "title": "टॉय ट्रेन की चढ़ाई यहाँ खत्म होती है",
+    "shortDescription": "कालका-शिमला लाइन इस स्टेशन तक लगभग 1400 मीटर ऊपर चढ़ती है।",
+    "longDescription": "शिमला स्टेशन कालका-शिमला रेल लाइन का आखिरी स्टेशन है। यह छोटी पटरी की लाइन लगभग 96 किलोमीटर लंबी है। यह कालका से शुरू होती है, जो 656 मीटर ऊँचा है, और यहाँ 2075 मीटर पर खत्म होती है। इसमें 102 सुरंगें चालू हैं। अंग्रेज़ों ने इसे अपनी गर्मियों की राजधानी तक पहुँचने के लिए बनाया था। यह 1903 में खुली और अब विश्व धरोहर है।"
+   }
+  },
+  "note": "Two sources: Wikipedia and National Geographic (opened); 1903 also Live History India. Tunnel and bridge counts vary by source (103/107/102 and 864 to 988 bridges); only '102 in use' (Wikipedia + NatGeo agree) used; bridges left out. Station is about 1.5 km from the Ridge.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "shimla",
+   "simla-agreement",
+   "barnes-court",
+   "raj-bhavan"
+  ],
+  "location": {
+   "lng": 77.1811,
+   "lat": 31.0889
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "Wikipedia: Lok Bhavan (Raj Bhavan), Shimla / Barnes Court (31°05′20″N 77°10′52″E)",
+  "confidence": 0.88,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimla_Agreement",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Barnes Court and the Simla Agreement",
+    "shortDescription": "India and Pakistan signed their 1972 agreement in this old house.",
+    "longDescription": "Barnes Court is named after Edward Barnes, a British commander-in-chief. It is now the Governor's house. Here Indira Gandhi and Zulfikar Ali Bhutto signed the Simla Agreement after the 1971 war. The papers carry 2 July 1972. Reports say the signing came just after midnight, on 3 July.",
+    "narrationHint": "The Governor's house is a timber-framed Tudor-style building."
+   },
+   "hi": {
+    "title": "बार्न्स कोर्ट और शिमला समझौता",
+    "shortDescription": "1972 में भारत और पाकिस्तान ने इसी पुराने भवन में समझौते पर दस्तखत किए।",
+    "longDescription": "बार्न्स कोर्ट का नाम एक अंग्रेज़ सेनापति एडवर्ड बार्न्स पर पड़ा। अब यह हिमाचल के राज्यपाल का निवास है। यहीं इंदिरा गांधी और ज़ुल्फ़िकार अली भुट्टो ने 1971 के युद्ध के बाद शिमला समझौते पर दस्तखत किए। कागज़ों पर तारीख 2 जुलाई 1972 है। खबरों के अनुसार दस्तखत आधी रात के कुछ बाद, 3 जुलाई को हुए।"
+   }
+  },
+  "note": "Sources: Wikipedia (Simla Agreement, Lok Bhavan) and Outlook India; Dawn for the midnight time; Live History India for the 1971 war. Dawn does not name the venue, so venue rests on Wikipedia + Outlook. Kept neutral: no terms or later disputes (Pakistan 2025 suspension left out as dated news). Hindi 'खबरों के अनुसार' contains no site name. Barnes Court is about 2 km south of the Ridge, so a spot story at its pin.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "history",
+  "tags": [
+   "shimla",
+   "summer-capital",
+   "british-raj",
+   "area"
+  ],
+  "location": {
+   "lng": 77.175,
+   "lat": 31.1047
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia: The Ridge, Shimla centre point used for town-wide story",
+  "confidence": 0.9,
+  "sourceName": "Wikipedia",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Shimla",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Shimla, the summer capital of British India",
+    "shortDescription": "In 1864 Shimla became the hot-season seat of the British Indian government.",
+    "longDescription": "Shimla was a small hill place before the British made it their summer home. In 1864 it was declared the summer capital of British India. The Viceroy and the government moved up here to escape the heat of the plains. The Ridge, the Viceregal Lodge and the toy train all grew from that yearly move.",
+    "narrationHint": "Picture the whole government packing up each summer."
+   },
+   "hi": {
+    "title": "शिमला, ब्रिटिश भारत की गर्मियों की राजधानी",
+    "shortDescription": "1864 में शिमला अंग्रेज़ सरकार की गर्मियों की राजधानी बना।",
+    "longDescription": "अंग्रेज़ों के आने से पहले शिमला एक छोटी पहाड़ी बस्ती था। 1864 में इसे ब्रिटिश भारत की गर्मियों की राजधानी घोषित किया गया। वायसराय और सरकार मैदानों की गर्मी से बचने के लिए यहाँ आ जाते थे। रिज, वायसराय लॉज और टॉय ट्रेन इसी सालाना आने-जाने से बने।"
+   }
+  },
+  "note": "Two sources: Wikipedia and Live History India (1864), Victorian Web for the reason. Tagged area; coordinate is Ridge centre. 'Small hill settlement' claim is thin (no figure given); editor may soften. 'The Ridge ... grew from that yearly move' is an inference, not a direct claim of a source; edit if strict.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "food",
+  "tags": [
+   "shimla",
+   "veg",
+   "coffee-house"
+  ],
+  "location": {
+   "lng": 77.1708591,
+   "lat": 31.1053541
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Indian Coffee House, Mall Road",
+  "confidence": 0.82,
+  "sourceName": "ETV Bharat",
+  "sourceUrl": "https://etvbharat.com/english/bharat/indian-coffee-house-shimla-a-place-of-nostalgia-and-relaxation-for-pandit-nehru-and-narendra-modi/na20220530203855628628035",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Indian Coffee House on the Mall",
+    "shortDescription": "An old coffee house on Mall Road, said to date from 1957. Come for filter coffee and a dosa.",
+    "longDescription": "Indian Coffee House stands on Mall Road, near Scandal Point in Shimla. It is said to have opened in 1957. Staff say Jawaharlal Nehru and, years later, Narendra Modi both stopped here for coffee. It is a vegetarian place with an old school feel. Order the filter coffee with a masala dosa or a cutlet. Do not expect fancy rooms.",
+    "narrationHint": "Say it slowly, like a story from an old Shimla friend."
+   },
+   "hi": {
+    "title": "मॉल रोड पर इंडियन कॉफी हाउस",
+    "shortDescription": "मॉल रोड का एक पुराना कॉफी हाउस, जो 1957 का बताया जाता है। यहाँ फ़िल्टर कॉफी और डोसा मिलता है।",
+    "longDescription": "इंडियन कॉफी हाउस शिमला में स्कैंडल पॉइंट के पास, मॉल रोड पर है। कहा जाता है कि यह 1957 में खुला था। यहाँ के लोग बताते हैं कि जवाहरलाल नेहरू और बाद में नरेंद्र मोदी भी यहाँ कॉफी पीने आए थे। यह शाकाहारी जगह है और पुराने ढंग की है। फ़िल्टर कॉफी के साथ मसाला डोसा या कटलेट लीजिए। यहाँ आलीशान कमरों की उम्मीद मत रखिए।"
+   }
+  },
+  "note": "relaxed source rule: ETV Bharat (30 May 2022, news, founding 1957 per manager, visitors, uniforms) and Outlook Traveller (updated 10 May 2023, also says 1957). Recency source: travelcoffee.in blog dated 13 Aug 2026 shows it still open; traveltriangle (updated 1 Oct 2026) also lists it as fully vegetarian with filter coffee, masala dosa, cutlets. Nehru/Modi claims are staff words, hedged. The Federal (2021) said it was near closing in the Covid years, but 2026 pages show it open. OSM point is exact.",
+  "interestingness": 8.0
+ },
+ {
+  "category": "food",
+  "tags": [
+   "shimla",
+   "non-veg",
+   "himachali"
+  ],
+  "location": {
+   "lng": 77.1731231,
+   "lat": 31.1045979
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Himachali Rasoi, 54 Middle Bazaar",
+  "confidence": 0.78,
+  "sourceName": "Traveltriangle",
+  "sourceUrl": "http://traveltriangle.com/blog/restaurants-in-shimla/",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Himachali Rasoi for hill food on Middle Bazaar",
+    "shortDescription": "A small Middle Bazaar eatery that guides name for Himachali dishes. Try the siddu and chana madra.",
+    "longDescription": "Himachali Rasoi is on Middle Bazaar, just off Mall Road in Shimla. Travel guides name it for home style food from the hills. Order siddu, a steamed wheat bun with a filling, and chana madra, chickpeas cooked in yoghurt. A dham thali is also listed. One guide says it serves chha gosht, a mutton dish. Check the menu if you eat only vegetarian.",
+    "narrationHint": "Keep the tone warm and simple, like a food tip from a local."
+   },
+   "hi": {
+    "title": "मिडिल बाज़ार में हिमाचली रसोई",
+    "shortDescription": "मिडिल बाज़ार की एक छोटी जगह, जिसे गाइड हिमाचली पकवानों के लिए बताते हैं। सिद्धू और चना मद्रा आज़माइए।",
+    "longDescription": "हिमाचली रसोई शिमला में मॉल रोड के पास, मिडिल बाज़ार में है। घूमने के गाइड इसे पहाड़ी घर जैसे खाने के लिए बताते हैं। सिद्धू मँगवाइए, जो भाप में पकी गेहूँ की भरवाँ रोटी है। साथ में चना मद्रा लीजिए, जो दही में पके चने हैं। धाम थाली भी बताई जाती है। एक गाइड के अनुसार यहाँ छा गोश्त भी मिलता है। सिर्फ़ शाकाहारी खाते हों तो मेनू देख लीजिए।"
+   }
+  },
+  "note": "relaxed source rule: Traveltriangle (updated 1 Oct 2026, shows still running; blog) and The Hosteller blog (19 Nov 2024). WanderOn (2 Feb 2024) adds babru and chha gosht, which is why tagged non-veg; Himachali Rasoi has no founding year in any source, so none given. OSM exact point at 54 Middle Bazaar. Weak point: all three sources are blogs, no newspaper.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "shimla",
+   "non-veg",
+   "ridge",
+   "himachal-tourism"
+  ],
+  "location": {
+   "lng": 77.1752833,
+   "lat": 31.1047906
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for The Ridge, Shimla (no OSM point found for Ashiana)",
+  "confidence": 0.78,
+  "sourceName": "Tribune India",
+  "sourceUrl": "https://www.tribuneindia.com/news/archive/himachal/ashiana-goofa-to-remain-with-hptdc-sc-565253",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Ashiana and Goofa, the round building on the Ridge",
+    "shortDescription": "Two restaurants in one building on the Ridge, run by Himachal Tourism. Try the chicken anardana.",
+    "longDescription": "On the Ridge in Shimla, near the Gaiety Theatre, stands a round building with two restaurants. Ashiana is on top and Goofa is in the basement. Himachal Tourism runs them. Ashiana is said to give wide views of the city. Guides name chicken anardana, a Himachali dish, as the house special. A Himachali thali is also listed. Both places serve meat and have a bar.",
+    "narrationHint": "Sound curious, as if pointing out the building."
+   },
+   "hi": {
+    "title": "रिज पर गोल इमारत में आशियाना और गुफ़ा",
+    "shortDescription": "रिज पर एक ही इमारत में दो रेस्टोरेंट, जिन्हें हिमाचल पर्यटन चलाता है। चिकन अनारदाना आज़माइए।",
+    "longDescription": "शिमला में रिज पर, गेयटी थिएटर के पास, एक गोल इमारत है जिसमें दो रेस्टोरेंट हैं। ऊपर आशियाना है और नीचे तहखाने में गुफ़ा है। इन्हें हिमाचल पर्यटन चलाता है। कहा जाता है कि आशियाना से शहर का खुला नज़ारा दिखता है। गाइड चिकन अनारदाना को यहाँ की ख़ास हिमाचली डिश बताते हैं। हिमाचली थाली भी बताई जाती है। दोनों जगह मांसाहारी खाना मिलता है और बार भी है।"
+   }
+  },
+  "note": "relaxed source rule: Tribune India (28 Mar 2018, old, only confirms Ridge and HPTDC) and SOTC (undated); recency source Traveltriangle (updated 1 Oct 2026, blog) shows it running; HPTDC official page (undated) lists a bar. Non-veg tag from chicken anardana. No founding year found, none given. Coordinate is approximate (Ridge centre, no OSM point for Ashiana). Note the HPTDC page has a wrong Dharamshala address in contact section.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "shimla",
+   "veg",
+   "chole-bhature",
+   "lakkar-bazaar"
+  ],
+  "location": {
+   "lng": 77.1772927,
+   "lat": 31.1055597
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Lakkar Bazaar Road (no OSM point found for the shop)",
+  "confidence": 0.78,
+  "sourceName": "Tribune India",
+  "sourceUrl": "https://www.tribuneindia.com/news/lifestyle/whats-hot-the-famous-chole-bhature-of-sita-ram-and-sons-in-shimla/amp",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Sita Ram and Sons, chole bhature in Lakkar Bazaar",
+    "shortDescription": "A well-known Lakkar Bazaar eating joint for chole bhature. Locals and visitors queue for it.",
+    "longDescription": "Sita Ram and Sons is in Lakkar Bazaar, on the slope below the Ridge in Shimla. Local press calls it one of the oldest eating joints in town. It is known for chole bhature, and guides also praise its chana with lucchi, a thin fried bread. Actors Preity Zinta and Anupam Kher are said to be fans. Go in the morning or at lunch, as queues are common.",
+    "narrationHint": "Light and friendly, like a tip for a hungry traveller."
+   },
+   "hi": {
+    "title": "लकड़ी बाज़ार में सीताराम एंड संस के छोले भटूरे",
+    "shortDescription": "लकड़ी बाज़ार की एक जानी-मानी खाने की जगह, जो छोले भटूरे के लिए मशहूर है। यहाँ अक्सर कतार लगती है।",
+    "longDescription": "सीताराम एंड संस शिमला में रिज के नीचे ढलान पर, लकड़ी बाज़ार में है। स्थानीय अख़बार इसे शहर की सबसे पुरानी खाने की जगहों में गिनते हैं। यह छोले भटूरे के लिए जानी जाती है। गाइड यहाँ के चने और लुच्ची की भी तारीफ़ करते हैं, जो पतली तली हुई रोटी है। कहा जाता है कि अभिनेता प्रीति ज़िंटा और अनुपम खेर भी यहाँ के प्रशंसक हैं। सुबह या दोपहर के खाने के समय जाइए, क्योंकि कतार आम बात है।"
+   }
+  },
+  "note": "relaxed source rule: Tribune India (updated 7 Apr 2025, news; founding year not given) and Traveltriangle blog (updated 1 Oct 2026, shows it running). The Hosteller (19 Nov 2024) agrees on chana lucchi. No founding year or owner claim used because sources disagree or are silent. Veg tag assumed from chole bhature, no source mentions meat. Coordinate approximate (Lakkar Bazaar road; no OSM point for the shop). Hours (about 10 to 4, runs out early) from guides only, left out of text.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "highway",
+   "nh5",
+   "history",
+   "hindustan-tibet-road",
+   "shimla"
+  ],
+  "location": {
+   "lng": 77.09109,
+   "lat": 30.87301
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia Barog point (about the middle of the 122 km road)",
+  "confidence": 0.85,
+  "sourceName": "The Tribune",
+  "sourceUrl": "https://www.tribuneindia.com/2000/20000624/windows/main5.htm",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "The old Hindustan-Tibet Road",
+    "shortDescription": "This road began as part of a British road meant to reach Tibet. The Shimla climb was its first part.",
+    "longDescription": "This road began as part of the old Hindustan-Tibet Road. Lord Dalhousie, the British Governor-General, wanted a road from the plains up past Shimla and on towards Tibet, to help trade. Work on the climb from Kalka to Shimla started around 1850. The upper part of that road, past Shimla, stayed a narrow mule path for a long time.",
+    "narrationHint": "Calm, like telling a short piece of history."
+   },
+   "hi": {
+    "title": "पुरानी हिंदुस्तान-तिब्बत सड़क",
+    "shortDescription": "यह सड़क अंग्रेज़ों की एक बड़ी सड़क का पहला हिस्सा थी। वह सड़क तिब्बत तक जानी थी।",
+    "longDescription": "यह सड़क पुरानी हिंदुस्तान-तिब्बत सड़क का हिस्सा है। अंग्रेज़ गवर्नर-जनरल लॉर्ड डलहौज़ी चाहते थे कि मैदानों से शिमला होकर तिब्बत की ओर एक सड़क जाए। इससे व्यापार बढ़ता। कालका से शिमला की चढ़ाई का काम करीब 1850 में शुरू हुआ। शिमला से आगे की सड़क लंबे समय तक एक पतला खच्चर रास्ता ही रही।"
+   }
+  },
+  "note": "Sources: Tribune 2000 and Tribune 2012 (two different articles), plus IANS 2026 for the Parwanoo line. Doubt: start year is 1849 or June 1850 depending on source, so text says 'around 1850'. Tribune items are the same outlet; IANS is independent. Told as whole-road.",
+  "routeLine": [
+   [
+    76.77939,
+    30.7333
+   ],
+   [
+    76.79098,
+    30.74053
+   ],
+   [
+    76.80099,
+    30.72951
+   ],
+   [
+    76.81573,
+    30.71467
+   ],
+   [
+    76.82085,
+    30.71268
+   ],
+   [
+    76.82516,
+    30.71167
+   ],
+   [
+    76.83106,
+    30.7083
+   ],
+   [
+    76.83488,
+    30.70766
+   ],
+   [
+    76.83617,
+    30.70788
+   ],
+   [
+    76.84589,
+    30.71262
+   ],
+   [
+    76.85365,
+    30.71113
+   ],
+   [
+    76.86462,
+    30.70734
+   ],
+   [
+    76.87361,
+    30.70727
+   ],
+   [
+    76.87597,
+    30.71218
+   ],
+   [
+    76.89385,
+    30.73313
+   ],
+   [
+    76.89785,
+    30.73893
+   ],
+   [
+    76.90232,
+    30.74399
+   ],
+   [
+    76.904,
+    30.74699
+   ],
+   [
+    76.90479,
+    30.75575
+   ],
+   [
+    76.90447,
+    30.76117
+   ],
+   [
+    76.90765,
+    30.77416
+   ],
+   [
+    76.91579,
+    30.78948
+   ],
+   [
+    76.91508,
+    30.79271
+   ],
+   [
+    76.91662,
+    30.79677
+   ],
+   [
+    76.9148,
+    30.79951
+   ],
+   [
+    76.91485,
+    30.80264
+   ],
+   [
+    76.91617,
+    30.80561
+   ],
+   [
+    76.91765,
+    30.81277
+   ],
+   [
+    76.9231,
+    30.82202
+   ],
+   [
+    76.92406,
+    30.82452
+   ],
+   [
+    76.92526,
+    30.82583
+   ],
+   [
+    76.93008,
+    30.82815
+   ],
+   [
+    76.93848,
+    30.83599
+   ],
+   [
+    76.94074,
+    30.83893
+   ],
+   [
+    76.94237,
+    30.83872
+   ],
+   [
+    76.94548,
+    30.84073
+   ],
+   [
+    76.94689,
+    30.84058
+   ],
+   [
+    76.94845,
+    30.8412
+   ],
+   [
+    76.94944,
+    30.84081
+   ],
+   [
+    76.95036,
+    30.84141
+   ],
+   [
+    76.95353,
+    30.83947
+   ],
+   [
+    76.95749,
+    30.84098
+   ],
+   [
+    76.95918,
+    30.84061
+   ],
+   [
+    76.96052,
+    30.83947
+   ],
+   [
+    76.96175,
+    30.83943
+   ],
+   [
+    76.96207,
+    30.83864
+   ],
+   [
+    76.96394,
+    30.83827
+   ],
+   [
+    76.96397,
+    30.83738
+   ],
+   [
+    76.9653,
+    30.83687
+   ],
+   [
+    76.96615,
+    30.83731
+   ],
+   [
+    76.96612,
+    30.83827
+   ],
+   [
+    76.96718,
+    30.83953
+   ],
+   [
+    76.96767,
+    30.83763
+   ],
+   [
+    76.96837,
+    30.83694
+   ],
+   [
+    76.96953,
+    30.8372
+   ],
+   [
+    76.9699,
+    30.83807
+   ],
+   [
+    76.97073,
+    30.83784
+   ],
+   [
+    76.97127,
+    30.83867
+   ],
+   [
+    76.9729,
+    30.83844
+   ],
+   [
+    76.97396,
+    30.83897
+   ],
+   [
+    76.97471,
+    30.83872
+   ],
+   [
+    76.9746,
+    30.8374
+   ],
+   [
+    76.97656,
+    30.83632
+   ],
+   [
+    76.97832,
+    30.8367
+   ],
+   [
+    76.9796,
+    30.83616
+   ],
+   [
+    76.98251,
+    30.83636
+   ],
+   [
+    76.98484,
+    30.83507
+   ],
+   [
+    76.98659,
+    30.83667
+   ],
+   [
+    76.98767,
+    30.83617
+   ],
+   [
+    76.9885,
+    30.83647
+   ],
+   [
+    76.98829,
+    30.83785
+   ],
+   [
+    76.98909,
+    30.83868
+   ],
+   [
+    76.98893,
+    30.83983
+   ],
+   [
+    76.99,
+    30.84079
+   ],
+   [
+    76.9919,
+    30.8408
+   ],
+   [
+    76.99295,
+    30.84184
+   ],
+   [
+    76.99128,
+    30.84377
+   ],
+   [
+    76.99321,
+    30.844
+   ],
+   [
+    76.99518,
+    30.846
+   ],
+   [
+    76.99438,
+    30.84717
+   ],
+   [
+    76.99309,
+    30.84777
+   ],
+   [
+    76.99462,
+    30.84898
+   ],
+   [
+    76.99453,
+    30.85133
+   ],
+   [
+    76.99713,
+    30.8507
+   ],
+   [
+    76.99925,
+    30.85281
+   ],
+   [
+    77.00145,
+    30.85269
+   ],
+   [
+    77.00238,
+    30.8533
+   ],
+   [
+    77.00148,
+    30.85625
+   ],
+   [
+    76.99986,
+    30.85753
+   ],
+   [
+    77.0009,
+    30.85831
+   ],
+   [
+    77.00051,
+    30.85936
+   ],
+   [
+    77.00107,
+    30.86028
+   ],
+   [
+    76.99902,
+    30.86189
+   ],
+   [
+    77.00166,
+    30.86419
+   ],
+   [
+    77.00089,
+    30.86499
+   ],
+   [
+    76.99953,
+    30.86454
+   ],
+   [
+    76.99704,
+    30.86582
+   ],
+   [
+    76.99834,
+    30.8664
+   ],
+   [
+    76.99902,
+    30.86738
+   ],
+   [
+    76.99902,
+    30.86862
+   ],
+   [
+    76.99812,
+    30.86978
+   ],
+   [
+    76.99865,
+    30.87103
+   ],
+   [
+    76.99566,
+    30.87154
+   ],
+   [
+    76.99714,
+    30.87299
+   ],
+   [
+    76.99697,
+    30.87415
+   ],
+   [
+    76.9945,
+    30.87496
+   ],
+   [
+    76.99402,
+    30.8772
+   ],
+   [
+    76.99449,
+    30.87756
+   ],
+   [
+    76.99638,
+    30.87624
+   ],
+   [
+    76.99912,
+    30.8759
+   ],
+   [
+    77.00041,
+    30.87484
+   ],
+   [
+    77.00146,
+    30.8751
+   ],
+   [
+    77.00233,
+    30.87415
+   ],
+   [
+    77.003,
+    30.87499
+   ],
+   [
+    77.00213,
+    30.87685
+   ],
+   [
+    77.00272,
+    30.87772
+   ],
+   [
+    77.00169,
+    30.87856
+   ],
+   [
+    77.00204,
+    30.8796
+   ],
+   [
+    77.00026,
+    30.88249
+   ],
+   [
+    77.00075,
+    30.88351
+   ],
+   [
+    76.99917,
+    30.88468
+   ],
+   [
+    76.99875,
+    30.88625
+   ],
+   [
+    76.9976,
+    30.88724
+   ],
+   [
+    76.9973,
+    30.89105
+   ],
+   [
+    76.99908,
+    30.8903
+   ],
+   [
+    76.9998,
+    30.88855
+   ],
+   [
+    77.00129,
+    30.88888
+   ],
+   [
+    77.00191,
+    30.88751
+   ],
+   [
+    77.00401,
+    30.88756
+   ],
+   [
+    77.0051,
+    30.88644
+   ],
+   [
+    77.00636,
+    30.8865
+   ],
+   [
+    77.00598,
+    30.88978
+   ],
+   [
+    77.00311,
+    30.89413
+   ],
+   [
+    77.00339,
+    30.89602
+   ],
+   [
+    77.00414,
+    30.89656
+   ],
+   [
+    77.00352,
+    30.89826
+   ],
+   [
+    77.00464,
+    30.8995
+   ],
+   [
+    77.00745,
+    30.89719
+   ],
+   [
+    77.00773,
+    30.89602
+   ],
+   [
+    77.00906,
+    30.89577
+   ],
+   [
+    77.01047,
+    30.89652
+   ],
+   [
+    77.01083,
+    30.89811
+   ],
+   [
+    77.01345,
+    30.89869
+   ],
+   [
+    77.01448,
+    30.89801
+   ],
+   [
+    77.01536,
+    30.89596
+   ],
+   [
+    77.01486,
+    30.90126
+   ],
+   [
+    77.01583,
+    30.90202
+   ],
+   [
+    77.01775,
+    30.9024
+   ],
+   [
+    77.02125,
+    30.89943
+   ],
+   [
+    77.02518,
+    30.90008
+   ],
+   [
+    77.02699,
+    30.89904
+   ],
+   [
+    77.02891,
+    30.89888
+   ],
+   [
+    77.03024,
+    30.89722
+   ],
+   [
+    77.03375,
+    30.89463
+   ],
+   [
+    77.03794,
+    30.89355
+   ],
+   [
+    77.03879,
+    30.89263
+   ],
+   [
+    77.04014,
+    30.89294
+   ],
+   [
+    77.04206,
+    30.89019
+   ],
+   [
+    77.04363,
+    30.88955
+   ],
+   [
+    77.04487,
+    30.88975
+   ],
+   [
+    77.04611,
+    30.89194
+   ],
+   [
+    77.04545,
+    30.89301
+   ],
+   [
+    77.04596,
+    30.8935
+   ],
+   [
+    77.04992,
+    30.89174
+   ],
+   [
+    77.05098,
+    30.89012
+   ],
+   [
+    77.05221,
+    30.89026
+   ],
+   [
+    77.05496,
+    30.88906
+   ],
+   [
+    77.05603,
+    30.88787
+   ],
+   [
+    77.05782,
+    30.88826
+   ],
+   [
+    77.05961,
+    30.88962
+   ],
+   [
+    77.06133,
+    30.88824
+   ],
+   [
+    77.06255,
+    30.88883
+   ],
+   [
+    77.06393,
+    30.88799
+   ],
+   [
+    77.06626,
+    30.88814
+   ],
+   [
+    77.06735,
+    30.8896
+   ],
+   [
+    77.06954,
+    30.88833
+   ],
+   [
+    77.06946,
+    30.88628
+   ],
+   [
+    77.07136,
+    30.88722
+   ],
+   [
+    77.07343,
+    30.88629
+   ],
+   [
+    77.07353,
+    30.88369
+   ],
+   [
+    77.07446,
+    30.88314
+   ],
+   [
+    77.07457,
+    30.88248
+   ],
+   [
+    77.07677,
+    30.88296
+   ],
+   [
+    77.07785,
+    30.88135
+   ],
+   [
+    77.07916,
+    30.88101
+   ],
+   [
+    77.07963,
+    30.87963
+   ],
+   [
+    77.08146,
+    30.88011
+   ],
+   [
+    77.08243,
+    30.87918
+   ],
+   [
+    77.08348,
+    30.87906
+   ],
+   [
+    77.08393,
+    30.87802
+   ],
+   [
+    77.08528,
+    30.87733
+   ],
+   [
+    77.08548,
+    30.87568
+   ],
+   [
+    77.08832,
+    30.87512
+   ],
+   [
+    77.08982,
+    30.87278
+   ],
+   [
+    77.09124,
+    30.87304
+   ],
+   [
+    77.09221,
+    30.87197
+   ],
+   [
+    77.09353,
+    30.87191
+   ],
+   [
+    77.09628,
+    30.86978
+   ],
+   [
+    77.10113,
+    30.86871
+   ],
+   [
+    77.10152,
+    30.86991
+   ],
+   [
+    77.09961,
+    30.87104
+   ],
+   [
+    77.10024,
+    30.87289
+   ],
+   [
+    77.09849,
+    30.87382
+   ],
+   [
+    77.09835,
+    30.87546
+   ],
+   [
+    77.09694,
+    30.8752
+   ],
+   [
+    77.09637,
+    30.8757
+   ],
+   [
+    77.09699,
+    30.87864
+   ],
+   [
+    77.09624,
+    30.88008
+   ],
+   [
+    77.09357,
+    30.88058
+   ],
+   [
+    77.09328,
+    30.88158
+   ],
+   [
+    77.09144,
+    30.88234
+   ],
+   [
+    77.09159,
+    30.88508
+   ],
+   [
+    77.08972,
+    30.88562
+   ],
+   [
+    77.08966,
+    30.88656
+   ],
+   [
+    77.08847,
+    30.8879
+   ],
+   [
+    77.08687,
+    30.88729
+   ],
+   [
+    77.08603,
+    30.88824
+   ],
+   [
+    77.08399,
+    30.88918
+   ],
+   [
+    77.08424,
+    30.88963
+   ],
+   [
+    77.0866,
+    30.89003
+   ],
+   [
+    77.08722,
+    30.89058
+   ],
+   [
+    77.09151,
+    30.89149
+   ],
+   [
+    77.09289,
+    30.89509
+   ],
+   [
+    77.09162,
+    30.89675
+   ],
+   [
+    77.09032,
+    30.89751
+   ],
+   [
+    77.09051,
+    30.8986
+   ],
+   [
+    77.08965,
+    30.89946
+   ],
+   [
+    77.09013,
+    30.90023
+   ],
+   [
+    77.09153,
+    30.90084
+   ],
+   [
+    77.08934,
+    30.90225
+   ],
+   [
+    77.09021,
+    30.90332
+   ],
+   [
+    77.08948,
+    30.90391
+   ],
+   [
+    77.08925,
+    30.9059
+   ],
+   [
+    77.09109,
+    30.90579
+   ],
+   [
+    77.09247,
+    30.90628
+   ],
+   [
+    77.09352,
+    30.90851
+   ],
+   [
+    77.09346,
+    30.9108
+   ],
+   [
+    77.09438,
+    30.91075
+   ],
+   [
+    77.09553,
+    30.90984
+   ],
+   [
+    77.09622,
+    30.9104
+   ],
+   [
+    77.09741,
+    30.91044
+   ],
+   [
+    77.09821,
+    30.91151
+   ],
+   [
+    77.0973,
+    30.91277
+   ],
+   [
+    77.09555,
+    30.91225
+   ],
+   [
+    77.09466,
+    30.91313
+   ],
+   [
+    77.09198,
+    30.91315
+   ],
+   [
+    77.09153,
+    30.91404
+   ],
+   [
+    77.08825,
+    30.91489
+   ],
+   [
+    77.08815,
+    30.91546
+   ],
+   [
+    77.09092,
+    30.91603
+   ],
+   [
+    77.09489,
+    30.91897
+   ],
+   [
+    77.09572,
+    30.92023
+   ],
+   [
+    77.09524,
+    30.92205
+   ],
+   [
+    77.09705,
+    30.92323
+   ],
+   [
+    77.09799,
+    30.92314
+   ],
+   [
+    77.09921,
+    30.92375
+   ],
+   [
+    77.10397,
+    30.92248
+   ],
+   [
+    77.10537,
+    30.92329
+   ],
+   [
+    77.10712,
+    30.92553
+   ],
+   [
+    77.11185,
+    30.92302
+   ],
+   [
+    77.11266,
+    30.92652
+   ],
+   [
+    77.11433,
+    30.92751
+   ],
+   [
+    77.11517,
+    30.92889
+   ],
+   [
+    77.11755,
+    30.92785
+   ],
+   [
+    77.11896,
+    30.92847
+   ],
+   [
+    77.12271,
+    30.92643
+   ],
+   [
+    77.12446,
+    30.92804
+   ],
+   [
+    77.12447,
+    30.92879
+   ],
+   [
+    77.12736,
+    30.92808
+   ],
+   [
+    77.12697,
+    30.93046
+   ],
+   [
+    77.13112,
+    30.93168
+   ],
+   [
+    77.13126,
+    30.93294
+   ],
+   [
+    77.13273,
+    30.93351
+   ],
+   [
+    77.13318,
+    30.93582
+   ],
+   [
+    77.1315,
+    30.93678
+   ],
+   [
+    77.13293,
+    30.93832
+   ],
+   [
+    77.132,
+    30.93945
+   ],
+   [
+    77.1322,
+    30.94032
+   ],
+   [
+    77.13165,
+    30.94122
+   ],
+   [
+    77.12723,
+    30.9433
+   ],
+   [
+    77.12672,
+    30.94404
+   ],
+   [
+    77.1276,
+    30.94557
+   ],
+   [
+    77.12699,
+    30.9469
+   ],
+   [
+    77.12454,
+    30.94634
+   ],
+   [
+    77.12428,
+    30.94791
+   ],
+   [
+    77.12254,
+    30.94919
+   ],
+   [
+    77.12363,
+    30.94992
+   ],
+   [
+    77.12384,
+    30.95117
+   ],
+   [
+    77.1231,
+    30.95164
+   ],
+   [
+    77.12186,
+    30.95136
+   ],
+   [
+    77.12264,
+    30.95298
+   ],
+   [
+    77.1206,
+    30.95377
+   ],
+   [
+    77.1204,
+    30.95559
+   ],
+   [
+    77.11825,
+    30.95691
+   ],
+   [
+    77.11665,
+    30.95645
+   ],
+   [
+    77.11552,
+    30.95696
+   ],
+   [
+    77.11356,
+    30.95475
+   ],
+   [
+    77.11261,
+    30.9568
+   ],
+   [
+    77.11027,
+    30.95751
+   ],
+   [
+    77.11128,
+    30.95833
+   ],
+   [
+    77.11165,
+    30.95941
+   ],
+   [
+    77.11362,
+    30.96098
+   ],
+   [
+    77.10997,
+    30.96197
+   ],
+   [
+    77.1091,
+    30.96326
+   ],
+   [
+    77.10763,
+    30.96348
+   ],
+   [
+    77.10732,
+    30.96511
+   ],
+   [
+    77.10778,
+    30.96689
+   ],
+   [
+    77.10532,
+    30.96891
+   ],
+   [
+    77.10633,
+    30.96979
+   ],
+   [
+    77.1073,
+    30.96976
+   ],
+   [
+    77.10779,
+    30.97069
+   ],
+   [
+    77.10956,
+    30.97134
+   ],
+   [
+    77.11044,
+    30.9729
+   ],
+   [
+    77.11143,
+    30.97318
+   ],
+   [
+    77.11075,
+    30.9739
+   ],
+   [
+    77.10888,
+    30.97405
+   ],
+   [
+    77.10848,
+    30.97495
+   ],
+   [
+    77.11024,
+    30.97768
+   ],
+   [
+    77.1114,
+    30.97825
+   ],
+   [
+    77.11213,
+    30.97983
+   ],
+   [
+    77.11151,
+    30.98029
+   ],
+   [
+    77.11001,
+    30.97986
+   ],
+   [
+    77.10913,
+    30.98164
+   ],
+   [
+    77.10717,
+    30.98069
+   ],
+   [
+    77.10664,
+    30.98084
+   ],
+   [
+    77.10745,
+    30.9829
+   ],
+   [
+    77.10714,
+    30.98382
+   ],
+   [
+    77.10651,
+    30.98429
+   ],
+   [
+    77.10485,
+    30.98402
+   ],
+   [
+    77.10269,
+    30.98522
+   ],
+   [
+    77.10309,
+    30.98666
+   ],
+   [
+    77.10188,
+    30.98767
+   ],
+   [
+    77.10189,
+    30.98923
+   ],
+   [
+    77.10135,
+    30.98974
+   ],
+   [
+    77.09738,
+    30.98814
+   ],
+   [
+    77.09604,
+    30.98805
+   ],
+   [
+    77.09599,
+    30.98964
+   ],
+   [
+    77.09445,
+    30.99002
+   ],
+   [
+    77.09385,
+    30.99116
+   ],
+   [
+    77.0918,
+    30.99105
+   ],
+   [
+    77.09164,
+    30.99372
+   ],
+   [
+    77.09345,
+    30.99572
+   ],
+   [
+    77.0912,
+    30.99682
+   ],
+   [
+    77.08924,
+    30.99706
+   ],
+   [
+    77.08925,
+    30.99803
+   ],
+   [
+    77.0915,
+    31.0001
+   ],
+   [
+    77.08939,
+    31.00174
+   ],
+   [
+    77.08925,
+    31.00261
+   ],
+   [
+    77.08813,
+    31.00317
+   ],
+   [
+    77.0882,
+    31.0037
+   ],
+   [
+    77.08957,
+    31.00555
+   ],
+   [
+    77.09122,
+    31.0065
+   ],
+   [
+    77.09104,
+    31.00843
+   ],
+   [
+    77.09273,
+    31.00869
+   ],
+   [
+    77.09401,
+    31.00792
+   ],
+   [
+    77.09534,
+    31.00842
+   ],
+   [
+    77.09699,
+    31.00737
+   ],
+   [
+    77.0979,
+    31.00866
+   ],
+   [
+    77.10043,
+    31.00965
+   ],
+   [
+    77.10036,
+    31.01099
+   ],
+   [
+    77.10183,
+    31.01286
+   ],
+   [
+    77.10212,
+    31.01451
+   ],
+   [
+    77.10156,
+    31.01553
+   ],
+   [
+    77.10009,
+    31.01586
+   ],
+   [
+    77.09911,
+    31.01668
+   ],
+   [
+    77.1017,
+    31.0197
+   ],
+   [
+    77.10075,
+    31.02087
+   ],
+   [
+    77.1037,
+    31.02254
+   ],
+   [
+    77.10599,
+    31.02558
+   ],
+   [
+    77.10762,
+    31.02586
+   ],
+   [
+    77.10329,
+    31.03072
+   ],
+   [
+    77.10648,
+    31.03159
+   ],
+   [
+    77.10688,
+    31.03267
+   ],
+   [
+    77.1094,
+    31.03402
+   ],
+   [
+    77.11562,
+    31.0323
+   ],
+   [
+    77.11811,
+    31.03381
+   ],
+   [
+    77.11955,
+    31.0337
+   ],
+   [
+    77.11981,
+    31.03445
+   ],
+   [
+    77.12088,
+    31.03497
+   ],
+   [
+    77.12144,
+    31.03646
+   ],
+   [
+    77.12051,
+    31.03801
+   ],
+   [
+    77.121,
+    31.03983
+   ],
+   [
+    77.12282,
+    31.0393
+   ],
+   [
+    77.12512,
+    31.04003
+   ],
+   [
+    77.12733,
+    31.04218
+   ],
+   [
+    77.1278,
+    31.04388
+   ],
+   [
+    77.13031,
+    31.04518
+   ],
+   [
+    77.13241,
+    31.04728
+   ],
+   [
+    77.13418,
+    31.05083
+   ],
+   [
+    77.13623,
+    31.05277
+   ],
+   [
+    77.13494,
+    31.05392
+   ],
+   [
+    77.13453,
+    31.05606
+   ],
+   [
+    77.13354,
+    31.0574
+   ],
+   [
+    77.13142,
+    31.05786
+   ],
+   [
+    77.13183,
+    31.05959
+   ],
+   [
+    77.13134,
+    31.06085
+   ],
+   [
+    77.1322,
+    31.06153
+   ],
+   [
+    77.13226,
+    31.06338
+   ],
+   [
+    77.1331,
+    31.06458
+   ],
+   [
+    77.13205,
+    31.06539
+   ],
+   [
+    77.13375,
+    31.06681
+   ],
+   [
+    77.13254,
+    31.06901
+   ],
+   [
+    77.13052,
+    31.07029
+   ],
+   [
+    77.13213,
+    31.07129
+   ],
+   [
+    77.13453,
+    31.0713
+   ],
+   [
+    77.13532,
+    31.07286
+   ],
+   [
+    77.13843,
+    31.07361
+   ],
+   [
+    77.13963,
+    31.07704
+   ],
+   [
+    77.13964,
+    31.07858
+   ],
+   [
+    77.13855,
+    31.0801
+   ],
+   [
+    77.13902,
+    31.08129
+   ],
+   [
+    77.13814,
+    31.08307
+   ],
+   [
+    77.1404,
+    31.08581
+   ],
+   [
+    77.14079,
+    31.08819
+   ],
+   [
+    77.13865,
+    31.08921
+   ],
+   [
+    77.1389,
+    31.09002
+   ],
+   [
+    77.13747,
+    31.08989
+   ],
+   [
+    77.13699,
+    31.09039
+   ],
+   [
+    77.13787,
+    31.09193
+   ],
+   [
+    77.13647,
+    31.09299
+   ],
+   [
+    77.13697,
+    31.09429
+   ],
+   [
+    77.13889,
+    31.09391
+   ],
+   [
+    77.13948,
+    31.0942
+   ],
+   [
+    77.13778,
+    31.09575
+   ],
+   [
+    77.13842,
+    31.09648
+   ],
+   [
+    77.13826,
+    31.09716
+   ],
+   [
+    77.13995,
+    31.09692
+   ],
+   [
+    77.13978,
+    31.09772
+   ],
+   [
+    77.14203,
+    31.09841
+   ],
+   [
+    77.14224,
+    31.09953
+   ],
+   [
+    77.14142,
+    31.1002
+   ],
+   [
+    77.14227,
+    31.10154
+   ],
+   [
+    77.14367,
+    31.10227
+   ],
+   [
+    77.1455,
+    31.10135
+   ],
+   [
+    77.14651,
+    31.10196
+   ],
+   [
+    77.14823,
+    31.10133
+   ],
+   [
+    77.14902,
+    31.10187
+   ],
+   [
+    77.15104,
+    31.1009
+   ],
+   [
+    77.15246,
+    31.10195
+   ],
+   [
+    77.15244,
+    31.10258
+   ],
+   [
+    77.15328,
+    31.10283
+   ],
+   [
+    77.15458,
+    31.10262
+   ],
+   [
+    77.15841,
+    31.10326
+   ],
+   [
+    77.16072,
+    31.10294
+   ],
+   [
+    77.16115,
+    31.10364
+   ],
+   [
+    77.16303,
+    31.10424
+   ],
+   [
+    77.164,
+    31.10562
+   ],
+   [
+    77.1656,
+    31.10633
+   ],
+   [
+    77.16487,
+    31.1092
+   ],
+   [
+    77.16572,
+    31.10964
+   ],
+   [
+    77.1671,
+    31.10849
+   ],
+   [
+    77.16827,
+    31.10883
+   ],
+   [
+    77.16921,
+    31.10739
+   ],
+   [
+    77.17145,
+    31.10717
+   ],
+   [
+    77.17248,
+    31.10634
+   ],
+   [
+    77.17519,
+    31.10583
+   ],
+   [
+    77.17988,
+    31.1081
+   ],
+   [
+    77.18215,
+    31.10829
+   ],
+   [
+    77.18349,
+    31.10752
+   ],
+   [
+    77.18334,
+    31.10645
+   ],
+   [
+    77.18607,
+    31.1049
+   ],
+   [
+    77.18615,
+    31.1064
+   ],
+   [
+    77.18769,
+    31.10627
+   ],
+   [
+    77.18841,
+    31.10716
+   ],
+   [
+    77.18903,
+    31.10711
+   ],
+   [
+    77.19051,
+    31.10448
+   ],
+   [
+    77.19307,
+    31.10376
+   ],
+   [
+    77.1884,
+    31.10069
+   ],
+   [
+    77.18706,
+    31.09631
+   ],
+   [
+    77.18716,
+    31.09503
+   ],
+   [
+    77.18601,
+    31.09552
+   ],
+   [
+    77.18527,
+    31.09715
+   ],
+   [
+    77.18418,
+    31.09766
+   ],
+   [
+    77.18393,
+    31.09663
+   ],
+   [
+    77.18279,
+    31.09546
+   ],
+   [
+    77.18117,
+    31.09568
+   ],
+   [
+    77.17997,
+    31.09418
+   ],
+   [
+    77.17989,
+    31.09273
+   ],
+   [
+    77.179,
+    31.09194
+   ],
+   [
+    77.17845,
+    31.09433
+   ],
+   [
+    77.17754,
+    31.09548
+   ],
+   [
+    77.17873,
+    31.09743
+   ],
+   [
+    77.1775,
+    31.09893
+   ],
+   [
+    77.17904,
+    31.10112
+   ],
+   [
+    77.17918,
+    31.10231
+   ],
+   [
+    77.17842,
+    31.1024
+   ],
+   [
+    77.17881,
+    31.10305
+   ],
+   [
+    77.1774,
+    31.10429
+   ],
+   [
+    77.17748,
+    31.10504
+   ],
+   [
+    77.17611,
+    31.10498
+   ],
+   [
+    77.17582,
+    31.10447
+   ],
+   [
+    77.17343,
+    31.10491
+   ]
+  ],
+  "interestingness": 7.6
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "highway",
+   "nh5",
+   "history",
+   "cart-road",
+   "shimla"
+  ],
+  "location": {
+   "lng": 77.09109,
+   "lat": 30.87301
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Wikipedia Barog point (about the middle of the 122 km road)",
+  "confidence": 0.85,
+  "sourceName": "The Tribune",
+  "sourceUrl": "https://www.tribuneindia.com/2014/20140706/spectrum/main2.htm",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Eight hours by tonga to Shimla",
+    "shortDescription": "Before cars, the climb from Kalka to Shimla took a full day's part. It was a long, bumpy ride.",
+    "longDescription": "This road gave Shimla its first road for wheels. Before it, people went up on horseback, or in a jampan, a chair carried by porters. By the 1860s carts and mail wagons could use the road. A tonga, a two-wheeled carriage pulled by ponies, took about eight hours from Kalka to Shimla. Today the same climb by car takes far less.",
+    "narrationHint": "Light and a little amused."
+   },
+   "hi": {
+    "title": "शिमला तक तांगे से आठ घंटे",
+    "shortDescription": "कारों से पहले कालका से शिमला की चढ़ाई बहुत लंबी थी। सफ़र हिचकोलों भरा होता था।",
+    "longDescription": "इस सड़क ने शिमला को पहली बार पहियों वाली सड़क दी। इससे पहले लोग घोड़े पर जाते थे, या जंपान में, जिसे कुली कंधों पर उठाते थे। 1860 के दशक तक इस पर बैलगाड़ी और डाक की गाड़ियाँ चलने लगीं। दो पहियों वाले तांगे में, जिसे टट्टू खींचते थे, कालका से शिमला पहुँचने में करीब 8 घंटे लगते थे। आज कार से यह चढ़ाई बहुत कम समय में होती है।"
+   }
+  },
+  "note": "Sources: Tribune 2014 (first wheeled road, jampans), hptours.org Shimla heritage page (tonga, eight hours), backed by Kipling Society text 'The Queen's Highway' for eight hours and Tribune 2012 for 1860s wheels. The Kipling piece is a writer's sketch, so eight hours is told as 'about'. Business Standard (1888-89 gazetteer quote) returned 403 and was not opened. Doubt: 'far less' today is deliberately vague. Whole-road.",
+  "routeLine": [
+   [
+    76.77939,
+    30.7333
+   ],
+   [
+    76.79098,
+    30.74053
+   ],
+   [
+    76.80099,
+    30.72951
+   ],
+   [
+    76.81573,
+    30.71467
+   ],
+   [
+    76.82085,
+    30.71268
+   ],
+   [
+    76.82516,
+    30.71167
+   ],
+   [
+    76.83106,
+    30.7083
+   ],
+   [
+    76.83488,
+    30.70766
+   ],
+   [
+    76.83617,
+    30.70788
+   ],
+   [
+    76.84589,
+    30.71262
+   ],
+   [
+    76.85365,
+    30.71113
+   ],
+   [
+    76.86462,
+    30.70734
+   ],
+   [
+    76.87361,
+    30.70727
+   ],
+   [
+    76.87597,
+    30.71218
+   ],
+   [
+    76.89385,
+    30.73313
+   ],
+   [
+    76.89785,
+    30.73893
+   ],
+   [
+    76.90232,
+    30.74399
+   ],
+   [
+    76.904,
+    30.74699
+   ],
+   [
+    76.90479,
+    30.75575
+   ],
+   [
+    76.90447,
+    30.76117
+   ],
+   [
+    76.90765,
+    30.77416
+   ],
+   [
+    76.91579,
+    30.78948
+   ],
+   [
+    76.91508,
+    30.79271
+   ],
+   [
+    76.91662,
+    30.79677
+   ],
+   [
+    76.9148,
+    30.79951
+   ],
+   [
+    76.91485,
+    30.80264
+   ],
+   [
+    76.91617,
+    30.80561
+   ],
+   [
+    76.91765,
+    30.81277
+   ],
+   [
+    76.9231,
+    30.82202
+   ],
+   [
+    76.92406,
+    30.82452
+   ],
+   [
+    76.92526,
+    30.82583
+   ],
+   [
+    76.93008,
+    30.82815
+   ],
+   [
+    76.93848,
+    30.83599
+   ],
+   [
+    76.94074,
+    30.83893
+   ],
+   [
+    76.94237,
+    30.83872
+   ],
+   [
+    76.94548,
+    30.84073
+   ],
+   [
+    76.94689,
+    30.84058
+   ],
+   [
+    76.94845,
+    30.8412
+   ],
+   [
+    76.94944,
+    30.84081
+   ],
+   [
+    76.95036,
+    30.84141
+   ],
+   [
+    76.95353,
+    30.83947
+   ],
+   [
+    76.95749,
+    30.84098
+   ],
+   [
+    76.95918,
+    30.84061
+   ],
+   [
+    76.96052,
+    30.83947
+   ],
+   [
+    76.96175,
+    30.83943
+   ],
+   [
+    76.96207,
+    30.83864
+   ],
+   [
+    76.96394,
+    30.83827
+   ],
+   [
+    76.96397,
+    30.83738
+   ],
+   [
+    76.9653,
+    30.83687
+   ],
+   [
+    76.96615,
+    30.83731
+   ],
+   [
+    76.96612,
+    30.83827
+   ],
+   [
+    76.96718,
+    30.83953
+   ],
+   [
+    76.96767,
+    30.83763
+   ],
+   [
+    76.96837,
+    30.83694
+   ],
+   [
+    76.96953,
+    30.8372
+   ],
+   [
+    76.9699,
+    30.83807
+   ],
+   [
+    76.97073,
+    30.83784
+   ],
+   [
+    76.97127,
+    30.83867
+   ],
+   [
+    76.9729,
+    30.83844
+   ],
+   [
+    76.97396,
+    30.83897
+   ],
+   [
+    76.97471,
+    30.83872
+   ],
+   [
+    76.9746,
+    30.8374
+   ],
+   [
+    76.97656,
+    30.83632
+   ],
+   [
+    76.97832,
+    30.8367
+   ],
+   [
+    76.9796,
+    30.83616
+   ],
+   [
+    76.98251,
+    30.83636
+   ],
+   [
+    76.98484,
+    30.83507
+   ],
+   [
+    76.98659,
+    30.83667
+   ],
+   [
+    76.98767,
+    30.83617
+   ],
+   [
+    76.9885,
+    30.83647
+   ],
+   [
+    76.98829,
+    30.83785
+   ],
+   [
+    76.98909,
+    30.83868
+   ],
+   [
+    76.98893,
+    30.83983
+   ],
+   [
+    76.99,
+    30.84079
+   ],
+   [
+    76.9919,
+    30.8408
+   ],
+   [
+    76.99295,
+    30.84184
+   ],
+   [
+    76.99128,
+    30.84377
+   ],
+   [
+    76.99321,
+    30.844
+   ],
+   [
+    76.99518,
+    30.846
+   ],
+   [
+    76.99438,
+    30.84717
+   ],
+   [
+    76.99309,
+    30.84777
+   ],
+   [
+    76.99462,
+    30.84898
+   ],
+   [
+    76.99453,
+    30.85133
+   ],
+   [
+    76.99713,
+    30.8507
+   ],
+   [
+    76.99925,
+    30.85281
+   ],
+   [
+    77.00145,
+    30.85269
+   ],
+   [
+    77.00238,
+    30.8533
+   ],
+   [
+    77.00148,
+    30.85625
+   ],
+   [
+    76.99986,
+    30.85753
+   ],
+   [
+    77.0009,
+    30.85831
+   ],
+   [
+    77.00051,
+    30.85936
+   ],
+   [
+    77.00107,
+    30.86028
+   ],
+   [
+    76.99902,
+    30.86189
+   ],
+   [
+    77.00166,
+    30.86419
+   ],
+   [
+    77.00089,
+    30.86499
+   ],
+   [
+    76.99953,
+    30.86454
+   ],
+   [
+    76.99704,
+    30.86582
+   ],
+   [
+    76.99834,
+    30.8664
+   ],
+   [
+    76.99902,
+    30.86738
+   ],
+   [
+    76.99902,
+    30.86862
+   ],
+   [
+    76.99812,
+    30.86978
+   ],
+   [
+    76.99865,
+    30.87103
+   ],
+   [
+    76.99566,
+    30.87154
+   ],
+   [
+    76.99714,
+    30.87299
+   ],
+   [
+    76.99697,
+    30.87415
+   ],
+   [
+    76.9945,
+    30.87496
+   ],
+   [
+    76.99402,
+    30.8772
+   ],
+   [
+    76.99449,
+    30.87756
+   ],
+   [
+    76.99638,
+    30.87624
+   ],
+   [
+    76.99912,
+    30.8759
+   ],
+   [
+    77.00041,
+    30.87484
+   ],
+   [
+    77.00146,
+    30.8751
+   ],
+   [
+    77.00233,
+    30.87415
+   ],
+   [
+    77.003,
+    30.87499
+   ],
+   [
+    77.00213,
+    30.87685
+   ],
+   [
+    77.00272,
+    30.87772
+   ],
+   [
+    77.00169,
+    30.87856
+   ],
+   [
+    77.00204,
+    30.8796
+   ],
+   [
+    77.00026,
+    30.88249
+   ],
+   [
+    77.00075,
+    30.88351
+   ],
+   [
+    76.99917,
+    30.88468
+   ],
+   [
+    76.99875,
+    30.88625
+   ],
+   [
+    76.9976,
+    30.88724
+   ],
+   [
+    76.9973,
+    30.89105
+   ],
+   [
+    76.99908,
+    30.8903
+   ],
+   [
+    76.9998,
+    30.88855
+   ],
+   [
+    77.00129,
+    30.88888
+   ],
+   [
+    77.00191,
+    30.88751
+   ],
+   [
+    77.00401,
+    30.88756
+   ],
+   [
+    77.0051,
+    30.88644
+   ],
+   [
+    77.00636,
+    30.8865
+   ],
+   [
+    77.00598,
+    30.88978
+   ],
+   [
+    77.00311,
+    30.89413
+   ],
+   [
+    77.00339,
+    30.89602
+   ],
+   [
+    77.00414,
+    30.89656
+   ],
+   [
+    77.00352,
+    30.89826
+   ],
+   [
+    77.00464,
+    30.8995
+   ],
+   [
+    77.00745,
+    30.89719
+   ],
+   [
+    77.00773,
+    30.89602
+   ],
+   [
+    77.00906,
+    30.89577
+   ],
+   [
+    77.01047,
+    30.89652
+   ],
+   [
+    77.01083,
+    30.89811
+   ],
+   [
+    77.01345,
+    30.89869
+   ],
+   [
+    77.01448,
+    30.89801
+   ],
+   [
+    77.01536,
+    30.89596
+   ],
+   [
+    77.01486,
+    30.90126
+   ],
+   [
+    77.01583,
+    30.90202
+   ],
+   [
+    77.01775,
+    30.9024
+   ],
+   [
+    77.02125,
+    30.89943
+   ],
+   [
+    77.02518,
+    30.90008
+   ],
+   [
+    77.02699,
+    30.89904
+   ],
+   [
+    77.02891,
+    30.89888
+   ],
+   [
+    77.03024,
+    30.89722
+   ],
+   [
+    77.03375,
+    30.89463
+   ],
+   [
+    77.03794,
+    30.89355
+   ],
+   [
+    77.03879,
+    30.89263
+   ],
+   [
+    77.04014,
+    30.89294
+   ],
+   [
+    77.04206,
+    30.89019
+   ],
+   [
+    77.04363,
+    30.88955
+   ],
+   [
+    77.04487,
+    30.88975
+   ],
+   [
+    77.04611,
+    30.89194
+   ],
+   [
+    77.04545,
+    30.89301
+   ],
+   [
+    77.04596,
+    30.8935
+   ],
+   [
+    77.04992,
+    30.89174
+   ],
+   [
+    77.05098,
+    30.89012
+   ],
+   [
+    77.05221,
+    30.89026
+   ],
+   [
+    77.05496,
+    30.88906
+   ],
+   [
+    77.05603,
+    30.88787
+   ],
+   [
+    77.05782,
+    30.88826
+   ],
+   [
+    77.05961,
+    30.88962
+   ],
+   [
+    77.06133,
+    30.88824
+   ],
+   [
+    77.06255,
+    30.88883
+   ],
+   [
+    77.06393,
+    30.88799
+   ],
+   [
+    77.06626,
+    30.88814
+   ],
+   [
+    77.06735,
+    30.8896
+   ],
+   [
+    77.06954,
+    30.88833
+   ],
+   [
+    77.06946,
+    30.88628
+   ],
+   [
+    77.07136,
+    30.88722
+   ],
+   [
+    77.07343,
+    30.88629
+   ],
+   [
+    77.07353,
+    30.88369
+   ],
+   [
+    77.07446,
+    30.88314
+   ],
+   [
+    77.07457,
+    30.88248
+   ],
+   [
+    77.07677,
+    30.88296
+   ],
+   [
+    77.07785,
+    30.88135
+   ],
+   [
+    77.07916,
+    30.88101
+   ],
+   [
+    77.07963,
+    30.87963
+   ],
+   [
+    77.08146,
+    30.88011
+   ],
+   [
+    77.08243,
+    30.87918
+   ],
+   [
+    77.08348,
+    30.87906
+   ],
+   [
+    77.08393,
+    30.87802
+   ],
+   [
+    77.08528,
+    30.87733
+   ],
+   [
+    77.08548,
+    30.87568
+   ],
+   [
+    77.08832,
+    30.87512
+   ],
+   [
+    77.08982,
+    30.87278
+   ],
+   [
+    77.09124,
+    30.87304
+   ],
+   [
+    77.09221,
+    30.87197
+   ],
+   [
+    77.09353,
+    30.87191
+   ],
+   [
+    77.09628,
+    30.86978
+   ],
+   [
+    77.10113,
+    30.86871
+   ],
+   [
+    77.10152,
+    30.86991
+   ],
+   [
+    77.09961,
+    30.87104
+   ],
+   [
+    77.10024,
+    30.87289
+   ],
+   [
+    77.09849,
+    30.87382
+   ],
+   [
+    77.09835,
+    30.87546
+   ],
+   [
+    77.09694,
+    30.8752
+   ],
+   [
+    77.09637,
+    30.8757
+   ],
+   [
+    77.09699,
+    30.87864
+   ],
+   [
+    77.09624,
+    30.88008
+   ],
+   [
+    77.09357,
+    30.88058
+   ],
+   [
+    77.09328,
+    30.88158
+   ],
+   [
+    77.09144,
+    30.88234
+   ],
+   [
+    77.09159,
+    30.88508
+   ],
+   [
+    77.08972,
+    30.88562
+   ],
+   [
+    77.08966,
+    30.88656
+   ],
+   [
+    77.08847,
+    30.8879
+   ],
+   [
+    77.08687,
+    30.88729
+   ],
+   [
+    77.08603,
+    30.88824
+   ],
+   [
+    77.08399,
+    30.88918
+   ],
+   [
+    77.08424,
+    30.88963
+   ],
+   [
+    77.0866,
+    30.89003
+   ],
+   [
+    77.08722,
+    30.89058
+   ],
+   [
+    77.09151,
+    30.89149
+   ],
+   [
+    77.09289,
+    30.89509
+   ],
+   [
+    77.09162,
+    30.89675
+   ],
+   [
+    77.09032,
+    30.89751
+   ],
+   [
+    77.09051,
+    30.8986
+   ],
+   [
+    77.08965,
+    30.89946
+   ],
+   [
+    77.09013,
+    30.90023
+   ],
+   [
+    77.09153,
+    30.90084
+   ],
+   [
+    77.08934,
+    30.90225
+   ],
+   [
+    77.09021,
+    30.90332
+   ],
+   [
+    77.08948,
+    30.90391
+   ],
+   [
+    77.08925,
+    30.9059
+   ],
+   [
+    77.09109,
+    30.90579
+   ],
+   [
+    77.09247,
+    30.90628
+   ],
+   [
+    77.09352,
+    30.90851
+   ],
+   [
+    77.09346,
+    30.9108
+   ],
+   [
+    77.09438,
+    30.91075
+   ],
+   [
+    77.09553,
+    30.90984
+   ],
+   [
+    77.09622,
+    30.9104
+   ],
+   [
+    77.09741,
+    30.91044
+   ],
+   [
+    77.09821,
+    30.91151
+   ],
+   [
+    77.0973,
+    30.91277
+   ],
+   [
+    77.09555,
+    30.91225
+   ],
+   [
+    77.09466,
+    30.91313
+   ],
+   [
+    77.09198,
+    30.91315
+   ],
+   [
+    77.09153,
+    30.91404
+   ],
+   [
+    77.08825,
+    30.91489
+   ],
+   [
+    77.08815,
+    30.91546
+   ],
+   [
+    77.09092,
+    30.91603
+   ],
+   [
+    77.09489,
+    30.91897
+   ],
+   [
+    77.09572,
+    30.92023
+   ],
+   [
+    77.09524,
+    30.92205
+   ],
+   [
+    77.09705,
+    30.92323
+   ],
+   [
+    77.09799,
+    30.92314
+   ],
+   [
+    77.09921,
+    30.92375
+   ],
+   [
+    77.10397,
+    30.92248
+   ],
+   [
+    77.10537,
+    30.92329
+   ],
+   [
+    77.10712,
+    30.92553
+   ],
+   [
+    77.11185,
+    30.92302
+   ],
+   [
+    77.11266,
+    30.92652
+   ],
+   [
+    77.11433,
+    30.92751
+   ],
+   [
+    77.11517,
+    30.92889
+   ],
+   [
+    77.11755,
+    30.92785
+   ],
+   [
+    77.11896,
+    30.92847
+   ],
+   [
+    77.12271,
+    30.92643
+   ],
+   [
+    77.12446,
+    30.92804
+   ],
+   [
+    77.12447,
+    30.92879
+   ],
+   [
+    77.12736,
+    30.92808
+   ],
+   [
+    77.12697,
+    30.93046
+   ],
+   [
+    77.13112,
+    30.93168
+   ],
+   [
+    77.13126,
+    30.93294
+   ],
+   [
+    77.13273,
+    30.93351
+   ],
+   [
+    77.13318,
+    30.93582
+   ],
+   [
+    77.1315,
+    30.93678
+   ],
+   [
+    77.13293,
+    30.93832
+   ],
+   [
+    77.132,
+    30.93945
+   ],
+   [
+    77.1322,
+    30.94032
+   ],
+   [
+    77.13165,
+    30.94122
+   ],
+   [
+    77.12723,
+    30.9433
+   ],
+   [
+    77.12672,
+    30.94404
+   ],
+   [
+    77.1276,
+    30.94557
+   ],
+   [
+    77.12699,
+    30.9469
+   ],
+   [
+    77.12454,
+    30.94634
+   ],
+   [
+    77.12428,
+    30.94791
+   ],
+   [
+    77.12254,
+    30.94919
+   ],
+   [
+    77.12363,
+    30.94992
+   ],
+   [
+    77.12384,
+    30.95117
+   ],
+   [
+    77.1231,
+    30.95164
+   ],
+   [
+    77.12186,
+    30.95136
+   ],
+   [
+    77.12264,
+    30.95298
+   ],
+   [
+    77.1206,
+    30.95377
+   ],
+   [
+    77.1204,
+    30.95559
+   ],
+   [
+    77.11825,
+    30.95691
+   ],
+   [
+    77.11665,
+    30.95645
+   ],
+   [
+    77.11552,
+    30.95696
+   ],
+   [
+    77.11356,
+    30.95475
+   ],
+   [
+    77.11261,
+    30.9568
+   ],
+   [
+    77.11027,
+    30.95751
+   ],
+   [
+    77.11128,
+    30.95833
+   ],
+   [
+    77.11165,
+    30.95941
+   ],
+   [
+    77.11362,
+    30.96098
+   ],
+   [
+    77.10997,
+    30.96197
+   ],
+   [
+    77.1091,
+    30.96326
+   ],
+   [
+    77.10763,
+    30.96348
+   ],
+   [
+    77.10732,
+    30.96511
+   ],
+   [
+    77.10778,
+    30.96689
+   ],
+   [
+    77.10532,
+    30.96891
+   ],
+   [
+    77.10633,
+    30.96979
+   ],
+   [
+    77.1073,
+    30.96976
+   ],
+   [
+    77.10779,
+    30.97069
+   ],
+   [
+    77.10956,
+    30.97134
+   ],
+   [
+    77.11044,
+    30.9729
+   ],
+   [
+    77.11143,
+    30.97318
+   ],
+   [
+    77.11075,
+    30.9739
+   ],
+   [
+    77.10888,
+    30.97405
+   ],
+   [
+    77.10848,
+    30.97495
+   ],
+   [
+    77.11024,
+    30.97768
+   ],
+   [
+    77.1114,
+    30.97825
+   ],
+   [
+    77.11213,
+    30.97983
+   ],
+   [
+    77.11151,
+    30.98029
+   ],
+   [
+    77.11001,
+    30.97986
+   ],
+   [
+    77.10913,
+    30.98164
+   ],
+   [
+    77.10717,
+    30.98069
+   ],
+   [
+    77.10664,
+    30.98084
+   ],
+   [
+    77.10745,
+    30.9829
+   ],
+   [
+    77.10714,
+    30.98382
+   ],
+   [
+    77.10651,
+    30.98429
+   ],
+   [
+    77.10485,
+    30.98402
+   ],
+   [
+    77.10269,
+    30.98522
+   ],
+   [
+    77.10309,
+    30.98666
+   ],
+   [
+    77.10188,
+    30.98767
+   ],
+   [
+    77.10189,
+    30.98923
+   ],
+   [
+    77.10135,
+    30.98974
+   ],
+   [
+    77.09738,
+    30.98814
+   ],
+   [
+    77.09604,
+    30.98805
+   ],
+   [
+    77.09599,
+    30.98964
+   ],
+   [
+    77.09445,
+    30.99002
+   ],
+   [
+    77.09385,
+    30.99116
+   ],
+   [
+    77.0918,
+    30.99105
+   ],
+   [
+    77.09164,
+    30.99372
+   ],
+   [
+    77.09345,
+    30.99572
+   ],
+   [
+    77.0912,
+    30.99682
+   ],
+   [
+    77.08924,
+    30.99706
+   ],
+   [
+    77.08925,
+    30.99803
+   ],
+   [
+    77.0915,
+    31.0001
+   ],
+   [
+    77.08939,
+    31.00174
+   ],
+   [
+    77.08925,
+    31.00261
+   ],
+   [
+    77.08813,
+    31.00317
+   ],
+   [
+    77.0882,
+    31.0037
+   ],
+   [
+    77.08957,
+    31.00555
+   ],
+   [
+    77.09122,
+    31.0065
+   ],
+   [
+    77.09104,
+    31.00843
+   ],
+   [
+    77.09273,
+    31.00869
+   ],
+   [
+    77.09401,
+    31.00792
+   ],
+   [
+    77.09534,
+    31.00842
+   ],
+   [
+    77.09699,
+    31.00737
+   ],
+   [
+    77.0979,
+    31.00866
+   ],
+   [
+    77.10043,
+    31.00965
+   ],
+   [
+    77.10036,
+    31.01099
+   ],
+   [
+    77.10183,
+    31.01286
+   ],
+   [
+    77.10212,
+    31.01451
+   ],
+   [
+    77.10156,
+    31.01553
+   ],
+   [
+    77.10009,
+    31.01586
+   ],
+   [
+    77.09911,
+    31.01668
+   ],
+   [
+    77.1017,
+    31.0197
+   ],
+   [
+    77.10075,
+    31.02087
+   ],
+   [
+    77.1037,
+    31.02254
+   ],
+   [
+    77.10599,
+    31.02558
+   ],
+   [
+    77.10762,
+    31.02586
+   ],
+   [
+    77.10329,
+    31.03072
+   ],
+   [
+    77.10648,
+    31.03159
+   ],
+   [
+    77.10688,
+    31.03267
+   ],
+   [
+    77.1094,
+    31.03402
+   ],
+   [
+    77.11562,
+    31.0323
+   ],
+   [
+    77.11811,
+    31.03381
+   ],
+   [
+    77.11955,
+    31.0337
+   ],
+   [
+    77.11981,
+    31.03445
+   ],
+   [
+    77.12088,
+    31.03497
+   ],
+   [
+    77.12144,
+    31.03646
+   ],
+   [
+    77.12051,
+    31.03801
+   ],
+   [
+    77.121,
+    31.03983
+   ],
+   [
+    77.12282,
+    31.0393
+   ],
+   [
+    77.12512,
+    31.04003
+   ],
+   [
+    77.12733,
+    31.04218
+   ],
+   [
+    77.1278,
+    31.04388
+   ],
+   [
+    77.13031,
+    31.04518
+   ],
+   [
+    77.13241,
+    31.04728
+   ],
+   [
+    77.13418,
+    31.05083
+   ],
+   [
+    77.13623,
+    31.05277
+   ],
+   [
+    77.13494,
+    31.05392
+   ],
+   [
+    77.13453,
+    31.05606
+   ],
+   [
+    77.13354,
+    31.0574
+   ],
+   [
+    77.13142,
+    31.05786
+   ],
+   [
+    77.13183,
+    31.05959
+   ],
+   [
+    77.13134,
+    31.06085
+   ],
+   [
+    77.1322,
+    31.06153
+   ],
+   [
+    77.13226,
+    31.06338
+   ],
+   [
+    77.1331,
+    31.06458
+   ],
+   [
+    77.13205,
+    31.06539
+   ],
+   [
+    77.13375,
+    31.06681
+   ],
+   [
+    77.13254,
+    31.06901
+   ],
+   [
+    77.13052,
+    31.07029
+   ],
+   [
+    77.13213,
+    31.07129
+   ],
+   [
+    77.13453,
+    31.0713
+   ],
+   [
+    77.13532,
+    31.07286
+   ],
+   [
+    77.13843,
+    31.07361
+   ],
+   [
+    77.13963,
+    31.07704
+   ],
+   [
+    77.13964,
+    31.07858
+   ],
+   [
+    77.13855,
+    31.0801
+   ],
+   [
+    77.13902,
+    31.08129
+   ],
+   [
+    77.13814,
+    31.08307
+   ],
+   [
+    77.1404,
+    31.08581
+   ],
+   [
+    77.14079,
+    31.08819
+   ],
+   [
+    77.13865,
+    31.08921
+   ],
+   [
+    77.1389,
+    31.09002
+   ],
+   [
+    77.13747,
+    31.08989
+   ],
+   [
+    77.13699,
+    31.09039
+   ],
+   [
+    77.13787,
+    31.09193
+   ],
+   [
+    77.13647,
+    31.09299
+   ],
+   [
+    77.13697,
+    31.09429
+   ],
+   [
+    77.13889,
+    31.09391
+   ],
+   [
+    77.13948,
+    31.0942
+   ],
+   [
+    77.13778,
+    31.09575
+   ],
+   [
+    77.13842,
+    31.09648
+   ],
+   [
+    77.13826,
+    31.09716
+   ],
+   [
+    77.13995,
+    31.09692
+   ],
+   [
+    77.13978,
+    31.09772
+   ],
+   [
+    77.14203,
+    31.09841
+   ],
+   [
+    77.14224,
+    31.09953
+   ],
+   [
+    77.14142,
+    31.1002
+   ],
+   [
+    77.14227,
+    31.10154
+   ],
+   [
+    77.14367,
+    31.10227
+   ],
+   [
+    77.1455,
+    31.10135
+   ],
+   [
+    77.14651,
+    31.10196
+   ],
+   [
+    77.14823,
+    31.10133
+   ],
+   [
+    77.14902,
+    31.10187
+   ],
+   [
+    77.15104,
+    31.1009
+   ],
+   [
+    77.15246,
+    31.10195
+   ],
+   [
+    77.15244,
+    31.10258
+   ],
+   [
+    77.15328,
+    31.10283
+   ],
+   [
+    77.15458,
+    31.10262
+   ],
+   [
+    77.15841,
+    31.10326
+   ],
+   [
+    77.16072,
+    31.10294
+   ],
+   [
+    77.16115,
+    31.10364
+   ],
+   [
+    77.16303,
+    31.10424
+   ],
+   [
+    77.164,
+    31.10562
+   ],
+   [
+    77.1656,
+    31.10633
+   ],
+   [
+    77.16487,
+    31.1092
+   ],
+   [
+    77.16572,
+    31.10964
+   ],
+   [
+    77.1671,
+    31.10849
+   ],
+   [
+    77.16827,
+    31.10883
+   ],
+   [
+    77.16921,
+    31.10739
+   ],
+   [
+    77.17145,
+    31.10717
+   ],
+   [
+    77.17248,
+    31.10634
+   ],
+   [
+    77.17519,
+    31.10583
+   ],
+   [
+    77.17988,
+    31.1081
+   ],
+   [
+    77.18215,
+    31.10829
+   ],
+   [
+    77.18349,
+    31.10752
+   ],
+   [
+    77.18334,
+    31.10645
+   ],
+   [
+    77.18607,
+    31.1049
+   ],
+   [
+    77.18615,
+    31.1064
+   ],
+   [
+    77.18769,
+    31.10627
+   ],
+   [
+    77.18841,
+    31.10716
+   ],
+   [
+    77.18903,
+    31.10711
+   ],
+   [
+    77.19051,
+    31.10448
+   ],
+   [
+    77.19307,
+    31.10376
+   ],
+   [
+    77.1884,
+    31.10069
+   ],
+   [
+    77.18706,
+    31.09631
+   ],
+   [
+    77.18716,
+    31.09503
+   ],
+   [
+    77.18601,
+    31.09552
+   ],
+   [
+    77.18527,
+    31.09715
+   ],
+   [
+    77.18418,
+    31.09766
+   ],
+   [
+    77.18393,
+    31.09663
+   ],
+   [
+    77.18279,
+    31.09546
+   ],
+   [
+    77.18117,
+    31.09568
+   ],
+   [
+    77.17997,
+    31.09418
+   ],
+   [
+    77.17989,
+    31.09273
+   ],
+   [
+    77.179,
+    31.09194
+   ],
+   [
+    77.17845,
+    31.09433
+   ],
+   [
+    77.17754,
+    31.09548
+   ],
+   [
+    77.17873,
+    31.09743
+   ],
+   [
+    77.1775,
+    31.09893
+   ],
+   [
+    77.17904,
+    31.10112
+   ],
+   [
+    77.17918,
+    31.10231
+   ],
+   [
+    77.17842,
+    31.1024
+   ],
+   [
+    77.17881,
+    31.10305
+   ],
+   [
+    77.1774,
+    31.10429
+   ],
+   [
+    77.17748,
+    31.10504
+   ],
+   [
+    77.17611,
+    31.10498
+   ],
+   [
+    77.17582,
+    31.10447
+   ],
+   [
+    77.17343,
+    31.10491
+   ]
+  ],
+  "interestingness": 7.6
+ },
+ {
+  "category": "infrastructure",
+  "tags": [
+   "road",
+   "highway",
+   "nh5",
+   "infrastructure",
+   "tunnel",
+   "bridge",
+   "parwanoo",
+   "solan"
+  ],
+  "location": {
+   "lng": 77.01485,
+   "lat": 30.90077
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "Midpoint of the Wikipedia coordinates for Parwanoo and Solan",
+  "confidence": 0.85,
+  "sourceName": "The Tribune",
+  "sourceUrl": "https://www.tribuneindia.com/news/himachal/39-km-parwanoo-solan-stretch-on-shimla-highway-opened-273680",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Four lanes through the hills, Parwanoo to Solan",
+    "shortDescription": "The 39 km stretch from Parwanoo to Solan was widened to four lanes. It has a tunnel and bridges over the toy train line.",
+    "longDescription": "This 39-kilometre stretch from Parwanoo to Solan was widened to four lanes through steep hills. Work began in 2015 and the road opened in 2021. It crosses the toy train line on railway overbridges, near Sanawar and on the Barog bypass. A one-way tunnel of nearly a kilometre on that bypass cuts about 3.5 kilometres from the trip.",
+    "narrationHint": "Matter of fact, a little proud of the engineering."
+   },
+   "hi": {
+    "title": "पर्वानू से सोलन, पहाड़ों में चार लेन",
+    "shortDescription": "पर्वानू से सोलन तक की 39 किलोमीटर सड़क चार लेन की हुई। इसमें एक सुरंग और टॉय ट्रेन की पटरी पर पुल हैं।",
+    "longDescription": "पर्वानू से सोलन तक की यह 39 किलोमीटर सड़क खड़े पहाड़ों के बीच चार लेन की बनाई गई। काम 2015 में शुरू हुआ और सड़क 2021 में खुली। यह सड़क टॉय ट्रेन की पटरी को रेलवे ओवरब्रिज से पार करती है, सनावर के पास और बरोग बाइपास पर। उसी बाइपास पर करीब एक किलोमीटर लंबी एक तरफ़ा सुरंग है। इससे सफ़र लगभग 3.5 किलोमीटर छोटा हो जाता है।"
+   }
+  },
+  "note": "Sources: Tribune June 2021 and IANS Feb 2026 (a second wire source, 5dariyanews, repeats IANS and is not independent). Tunnel length is reported as 924, 936 and 965 m, so text says 'nearly a kilometre'. Parwanoo to Solan are Wikipedia coordinates for the towns, not the exact road ends. Checked for dating: no toll, no plans.",
+  "routeLine": [
+   [
+    76.96017,
+    30.83966
+   ],
+   [
+    76.96175,
+    30.83943
+   ],
+   [
+    76.9619,
+    30.83877
+   ],
+   [
+    76.96281,
+    30.83827
+   ],
+   [
+    76.96394,
+    30.83827
+   ],
+   [
+    76.96397,
+    30.83738
+   ],
+   [
+    76.9653,
+    30.83687
+   ],
+   [
+    76.96615,
+    30.83731
+   ],
+   [
+    76.96612,
+    30.83827
+   ],
+   [
+    76.96718,
+    30.83953
+   ],
+   [
+    76.96767,
+    30.83763
+   ],
+   [
+    76.96837,
+    30.83694
+   ],
+   [
+    76.96953,
+    30.8372
+   ],
+   [
+    76.9699,
+    30.83807
+   ],
+   [
+    76.97073,
+    30.83784
+   ],
+   [
+    76.97127,
+    30.83867
+   ],
+   [
+    76.9729,
+    30.83844
+   ],
+   [
+    76.97396,
+    30.83897
+   ],
+   [
+    76.97471,
+    30.83872
+   ],
+   [
+    76.9746,
+    30.8374
+   ],
+   [
+    76.97656,
+    30.83632
+   ],
+   [
+    76.97832,
+    30.8367
+   ],
+   [
+    76.9796,
+    30.83616
+   ],
+   [
+    76.98251,
+    30.83636
+   ],
+   [
+    76.98484,
+    30.83507
+   ],
+   [
+    76.98659,
+    30.83667
+   ],
+   [
+    76.98767,
+    30.83617
+   ],
+   [
+    76.9885,
+    30.83647
+   ],
+   [
+    76.98829,
+    30.83785
+   ],
+   [
+    76.98909,
+    30.83868
+   ],
+   [
+    76.98893,
+    30.83983
+   ],
+   [
+    76.99,
+    30.84079
+   ],
+   [
+    76.9919,
+    30.8408
+   ],
+   [
+    76.99295,
+    30.84184
+   ],
+   [
+    76.99128,
+    30.84377
+   ],
+   [
+    76.99321,
+    30.844
+   ],
+   [
+    76.99518,
+    30.846
+   ],
+   [
+    76.99438,
+    30.84717
+   ],
+   [
+    76.99309,
+    30.84777
+   ],
+   [
+    76.99462,
+    30.84898
+   ],
+   [
+    76.99453,
+    30.85133
+   ],
+   [
+    76.99713,
+    30.8507
+   ],
+   [
+    76.99925,
+    30.85281
+   ],
+   [
+    77.00145,
+    30.85269
+   ],
+   [
+    77.00238,
+    30.8533
+   ],
+   [
+    77.00148,
+    30.85625
+   ],
+   [
+    76.99986,
+    30.85753
+   ],
+   [
+    77.0009,
+    30.85831
+   ],
+   [
+    77.00051,
+    30.85936
+   ],
+   [
+    77.00107,
+    30.86028
+   ],
+   [
+    76.99902,
+    30.86189
+   ],
+   [
+    77.00166,
+    30.86419
+   ],
+   [
+    77.00089,
+    30.86499
+   ],
+   [
+    76.99953,
+    30.86454
+   ],
+   [
+    76.99704,
+    30.86582
+   ],
+   [
+    76.99834,
+    30.8664
+   ],
+   [
+    76.99902,
+    30.86738
+   ],
+   [
+    76.99902,
+    30.86862
+   ],
+   [
+    76.99812,
+    30.86978
+   ],
+   [
+    76.99865,
+    30.87103
+   ],
+   [
+    76.99566,
+    30.87154
+   ],
+   [
+    76.99714,
+    30.87299
+   ],
+   [
+    76.99697,
+    30.87415
+   ],
+   [
+    76.99461,
+    30.87485
+   ],
+   [
+    76.994,
+    30.87593
+   ],
+   [
+    76.99402,
+    30.8772
+   ],
+   [
+    76.99449,
+    30.87756
+   ],
+   [
+    76.99675,
+    30.87611
+   ],
+   [
+    76.99912,
+    30.8759
+   ],
+   [
+    77.00041,
+    30.87484
+   ],
+   [
+    77.00146,
+    30.8751
+   ],
+   [
+    77.00233,
+    30.87415
+   ],
+   [
+    77.00303,
+    30.87513
+   ],
+   [
+    77.00215,
+    30.87671
+   ],
+   [
+    77.00269,
+    30.8778
+   ],
+   [
+    77.00169,
+    30.87856
+   ],
+   [
+    77.00204,
+    30.8796
+   ],
+   [
+    77.00026,
+    30.88249
+   ],
+   [
+    77.00075,
+    30.88351
+   ],
+   [
+    76.99917,
+    30.88468
+   ],
+   [
+    76.99875,
+    30.88625
+   ],
+   [
+    76.9976,
+    30.88724
+   ],
+   [
+    76.9973,
+    30.89105
+   ],
+   [
+    76.99908,
+    30.8903
+   ],
+   [
+    76.9998,
+    30.88855
+   ],
+   [
+    77.00129,
+    30.88888
+   ],
+   [
+    77.00191,
+    30.88751
+   ],
+   [
+    77.00401,
+    30.88756
+   ],
+   [
+    77.0051,
+    30.88644
+   ],
+   [
+    77.00627,
+    30.88644
+   ],
+   [
+    77.00598,
+    30.88978
+   ],
+   [
+    77.00314,
+    30.89396
+   ],
+   [
+    77.00334,
+    30.8959
+   ],
+   [
+    77.00414,
+    30.89656
+   ],
+   [
+    77.00359,
+    30.89838
+   ],
+   [
+    77.00505,
+    30.8995
+   ],
+   [
+    77.00756,
+    30.89706
+   ],
+   [
+    77.00749,
+    30.89613
+   ],
+   [
+    77.00896,
+    30.89573
+   ],
+   [
+    77.01047,
+    30.89652
+   ],
+   [
+    77.01083,
+    30.89811
+   ],
+   [
+    77.01365,
+    30.89867
+   ],
+   [
+    77.01448,
+    30.89801
+   ],
+   [
+    77.01536,
+    30.89596
+   ],
+   [
+    77.01482,
+    30.90103
+   ],
+   [
+    77.01616,
+    30.90211
+   ],
+   [
+    77.01806,
+    30.90229
+   ],
+   [
+    77.02125,
+    30.89943
+   ],
+   [
+    77.02518,
+    30.90008
+   ],
+   [
+    77.02699,
+    30.89904
+   ],
+   [
+    77.02859,
+    30.89904
+   ],
+   [
+    77.03024,
+    30.89722
+   ],
+   [
+    77.03402,
+    30.89447
+   ],
+   [
+    77.03794,
+    30.89355
+   ],
+   [
+    77.03879,
+    30.89263
+   ],
+   [
+    77.04014,
+    30.89294
+   ],
+   [
+    77.04206,
+    30.89019
+   ],
+   [
+    77.04363,
+    30.88955
+   ],
+   [
+    77.04487,
+    30.88975
+   ],
+   [
+    77.04611,
+    30.89194
+   ],
+   [
+    77.04545,
+    30.89301
+   ],
+   [
+    77.04596,
+    30.8935
+   ],
+   [
+    77.04992,
+    30.89174
+   ],
+   [
+    77.05098,
+    30.89012
+   ],
+   [
+    77.05221,
+    30.89026
+   ],
+   [
+    77.05496,
+    30.88906
+   ],
+   [
+    77.05603,
+    30.88787
+   ],
+   [
+    77.05782,
+    30.88826
+   ],
+   [
+    77.05961,
+    30.88962
+   ],
+   [
+    77.0612,
+    30.88829
+   ],
+   [
+    77.06255,
+    30.88883
+   ],
+   [
+    77.06393,
+    30.88799
+   ],
+   [
+    77.06637,
+    30.88817
+   ],
+   [
+    77.06677,
+    30.88936
+   ],
+   [
+    77.06759,
+    30.88952
+   ],
+   [
+    77.06954,
+    30.88833
+   ],
+   [
+    77.06946,
+    30.88628
+   ],
+   [
+    77.07136,
+    30.88722
+   ],
+   [
+    77.07343,
+    30.88629
+   ],
+   [
+    77.07353,
+    30.88369
+   ],
+   [
+    77.07446,
+    30.88314
+   ],
+   [
+    77.07457,
+    30.88248
+   ],
+   [
+    77.07677,
+    30.88296
+   ],
+   [
+    77.07785,
+    30.88135
+   ],
+   [
+    77.07916,
+    30.88101
+   ],
+   [
+    77.07963,
+    30.87963
+   ],
+   [
+    77.08146,
+    30.88011
+   ],
+   [
+    77.08243,
+    30.87918
+   ],
+   [
+    77.08348,
+    30.87906
+   ],
+   [
+    77.08393,
+    30.87802
+   ],
+   [
+    77.08528,
+    30.87733
+   ],
+   [
+    77.08548,
+    30.87568
+   ],
+   [
+    77.08832,
+    30.87512
+   ],
+   [
+    77.08982,
+    30.87278
+   ],
+   [
+    77.09124,
+    30.87304
+   ],
+   [
+    77.09221,
+    30.87197
+   ],
+   [
+    77.09353,
+    30.87191
+   ],
+   [
+    77.09628,
+    30.86978
+   ],
+   [
+    77.10113,
+    30.86871
+   ],
+   [
+    77.10152,
+    30.86991
+   ],
+   [
+    77.09961,
+    30.87104
+   ],
+   [
+    77.10024,
+    30.87289
+   ],
+   [
+    77.09849,
+    30.87382
+   ],
+   [
+    77.09835,
+    30.87546
+   ],
+   [
+    77.09694,
+    30.8752
+   ],
+   [
+    77.09637,
+    30.8757
+   ],
+   [
+    77.09699,
+    30.87864
+   ],
+   [
+    77.09624,
+    30.88008
+   ],
+   [
+    77.09357,
+    30.88058
+   ],
+   [
+    77.09328,
+    30.88158
+   ],
+   [
+    77.09144,
+    30.88234
+   ],
+   [
+    77.09159,
+    30.88508
+   ],
+   [
+    77.08972,
+    30.88562
+   ],
+   [
+    77.08966,
+    30.88656
+   ],
+   [
+    77.08847,
+    30.8879
+   ],
+   [
+    77.08687,
+    30.88729
+   ],
+   [
+    77.08396,
+    30.88931
+   ],
+   [
+    77.08722,
+    30.89058
+   ],
+   [
+    77.09151,
+    30.89149
+   ],
+   [
+    77.09289,
+    30.89509
+   ],
+   [
+    77.09162,
+    30.89675
+   ],
+   [
+    77.09032,
+    30.89751
+   ],
+   [
+    77.09051,
+    30.8986
+   ],
+   [
+    77.08965,
+    30.89946
+   ],
+   [
+    77.09013,
+    30.90023
+   ],
+   [
+    77.09153,
+    30.90084
+   ],
+   [
+    77.08934,
+    30.90225
+   ],
+   [
+    77.09021,
+    30.90332
+   ],
+   [
+    77.08948,
+    30.90391
+   ],
+   [
+    77.08925,
+    30.9059
+   ],
+   [
+    77.09109,
+    30.90579
+   ],
+   [
+    77.09247,
+    30.90628
+   ],
+   [
+    77.09352,
+    30.90851
+   ],
+   [
+    77.09346,
+    30.9108
+   ],
+   [
+    77.09438,
+    30.91075
+   ],
+   [
+    77.09547,
+    30.90983
+   ],
+   [
+    77.09622,
+    30.9104
+   ],
+   [
+    77.09741,
+    30.91044
+   ]
+  ],
+  "interestingness": 7.6
+ }
+]

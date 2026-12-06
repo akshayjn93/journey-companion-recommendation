@@ -82,6 +82,8 @@ export type NearbyStoryRow = {
   has_translation: boolean;
   /** Road stories only: the road's line as GeoJSON text, lightly simplified. */
   route_line_json: string | null;
+  /** 'exact', 'approximate', or null when not known. */
+  coordinate_quality: string | null;
 };
 
 /**
@@ -98,7 +100,7 @@ export async function findNearPoint(
 ) {
   const sql = `
     SELECT
-      c.id, c.category, c.tags, c.source_name, c.source_url,
+      c.id, c.category, c.tags, c.source_name, c.source_url, c.coordinate_quality,
       COALESCE(t.title, te.title) AS title,
       COALESCE(t.short_description, te.short_description) AS short_description,
       COALESCE(t.long_description, te.long_description) AS long_description,
