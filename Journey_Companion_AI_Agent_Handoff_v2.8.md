@@ -27,7 +27,7 @@ The main product idea has not changed: "Navigation tells you where to go. Journe
 | App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
 | Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
 | Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
-| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **12** (update 13 is built, not yet published). |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **13** (update 14 is built, not yet published). |
 
 Live API for the app:
 `GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
@@ -171,7 +171,7 @@ Some of these overlap or were later replaced. The database total (467) is the tr
 
 1. Town food stories for the Delhi to Chandigarh road towns (Karnal, Panipat, Kurukshetra, Ambala): searched under the relaxed rule on 2026-12-06 and almost nothing qualified. Needs places from the user. Chandigarh itself, Dehradun, Rishikesh, Haridwar, Mussoorie, Nainital, Mathura, Agra and Shimla now have food stories.
 2. Road stories for Delhi to Nainital, Delhi to Haridwar and Karnal to Chandigarh.
-3. "Take me there" button for "Stories around you" (passengers only, needs a check that the place is a food location).
+3. (Built in update 14: "Take me there" for exact pins. Still open: check the 64 food stories with no pin quality against the map.)
 4. (Done in update 12: a search box on the home screen.) Still open: a "Show all places" button, and Hindi place names for search.
 5. (Done in update 13: played stories come back after 14 days.)
 6. Features that need a new native build (4 free EAS builds left in this period): a chime before a story, audio focus and music ducking, spoken yes or no.
@@ -287,7 +287,7 @@ Waiting for the user's yes:
 - Shorter gap between stories when many are in reach (for example Meerut).
 
 Planned for later:
-- **"Take me there" button for food.** Only in "Stories around you" and for a passenger. Needs the food locations checked first (there are 79 food stories now).
+- **"Take me there" button** (built in update 14, not yet published): on the story card in "Stories around you" only (never in drive mode), for any story whose pin is exact, except road stories. It opens Google Maps driving directions. It needs the server to return `coordinateQuality`, so merge the branch to `main` first. 64 food stories and 205 others have no pin quality yet, so they get no button until checked.
 - Road stories for more roads (Delhi to Nainital, Delhi to Haridwar, Karnal to Chandigarh).
 
 Need a new native build (4 free EAS builds left in this period):

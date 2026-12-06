@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, View } from 'react-native';
 import { AppButton, Card, Choice, Gap, Screen } from '../ui';
 import { colors, radius, space, type } from '../theme';
+import { directionsUrl } from '../directions';
 import { haversineMeters } from '../geo';
 import { isMustHear } from '../interests';
 import type { Story, TriggerPoint } from '../types';
@@ -123,6 +124,18 @@ export function Around({
             ) : (
               <AppButton label="Play it again" kind="secondary" onPress={() => choose(open)} />
             )}
+            {directionsUrl(open) ? (
+              <View>
+                <Gap size={space.sm} />
+                <AppButton
+                  label="Take me there"
+                  kind="secondary"
+                  onPress={() => {
+                    Linking.openURL(directionsUrl(open)!).catch(() => {});
+                  }}
+                />
+              </View>
+            ) : null}
             {open.sourceUrl ? (
               <View>
                 <Gap size={space.sm} />
