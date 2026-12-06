@@ -4,7 +4,7 @@ import { z } from 'zod';
 import { db } from '../../common/db.js';
 import { RECOMMENDATION_CONFIG } from '../recommendation/config.js';
 import { dedupeStories } from './dedupe.js';
-import { findNearPoint } from './repository.js';
+import { findAllActive, findNearPoint } from './repository.js';
 
 // ---------------------------------------------------------------------------
 // Admin auth
@@ -76,6 +76,10 @@ const NearbyQuery = z.object({
   radiusMeters: z.coerce.number().positive().max(300000).default(100000),
   lang:         z.string().min(2).default('en'),
   limit:        z.coerce.number().int().positive().max(1000).default(500),
+});
+
+const AllQuery = z.object({
+  lang: z.string().min(2).default('en'),
 });
 
 const IdParam = z.object({ id: z.string().uuid() });
@@ -188,6 +192,36 @@ export async function contentRoutes(app: FastifyInstance) {
     );
 
     return reply.send({ total: result.rowCount, items: result.rows });
+  });
+
+  /**
+   * GET /v1/content/all?lang=hi
+   * Every active, verified story, for the review screen in the app's developer
+   * menu. It is the same public content the nearby search serves, with no
+   * radius, so an editor can read everything that has been written.
+   */
+  app.get('/v1/content/all', async (request, reply) => {
+    const { lang } = AllQuery.parse(request.query);
+    const rows = dedupeStories(await findAllActive(lang), row => row.en_title);
+    const stories = rows.map(row => ({
+      id: row.id,
+      title: row.title,
+      text: (row.long_description ?? row.short_description ?? '').replace(/\s+/g, ' ').trim(),
+      category: row.category,
+      tags: row.tags ?? [],
+      language: row.has_translation ? lang : 'en',
+      sourceName: row.source_name,
+      sourceUrl: row.source_url,
+      point: { lng: Number(row.lng), lat: Number(row.lat) },
+      coordinateQuality:
+        row.coordinate_quality === 'exact' || row.coordinate_quality === 'approximate'
+          ? row.coordinate_quality
+          : null,
+      confidence: Number(row.confidence),
+      storyType: row.story_type,
+      isRoadStory: row.has_route_line,
+    }));
+    return reply.send({ language: lang, storyCount: stories.length, stories });
   });
 
   /**

@@ -128,3 +128,50 @@ export async function findNearPoint(
   const result = await db.query(sql, [point.lng, point.lat, radiusMeters, language, minimumConfidence, limit]);
   return result.rows as NearbyStoryRow[];
 }
+
+export type ReviewStoryRow = {
+  id: string;
+  en_title: string;
+  title: string;
+  short_description: string;
+  long_description: string | null;
+  category: string;
+  tags: string[];
+  source_name: string;
+  source_url: string | null;
+  confidence: string;
+  story_type: string;
+  coordinate_quality: string | null;
+  has_translation: boolean;
+  has_route_line: boolean;
+  lng: number;
+  lat: number;
+  created_at: string;
+};
+
+/**
+ * Every active, verified story, for the editor's review screen in the app.
+ * Unlike the nearby search it has no radius and no confidence floor, so a
+ * reviewer can read everything that has been written.
+ */
+export async function findAllActive(language: string) {
+  const result = await db.query(
+    `SELECT
+       c.id, c.category, c.tags, c.source_name, c.source_url, c.confidence, c.story_type,
+       c.coordinate_quality, c.created_at,
+       ST_X(c.location) AS lng, ST_Y(c.location) AS lat,
+       (c.route_line IS NOT NULL) AS has_route_line,
+       te.title AS en_title,
+       COALESCE(t.title, te.title) AS title,
+       COALESCE(t.short_description, te.short_description) AS short_description,
+       COALESCE(t.long_description, te.long_description) AS long_description,
+       (t.content_id IS NOT NULL) AS has_translation
+     FROM content c
+     JOIN content_translations te ON te.content_id = c.id AND te.language = 'en'
+     LEFT JOIN content_translations t ON t.content_id = c.id AND t.language = $1
+     WHERE c.active = true AND c.verified = true
+     ORDER BY lower(te.title), c.created_at`,
+    [language],
+  );
+  return result.rows as ReviewStoryRow[];
+}
