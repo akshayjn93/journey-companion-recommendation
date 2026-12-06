@@ -27,3 +27,14 @@ export function directionsUrl(story: Story | null | undefined): string | null {
   const { lat, lng } = story!.point!;
   return `https://www.google.com/maps/dir/?api=1&destination=${lat.toFixed(6)},${lng.toFixed(6)}&travelmode=driving`;
 }
+
+/**
+ * A link that shows a story's pin on the map, with no directions. It is for
+ * the editor's review, to check where a pin really is. Any story with a place has one.
+ */
+export function pinUrl(story: Pick<Story, 'point'> | null | undefined): string | null {
+  const point = story?.point;
+  if (!point || !Number.isFinite(point.lat) || !Number.isFinite(point.lng)) return null;
+  if (Math.abs(point.lat) > 90 || Math.abs(point.lng) > 180) return null;
+  return `https://www.google.com/maps/search/?api=1&query=${point.lat.toFixed(6)},${point.lng.toFixed(6)}`;
+}

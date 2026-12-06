@@ -159,8 +159,9 @@ const styles = StyleSheet.create({
     flexGrow: 1,
     paddingHorizontal: space.xl,
     paddingTop: 64,
-    // Room below the last button, so the phone's navigation bar does not cover it.
-    paddingBottom: 56,
+    // Room below the last button, so the phone's navigation bar does not cover it
+    // (the three-button bar is tall, and the screen runs under it).
+    paddingBottom: 120,
   },
   fill: { flex: 1 },
   button: {

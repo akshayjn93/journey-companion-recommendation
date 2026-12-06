@@ -7,8 +7,14 @@
  * Usage:
  *   npm run backfill-quality -- file1.json file2.json ...          (writes)
  *   npm run backfill-quality -- --dry-run file1.json file2.json ... (only reports)
+ *   npm run backfill-quality -- --meta x.meta.json ...              (older notes files)
  *
  * A story with no coordinateQuality in its file is skipped: its pin stays "not known".
+ *
+ * --meta: reads the "stories" list in the notes files written next to the
+ * early content files. Those stories are matched by English title (their key
+ * was never recorded), and only stories whose pin is still "not known" are
+ * filled in. A quality already in the database is never changed.
  */
 
 import { readFileSync } from 'node:fs';
@@ -39,6 +45,7 @@ function contentKey(rec: Rec): string | null {
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
+  const meta = args.includes('--meta');
   const files = args.filter(arg => !arg.startsWith('--'));
   if (!files.length) {
     console.error('Give at least one content file.');
@@ -57,6 +64,24 @@ async function main() {
         records = JSON.parse(readFileSync(file, 'utf-8'));
       } catch {
         console.warn(`Could not read ${file}, skipping`);
+        continue;
+      }
+      if (meta) {
+        const list = (records as unknown as { stories?: { title?: string; coordinateQuality?: string }[] }).stories;
+        for (const item of Array.isArray(list) ? list : []) {
+          if (!item?.title || (item.coordinateQuality !== 'exact' && item.coordinateQuality !== 'approximate')) continue;
+          withQuality++;
+          const result = await client.query(
+            `UPDATE content c SET coordinate_quality = $2
+              FROM content_translations t
+             WHERE t.content_id = c.id AND t.language = 'en'
+               AND c.active AND c.coordinate_quality IS NULL
+               AND regexp_replace(lower(trim(t.title)), '\\s*[—–-]\\s*why it matters on this drive\\.?$', '') = $1`,
+            [item.title.trim().toLowerCase(), item.coordinateQuality],
+          );
+          if (result.rowCount) matched += result.rowCount;
+          else missed.push(`${item.title} (${file})`);
+        }
         continue;
       }
       if (!Array.isArray(records)) continue;

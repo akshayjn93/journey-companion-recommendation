@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Linking, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { AppButton, Card, Choice, Chips, Gap, Screen } from '../ui';
+import { pinUrl } from '../directions';
 import { colors, radius, space, type } from '../theme';
 import {
   filterStories,
@@ -109,6 +110,18 @@ export function Review({
           <Text style={type.small} selectable>
             Id: {open.id}
           </Text>
+          {pinUrl(open) ? (
+            <View>
+              <Gap size={space.sm} />
+              <AppButton
+                label="Show the pin on the map"
+                kind="secondary"
+                onPress={() => {
+                  Linking.openURL(pinUrl(open)!).catch(() => {});
+                }}
+              />
+            </View>
+          ) : null}
           {open.sourceUrl ? (
             <View>
               <Gap size={space.sm} />
