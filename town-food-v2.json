@@ -1,0 +1,279 @@
+[
+ {
+  "category": "food",
+  "tags": [
+   "mussoorie",
+   "veg",
+   "bakery",
+   "landour"
+  ],
+  "location": {
+   "lng": 78.1022389,
+   "lat": 30.4568405
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap node for Landour Bakehouse (shop=bakery)",
+  "confidence": 0.8,
+  "sourceName": "Homegrown",
+  "sourceUrl": "https://homegrown.co.in/article/801499/a-mussoorie-bakehouse-uses-century-old-recipes-from-the-british-era",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Landour Bakehouse bakes from an old hill cookbook",
+    "shortDescription": "A small bakery in Sisters Bazaar, Landour, that bakes cakes from the Landour Cookbook.",
+    "longDescription": "Landour Bakehouse sits in Sisters Bazaar, up in Landour above Mussoorie. It is said to bake from the Landour Cookbook, a book of hill recipes that locals put together long ago. Many cakes carry the names of the women who shared them. Try Vesta Miller's Mud Pie or Mrs Russel's Coffee Streusel Cake, with a hot coffee.",
+    "narrationHint": "Warm and unhurried, like a walk up a hill lane."
+   },
+   "hi": {
+    "title": "पुरानी पहाड़ी रेसिपी बुक से केक बनाती लैंडौर बेकहाउस",
+    "shortDescription": "लैंडौर के सिस्टर्स बाज़ार की एक छोटी बेकरी, जो लैंडौर कुकबुक से केक बनाती है।",
+    "longDescription": "लैंडौर बेकहाउस मसूरी के ऊपर लैंडौर के सिस्टर्स बाज़ार में है। कहा जाता है कि यह लैंडौर कुकबुक की रेसिपी से बेकिंग करती है। यह पहाड़ी रेसिपी की किताब है, जिसे यहाँ के लोगों ने बहुत पहले जोड़ा था। कई केक उन महिलाओं के नाम पर हैं जिन्होंने रेसिपी दी थी। वेस्टा मिलर्स मड पाई या मिसेज़ रसल का कॉफ़ी स्ट्रूसल केक आज़माइए, साथ में गर्म कॉफ़ी।"
+   }
+  },
+  "note": "relaxed source rule: Homegrown (8 Jun 2021, dishes and address) and district.in city guide (2 Dec 2026, shows it is still listed and running); also Garhwal Post 21 Sep 2025 mentions it. Founding date left out: no source states it. Owners not named in text. Veg tag because sources list only cakes, candy, coffee.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "mussoorie",
+   "non-veg",
+   "cafe",
+   "chocolate"
+  ],
+  "location": {
+   "lng": 78.0786744,
+   "lat": 30.4554513
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Chick Chocolate, Mall Road",
+  "confidence": 0.78,
+  "sourceName": "Garhwal Post",
+  "sourceUrl": "https://garhwalpost.in/?p=65920",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Chick Chocolate, a long-time Mall Road chocolate cafe",
+    "shortDescription": "A well-known cafe and chocolate shop on Mussoorie's Mall Road, named after a jazz musician.",
+    "longDescription": "Chick Chocolate is a long-running cafe on Mall Road in Kulri, Mussoorie. Its name is said to come from a jazz musician called Chic Chocolate. Locals know it for handmade chocolates, and it is popular with boarding school students at weekends. Order the thick chocolate shake, or the chocolate fudge cake with vanilla ice cream.",
+    "narrationHint": "Light and friendly, like a treat after a Mall Road walk."
+   },
+   "hi": {
+    "title": "माल रोड की पुरानी चॉकलेट कैफ़े, चिक चॉकलेट",
+    "shortDescription": "मसूरी की माल रोड पर एक जानी-मानी कैफ़े और चॉकलेट की दुकान, जिसका नाम एक जैज़ संगीतकार पर है।",
+    "longDescription": "चिक चॉकलेट मसूरी के कुलरी में माल रोड पर एक पुरानी कैफ़े है। कहा जाता है कि इसका नाम चिक चॉकलेट नाम के एक जैज़ संगीतकार पर पड़ा। यहाँ हाथ की बनी चॉकलेट मशहूर हैं। सप्ताहांत में बोर्डिंग स्कूल के बच्चे भी यहाँ आते हैं। गाढ़ा चॉकलेट शेक लीजिए, या वनीला आइसक्रीम के साथ चॉकलेट फ़ज केक।"
+   }
+  },
+  "note": "relaxed source rule: Garhwal Post (16 Jun 2024, location and name origin) and district.in guide (2 Dec 2026, still running); Homegrown (8 Jun 2021) for the menu. Founding year left out on purpose: Garhwal Post says 1945, district.in says the owner dates it to 1922, So City says 70 years. non-veg because Homegrown lists a Meat Lovers pizza.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "mussoorie",
+   "non-veg",
+   "tibetan",
+   "momos"
+  ],
+  "location": {
+   "lng": 78.077508,
+   "lat": 30.4562062
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Kalsang Friends corner, Mall Road",
+  "confidence": 0.77,
+  "sourceName": "district.in",
+  "sourceUrl": "https://www.district.in/blog/tibetan-food-mussoorie",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Kalsang, a Tibetan momo stop on Mall Road",
+    "shortDescription": "A two-floor Tibetan restaurant in Survey Colony on Mussoorie's Mall Road, known for momos and thukpa.",
+    "longDescription": "Kalsang Friends Corner is a Tibetan restaurant in Survey Colony on Mall Road, Mussoorie. It has two floors, with prayer flags and red walls. Its long menu mixes Tibetan, Chinese and Thai dishes. People come for momos, dim sums and thukpa. Try the devil momos or the Kalsang special thukpa, a hot noodle soup that is welcome on cold hill evenings.",
+    "narrationHint": "Cosy and warm, like stepping in from the cold."
+   },
+   "hi": {
+    "title": "माल रोड पर तिब्बती मोमो का ठिकाना, कालसंग",
+    "shortDescription": "मसूरी की माल रोड पर सर्वे कॉलोनी में दो मंज़िल का तिब्बती रेस्तरां, जो मोमो और थुक्पा के लिए जाना जाता है।",
+    "longDescription": "कालसंग फ्रेंड्स कॉर्नर मसूरी की माल रोड पर सर्वे कॉलोनी में एक तिब्बती रेस्तरां है। इसमें दो मंज़िलें हैं, जहाँ प्रार्थना के झंडे और लाल दीवारें हैं। इसके लंबे मेन्यू में तिब्बती, चाइनीज़ और थाई खाना है। लोग यहाँ मोमो, डिम सम और थुक्पा के लिए आते हैं। डेविल मोमो या कालसंग स्पेशल थुक्पा आज़माइए, जो ठंडी पहाड़ी शाम में गरम नूडल सूप है।"
+   }
+  },
+  "note": "relaxed source rule: district.in guide (2 Dec 2026, still running) and So City (2 May 2018, Survey Colony, two floors); weekendsxp (updated 7 Mar 2023) confirms meat dishes (prawn, mutton). Founding year and momo-cart origin left out: only district.in gives them (cart in 1989). So City and district.in are both city guides, not newspapers.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "nainital",
+   "non-veg",
+   "bakery"
+  ],
+  "location": {
+   "lng": 79.4548,
+   "lat": 29.3922
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap centre of Mallital; shop itself not in OpenStreetMap, source says Poplar Estate, Alps Hotel compound, just off Mall Road",
+  "confidence": 0.78,
+  "sourceName": "Incredible India (Ministry of Tourism)",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/uttarakhand/nainital/a-guide-to-nainitals-best-restaurants",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Sakley's, the pastry shop in a wooden cottage",
+    "shortDescription": "Sakley's is a pastry shop and restaurant just off Mall Road in Mallital. It is said to have started in 1944.",
+    "longDescription": "Sakley's Restaurant and Pastry Shop sits just off Mall Road in Mallital, Nainital. Guides say it began in 1944, in a wooden cottage. It still has a vintage look. Try the pastries, the cinnamon roll or the lava cake. Visitors say the chocolate items sell out by evening, so go early. The menu also has meat dishes.",
+    "narrationHint": "Warm and relaxed, like a tip from a local."
+   },
+   "hi": {
+    "title": "सैकलीज़, लकड़ी की कॉटेज वाली पेस्ट्री की दुकान",
+    "shortDescription": "सैकलीज़ नैनीताल के मल्लीताल में माल रोड के पास एक पेस्ट्री की दुकान और रेस्तरां है। कहा जाता है कि यह 1944 में शुरू हुआ था।",
+    "longDescription": "सैकलीज़ रेस्तरां और पेस्ट्री शॉप नैनीताल के मल्लीताल में माल रोड के पास है। गाइड बताते हैं कि यह 1944 में एक लकड़ी की कॉटेज में शुरू हुआ था। आज भी इसका पुराना रंग-रूप बना है। यहां पेस्ट्री, दालचीनी रोल या लावा केक चखिए। लोग कहते हैं चॉकलेट की चीज़ें शाम तक खत्म हो जाती हैं, इसलिए जल्दी जाइए। मेन्यू में मांसाहारी व्यंजन भी हैं।"
+   }
+  },
+  "note": "relaxed source rule: sources are Incredible India official tourism page (undated; 1944 claim) and Dream and Travel blog (10 Oct 2026, still running, 1944 claim, cinnamon roll). Outlook Traveller 8 Nov 2023 is a third read confirming location and menu. The 1944 date is used as 'guides say' because both sources agree, but they may not be fully independent; Dream and Travel also hints at an older 19th-century origin, so no founder or age fact is stated. Tagged non-veg as menu has chicken and mutton dishes. Coordinates approximate (Mallital centre).",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "nainital",
+   "veg",
+   "sweets"
+  ],
+  "location": {
+   "lng": 79.4548,
+   "lat": 29.3922
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap centre of Mallital; shop not in OpenStreetMap, sources place it on Bara Bazaar Road, Mallital",
+  "confidence": 0.76,
+  "sourceName": "Swaadyatra",
+  "sourceUrl": "https://www.swaadyatra.in/city/nainital",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Bal mithai at Mamu's in Bara Bazaar",
+    "shortDescription": "Mamu's is a sweet shop on Bara Bazaar Road in Mallital. Guides name it for bal mithai, the brown fudge of the Kumaon hills.",
+    "longDescription": "Bara Bazaar in Mallital, Nainital, is the old market lane for local sweets. Guides name Mamu's Naini Sweets here for bal mithai. It is a brown fudge made from roasted khoya, rolled in tiny sugar balls. Locals say the sweet grew popular in the British era. A vegetarian shop, with other sweets and chaat too. Buy a small box to carry home.",
+    "narrationHint": "Gentle and tasty, like describing a gift to carry home."
+   },
+   "hi": {
+    "title": "बड़ा बाजार में मामू की बाल मिठाई",
+    "shortDescription": "मामू नैनीताल के मल्लीताल में बड़ा बाजार रोड पर मिठाई की दुकान है। गाइड इसे कुमाऊं की बाल मिठाई के लिए बताते हैं।",
+    "longDescription": "नैनीताल के मल्लीताल का बड़ा बाजार स्थानीय मिठाइयों की पुरानी गली है। गाइड यहां मामू नैनी स्वीट्स का नाम बाल मिठाई के लिए लेते हैं। यह भुने खोए से बनी भूरी मिठाई है, जिस पर चीनी के छोटे दाने लगे होते हैं। स्थानीय लोग कहते हैं कि यह मिठाई अंग्रेज़ों के समय में लोकप्रिय हुई। यह शाकाहारी दुकान है, यहां दूसरी मिठाइयां और चाट भी मिलती हैं। घर ले जाने के लिए छोटा डिब्बा लीजिए।"
+   }
+  },
+  "note": "relaxed source rule: Swaadyatra (updated 8 May 2026, shows shop still listed) and The Hosteller (28 Mar 2025). Maps of India (2019) gives the Bara Bazaar Road address and vegetarian-only. No founding year used: a claim of 1850 jalebi seen only in a search snippet, not in a read source. Shop name varies across sources (Mamu's Shop, Mamu's Naini Sweets, Mamu's Sweet House). Coordinates approximate (Mallital centre). Sources are blogs only; newspaper not found.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "mathura",
+   "veg",
+   "kachori",
+   "breakfast"
+  ],
+  "location": {
+   "lng": 77.68536,
+   "lat": 27.49926
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Holi Gate, the market centre",
+  "confidence": 0.8,
+  "sourceName": "Uttar Pradesh Tourism (Incredible India)",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/mathura/enjoy-a-taste-of-mathura",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Oma Pehlwan's morning kachori near Holi Gate",
+    "shortDescription": "A well-known breakfast stall in old Mathura. Food guides send visitors here for bedai and kachori with potato curry.",
+    "longDescription": "Oma Pehlwan's kachori shop is a well-known breakfast stop near Holi Gate in old Mathura. Guides place it opposite Brijwasi Mithai Wala, in the Chatta Bazar and Tilak Dwar lanes. Visitors are told to order bedai or dal kachori with spicy potato curry. Some guides also mention hot jalebi. It is said to open early and close by late morning, so go early.",
+    "narrationHint": "Warm, hungry morning tone."
+   },
+   "hi": {
+    "title": "मथुरा में होली गेट के पास ओमा पहलवान की कचौड़ी",
+    "shortDescription": "पुराने मथुरा का जाना-माना नाश्ते का ठिकाना। खाने के गाइड यहाँ बेड़ई और कचौड़ी आलू की सब्ज़ी के साथ खाने को कहते हैं।",
+    "longDescription": "ओमा पहलवान की कचौड़ी की दुकान पुराने मथुरा में होली गेट के पास नाश्ते के लिए जानी जाती है। गाइड इसे ब्रजवासी मिठाई वाला के सामने, छत्ता बाज़ार और तिलक द्वार की गलियों में बताते हैं। यहाँ बेड़ई या दाल की कचौड़ी तीखी आलू की सब्ज़ी के साथ खाने को कहा जाता है। कुछ गाइड गरम जलेबी का भी नाम लेते हैं। कहा जाता है कि दुकान सुबह जल्दी खुलती है और देर सुबह तक बंद हो जाती है, इसलिए जल्दी जाइए।"
+   }
+  },
+  "note": "relaxed source rule. Sources: Incredible India (official tourism page, undated, read via WebFetch) and Outlook Traveller (updated 26 Feb 2024); tripmyvrindavan.com blog dated 20 Nov 2026 shows the shop still listed (it gives a different road, Govind Dev Marg; the story follows the two sources that agree on Holi Gate / Chatta Bazar). Yappe listing says hours 7:30 to 11:30; Wikivoyage says 8 to 2, so hours are hedged. No founding year in any source, none used. Coordinates are Holi Gate centre, approximate. A 2022 Slurrp piece also names it but is not used for facts.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "mathura",
+   "veg",
+   "sweets",
+   "peda"
+  ],
+  "location": {
+   "lng": 77.68536,
+   "lat": 27.49926
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for Holi Gate, the market centre",
+  "confidence": 0.8,
+  "sourceName": "Uttar Pradesh Tourism (Incredible India)",
+  "sourceUrl": "https://www.incredibleindia.gov.in/en/uttar-pradesh/mathura/enjoy-a-taste-of-mathura",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Brijwasi Mithai Wala, a peda name near Holi Gate",
+    "shortDescription": "One of the best-known sweet names in Mathura. Guides send visitors here for peda and rabri.",
+    "longDescription": "Brijwasi Mithai Wala, near Holi Gate in Mathura, is one of the best-known sweet names in the city. Food guides send visitors here for Mathura peda, in plain, kesar and dry fruit versions. Rabri and jalebi also get a mention. Several shops in the city use the Brijwasi name, so check the branch. This one stands on the Holi Gate side of the old town.",
+    "narrationHint": "Friendly, sweet-shop tone."
+   },
+   "hi": {
+    "title": "होली गेट के पास ब्रजवासी मिठाई वाला",
+    "shortDescription": "मथुरा के सबसे जाने-माने मिठाई नामों में से एक। गाइड यहाँ पेड़ा और रबड़ी खाने को कहते हैं।",
+    "longDescription": "मथुरा में होली गेट के पास ब्रजवासी मिठाई वाला शहर के जाने-माने मिठाई नामों में से एक है। खाने के गाइड यहाँ मथुरा का पेड़ा खाने को कहते हैं, सादा, केसर और मेवे वाला। रबड़ी और जलेबी का भी ज़िक्र मिलता है। शहर में कई दुकानें ब्रजवासी नाम से हैं, इसलिए दुकान देखकर जाइए। यह दुकान पुराने शहर में होली गेट की तरफ़ है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: Incredible India (official tourism page, undated) and trivenicabs.in food-tour page (updated 26 Nov 2026, shows it still running); Wikivoyage also agrees on the outlets. One guide claims 'over 100 years'; not used because no second source agrees. Many branches share the name; coordinates are Holi Gate centre, approximate. Live peda story is dish-led; this one is the named shop.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "agra",
+   "veg",
+   "sweets"
+  ],
+  "location": {
+   "lng": 78.0034,
+   "lat": 27.2011
+  },
+  "coordinateQuality": "approximate",
+  "coordinateSource": "OpenStreetMap point for a Bhagat Halwai shop on Mahatma Gandhi Road, Civil Lines (one of two OSM points; a local report places the original shop in Belanganj)",
+  "confidence": 0.8,
+  "sourceName": "The Better India",
+  "sourceUrl": "https://thebetterindia.com/web-stories/food/diwali-2025-sweets-savouries-iconic-legendary-shops-festival-10557918",
+  "familyFriendly": true,
+  "storyType": "verified_fact",
+  "translations": {
+   "en": {
+    "title": "Bhagat Halwai, Agra's sweet shop from 1795",
+    "shortDescription": "Bhagat Halwai is said to be one of the oldest sweet shops in Agra. Try its doda barfi.",
+    "longDescription": "Bhagat Halwai is one of the best-known sweet shops in Agra. Reports say it was started in 1795 by Lekh Raj Bhagat, and the family still runs it. A local report places the first shop in Belanganj, near the Yamuna. Today it sells many sweets and snacks. Order the doda barfi, a nutty sweet made with plenty of ghee.",
+    "narrationHint": "Calm and curious, like pointing out an old family shop."
+   },
+   "hi": {
+    "title": "आगरा की 1795 से चली आ रही मिठाई की दुकान, भगत हलवाई",
+    "shortDescription": "भगत हलवाई को आगरा की सबसे पुरानी मिठाई की दुकानों में गिना जाता है। यहाँ डोडा बर्फी चखिए।",
+    "longDescription": "भगत हलवाई आगरा की जानी-मानी मिठाई की दुकानों में से एक है। खबरों के मुताबिक इसे 1795 में लेख राज भगत ने शुरू किया था, और आज भी परिवार इसे चलाता है। एक स्थानीय रिपोर्ट पहली दुकान बेलनगंज में, यमुना के पास बताती है। आज यहाँ कई तरह की मिठाइयाँ और नमकीन मिलते हैं। डोडा बर्फी ज़रूर लीजिए। यह मेवे वाली मिठाई खूब घी में बनती है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: The Better India web story (13 Oct 2025) and Daily Jagran (16 Oct 2025), plus LocalSamosa (15 Aug 2022) for Belanganj. Newest 2025, about 14 months old. All agree on 1795 and Lekh Raj Bhagat. Doubts: Wanderlog says 1759 (ignored, listing site); generation counts differ so not used; two OSM points on MG Road, so coordinates approximate. Veg: sweets and snacks; no source says meat.",
+  "interestingness": 7.5
+ }
+]
