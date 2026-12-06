@@ -1,0 +1,104 @@
+[
+ {
+  "category": "food",
+  "tags": [
+   "rishikesh",
+   "veg",
+   "restaurant"
+  ],
+  "location": {
+   "lng": 78.3151186,
+   "lat": 30.1218195
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap building for Chotiwala restaurant (way 425936983)",
+  "confidence": 0.8,
+  "sourceName": "Vice; Curly Tales",
+  "sourceUrl": "https://www.vice.com/en/article/the-most-famous-feud-in-rishikesh-is-over-a-fat-brahmin-mascot-named-chotiwala/",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Chotiwala, a thali stop at Swarg Ashram",
+    "shortDescription": "Chotiwala is a vegetarian restaurant near Ram Jhula that says it has served since 1958. Its thali is the dish most people come for.",
+    "longDescription": "Chotiwala is a vegetarian restaurant in Swarg Ashram, near Ram Jhula in Rishikesh. It says it has been serving since 1958, and it is often named among the town's oldest restaurants. Most visitors come for the North Indian thali. The menu also has South Indian dishes, some Garhwali food and lassi. It is a simple, filling vegetarian meal by the Ganga.",
+    "narrationHint": "Calm, friendly tone, like a local pointing out a famous lunch stop."
+   },
+   "hi": {
+    "title": "स्वर्ग आश्रम का चोटीवाला, थाली के लिए मशहूर",
+    "shortDescription": "चोटीवाला राम झूला के पास का शाकाहारी रेस्टोरेंट है। यह खुद को 1958 से चलता बताता है। लोग यहाँ ज़्यादातर थाली खाने आते हैं।",
+    "longDescription": "चोटीवाला ऋषिकेश में राम झूला के पास, स्वर्ग आश्रम इलाके का शाकाहारी रेस्टोरेंट है। यह खुद को 1958 से चलता बताता है। इसे शहर के सबसे पुराने रेस्टोरेंट में गिना जाता है। ज़्यादातर लोग यहाँ उत्तर भारतीय थाली खाने आते हैं। मेन्यू में दक्षिण भारतीय खाना, कुछ गढ़वाली व्यंजन और लस्सी भी है। गंगा किनारे सादा और भरपेट शाकाहारी खाना मिलता है।"
+   }
+  },
+  "note": "relaxed source rule: VICE (Aug 2018, magazine) and Curly Tales (19 Oct 2026, news site, shows place still running); extra: Slurrp 2022, Humans of Uttarakhand (undated, 2021 images, lists hours). Founder names differ across sources (Har Swarup Agarwal vs brothers), so left out. Two Chotiwala restaurants exist side by side per VICE 2018; OSM point is one building. Mascot angle left out as Haridwar already has a mascot story.",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "rishikesh",
+   "veg",
+   "lassi"
+  ],
+  "location": {
+   "lng": 78.3002859,
+   "lat": 30.1050197
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap node 'Pappu Lassi Corner', Maya Kund",
+  "confidence": 0.78,
+  "sourceName": "SwaadYatra",
+  "sourceUrl": "https://www.swaadyatra.in/city/rishikesh",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Pappu Lassi, a thick glass of malai lassi",
+    "shortDescription": "A small lassi shop near Triveni Ghat that visitors and locals keep coming back to.",
+    "longDescription": "Pappu Lassi is a small lassi shop in the Mayakund bazaar of Rishikesh, a short walk from Triveni Ghat. Visitors say it serves thick curd lassi topped with malai. Guides list many flavours, such as plain, mango, banana and dry fruit. It is a cool stop after the evening aarti. Locals say people have come here for years.",
+    "narrationHint": "Say it slowly, like a tea-stall tip."
+   },
+   "hi": {
+    "title": "पप्पू लस्सी, मलाई वाली गाढ़ी लस्सी",
+    "shortDescription": "त्रिवेणी घाट के पास एक छोटी लस्सी की दुकान, जहाँ लोग बार-बार आते हैं।",
+    "longDescription": "पप्पू लस्सी ऋषिकेश के मायाकुंड बाज़ार में एक छोटी लस्सी की दुकान है। यह त्रिवेणी घाट से थोड़ी ही दूर पैदल है। लोग कहते हैं कि यहाँ मलाई वाली गाढ़ी दही की लस्सी मिलती है। सादी, आम, केला और मेवे वाली जैसी कई तरह की लस्सी बताई जाती है। शाम की आरती के बाद ठंडी लस्सी पीने के लिए यह अच्छी जगह है। स्थानीय लोग कहते हैं कि लोग यहाँ बरसों से आते हैं।"
+   }
+  },
+  "note": "relaxed source rule. Two city-guide blogs: SwaadYatra (updated 8 May 2026) and Travell budget guide (23 Mar 2026); both read and both show the shop running. Age left out (only 'regular for 20 years' quotes, no shop founding year). Sources disagree on glass vs kulhad, so vessel not mentioned. A Hosteller list (30 Sep 2026) places a 'Pappu Lassi Wala' at Laxman Jhula, so there may be more than one shop. OSM point is at Maya Kund, which matches Sluurpy's Mayakund Main Bazar address (listing only, not counted).",
+  "interestingness": 7.5
+ },
+ {
+  "category": "food",
+  "tags": [
+   "rishikesh",
+   "veg",
+   "ashram"
+  ],
+  "location": {
+   "lng": 78.3144658,
+   "lat": 30.1218314
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap point for Gita Bhawan, Swargashram",
+  "confidence": 0.77,
+  "sourceName": "Hindi Bhawan",
+  "sourceUrl": "https://hindibhawan.com/geeta-bhawan/",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Geeta Bhawan, simple ashram meals near Ram Jhula",
+    "shortDescription": "A big ashram in Swargashram that offers plain vegetarian meals to visitors and pilgrims.",
+    "longDescription": "Geeta Bhawan stands on the Ganga bank in Swargashram, near Ram Jhula in Rishikesh. It describes its food as simple and pure vegetarian, at low prices. Pilgrims are said to get free meals. Visitors also name its canteen for aloo puri, samosa and chole bhature. The campus has an Ayurvedic dispensary and a book shop. Dress modestly when you visit.",
+    "narrationHint": "Keep the tone calm and respectful."
+   },
+   "hi": {
+    "title": "गीता भवन, राम झूला के पास सादा आश्रम भोजन",
+    "shortDescription": "स्वर्गाश्रम का एक बड़ा आश्रम, जहाँ आने वालों को सादा शाकाहारी भोजन मिलता है।",
+    "longDescription": "गीता भवन ऋषिकेश के स्वर्गाश्रम में गंगा किनारे, राम झूला के पास है। यहाँ का भोजन सादा और शुद्ध शाकाहारी बताया जाता है, और दाम कम हैं। कहा जाता है कि तीर्थयात्रियों को मुफ़्त भोजन भी मिलता है। लोग यहाँ की कैंटीन में आलू पूरी, समोसा और छोले भटूरे का नाम लेते हैं। परिसर में आयुर्वेदिक औषधालय और किताबों की दुकान भी है। यहाँ आते समय सादे कपड़े पहनें।"
+   }
+  },
+  "note": "relaxed source rule. Two sources: Hindi Bhawan and Rishikesh App (both undated, copyright 2026, they agree on simple vegetarian food, free meals, dispensary). Third read: The Hosteller dated 30 Sep 2026 shows the canteen still running. Founding year left out (sources say 1925, 1936, 1944, 1923). Not a classic 'famous dish' story; borderline, drop if the team wants only dish-led stories.",
+  "interestingness": 7.5
+ }
+]
