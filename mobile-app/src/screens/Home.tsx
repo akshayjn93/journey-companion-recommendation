@@ -1,7 +1,8 @@
-import { Pressable, Text, View } from 'react-native';
+import { useMemo, useState } from 'react';
+import { Pressable, Text, TextInput, View } from 'react-native';
 import { AppButton, Card, Chips, Choice, Gap, Label, Screen } from '../ui';
-import { PLACES } from '../places';
-import { colors, space, type } from '../theme';
+import { findPlace, PLACES, searchPlaces } from '../places';
+import { colors, radius, space, type } from '../theme';
 import type { StoryLanguage } from '../types';
 
 /** The first screen people see: one big button to start a drive. */
@@ -36,6 +37,11 @@ export function Home({
   version: string;
   onVersionTap: () => void;
 }) {
+  const [search, setSearch] = useState('');
+  const query = search.trim();
+  const results = useMemo(() => searchPlaces(query), [query]);
+  const chosen = findPlace(destinationId);
+
   return (
     <Screen>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -60,15 +66,56 @@ export function Home({
       <Gap size={space.xl} />
       <Label>Heading somewhere? (optional)</Label>
       <Gap size={space.sm} />
-      <Chips
-        options={PLACES.map(place => ({ key: place.id, label: place.name }))}
-        values={destinationId ? [destinationId] : []}
-        onToggle={id => onDestination(id === destinationId ? null : id)}
+      {chosen ? (
+        <View>
+          <Chips
+            options={[{ key: chosen.id, label: chosen.name }]}
+            values={[chosen.id]}
+            onToggle={() => onDestination(null)}
+          />
+          <Gap size={space.sm} />
+        </View>
+      ) : null}
+      <TextInput
+        value={search}
+        onChangeText={setSearch}
+        placeholder={chosen ? 'Search another place' : 'Search a place, like Shimla'}
+        placeholderTextColor={colors.textMuted}
+        autoCapitalize="none"
+        autoCorrect={false}
+        clearButtonMode="while-editing"
+        returnKeyType="search"
+        accessibilityLabel="Search for the place you are heading to"
+        style={{
+          backgroundColor: colors.surface,
+          borderColor: colors.border,
+          borderWidth: 1,
+          borderRadius: radius.md,
+          color: colors.text,
+          fontSize: 16,
+          paddingHorizontal: space.md,
+          paddingVertical: space.md,
+        }}
       />
       <Gap size={space.sm} />
+      {query ? (
+        results.length ? (
+          <Chips
+            options={results.map(place => ({ key: place.id, label: place.name }))}
+            values={chosen ? [chosen.id] : []}
+            onToggle={id => {
+              onDestination(id === destinationId ? null : id);
+              setSearch('');
+            }}
+          />
+        ) : (
+          <Text style={type.small}>No place called "{search.trim()}" yet. We add places over time.</Text>
+        )
+      ) : null}
+      <Gap size={space.sm} />
       <Text style={type.small}>
-        Pick the place you are going to and its best stories play as you get close. Skip it to
-        hear stories about whatever you pass.
+        Type the place you are going to and pick it. Its best stories play as you get close. Skip
+        it to hear stories about whatever you pass. {PLACES.length} places so far.
       </Text>
 
       <Gap size={space.xl} />

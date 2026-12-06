@@ -27,7 +27,7 @@ The main product idea has not changed: "Navigation tells you where to go. Journe
 | App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
 | Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
 | Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
-| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **11**. |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **11** (update 12 is built, not yet published). |
 
 Live API for the app:
 `GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
@@ -169,10 +169,10 @@ Some of these overlap or were later replaced. The database total (467) is the tr
 
 ## 8. Open work (not started unless noted)
 
-1. Town food stories for Delhi to Chandigarh (user to send places or relax the source rule).
+1. Town food stories for the Delhi to Chandigarh road towns (Karnal, Panipat, Kurukshetra, Ambala): searched under the relaxed rule on 2026-12-06 and almost nothing qualified. Needs places from the user. Chandigarh itself, Dehradun, Rishikesh, Haridwar, Mussoorie, Nainital, Mathura, Agra and Shimla now have food stories.
 2. Road stories for Delhi to Nainital, Delhi to Haridwar and Karnal to Chandigarh.
 3. "Take me there" button for "Stories around you" (passengers only, needs a check that the place is a food location).
-4. A full-screen place list with search.
+4. (Done in update 12: a search box on the home screen.) Still open: a "Show all places" button, and Hindi place names for search.
 5. Bring played stories back after 14 days.
 6. Features that need a new native build (4 free EAS builds left in this period): a chime before a story, audio focus and music ducking, spoken yes or no.
 7. Bigger projects: recorded audio (it would add to app size), Android Auto and CarPlay, train mode, an iOS test route. See section 12.
@@ -283,7 +283,7 @@ RoadTales is the closest product we know (iPhone, CarPlay, AI-written stories fr
 
 Waiting for the user's yes:
 - Played stories come back after 14 days.
-- Full-screen place list with search, in place of the chips.
+- (Built in update 12, 2026-12-06: a search box replaces the long list of place chips. Type a name, or another spelling such as Gurgaon, Simla or Dehra Dun, and pick a result. Hindi spelling is not searchable yet.)
 - Shorter gap between stories when many are in reach (for example Meerut).
 
 Planned for later:

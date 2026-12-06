@@ -58,6 +58,45 @@ export const PLACES: Place[] = [
 
 PLACES.sort((a, b) => a.name.localeCompare(b.name));
 
+/** Other spellings people type, so a search still finds the place. */
+const ALIASES: Record<string, string[]> = {
+  gurugram: ['gurgaon'],
+  shimla: ['simla'],
+  dehradun: ['dehra dun', 'doon'],
+  ayodhya: ['faizabad'],
+  haridwar: ['hardwar'],
+  mussoorie: ['mussouri', 'mussourie'],
+  nainital: ['naini tal'],
+  kannauj: ['kanauj'],
+  sonipat: ['sonepat'],
+  etawah: ['itawa'],
+  kurukshetra: ['thanesar'],
+};
+
+function normal(text: string): string {
+  return text.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Places that match what the person typed: names that start with it first,
+ * then names that contain it, then other spellings. An empty search gives
+ * nothing, so the caller decides what to show.
+ */
+export function searchPlaces(query: string, limit = 12): Place[] {
+  const q = normal(query);
+  if (!q) return [];
+  const starts: Place[] = [];
+  const contains: Place[] = [];
+  const alias: Place[] = [];
+  for (const place of PLACES) {
+    const name = normal(place.name);
+    if (name.startsWith(q)) starts.push(place);
+    else if (name.includes(q)) contains.push(place);
+    else if ((ALIASES[place.id] ?? []).some(a => normal(a).includes(q))) alias.push(place);
+  }
+  return [...starts, ...contains, ...alias].slice(0, limit);
+}
+
 export function findPlace(id: string | null | undefined): Place | null {
   return PLACES.find(place => place.id === id) ?? null;
 }
