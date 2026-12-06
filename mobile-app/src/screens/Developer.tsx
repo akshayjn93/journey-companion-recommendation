@@ -17,6 +17,7 @@ export function Developer({
   onStartPlanned,
   onPreviewJourney,
   onPreviewNearby,
+  onReview,
   playLog,
   onShareLog,
   onClearLog,
@@ -31,6 +32,7 @@ export function Developer({
   onStartPlanned: () => void;
   onPreviewJourney: () => void;
   onPreviewNearby: () => void;
+  onReview: () => void;
   playLog: PlayLogEntry[];
   onShareLog: () => void;
   onClearLog: () => void;
@@ -74,6 +76,13 @@ export function Developer({
       <AppButton label="Preview this journey ID" kind="secondary" disabled={loading} onPress={onPreviewJourney} />
       <Gap size={space.sm} />
       <AppButton label="Preview stories near me" kind="secondary" disabled={loading} onPress={onPreviewNearby} />
+      <Gap size={space.xl} />
+      <Label>Read and review every story</Label>
+      <AppButton label="Review all stories" kind="secondary" disabled={loading} onPress={onReview} />
+      <Gap size={space.sm} />
+      <Text style={type.small}>
+        Read each story in full, search them, mark them Good, Needs a change or Remove, and share your marks.
+      </Text>
       {error ? (
         <View>
           <Gap size={space.md} />

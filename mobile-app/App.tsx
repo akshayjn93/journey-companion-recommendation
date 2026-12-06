@@ -27,6 +27,9 @@ import { PreviewScreen } from './src/PreviewScreen';
 import { getRatings, loadRatings, rateStory, subscribeRatings, type Rating } from './src/ratings';
 import { Around } from './src/screens/Around';
 import { Developer } from './src/screens/Developer';
+import { Review } from './src/screens/Review';
+import { reviewReport, type ReviewMarks, type ReviewStory, type Verdict } from './src/review';
+import { fetchAllStories, readMarks, saveMarks } from './src/reviewStore';
 import { Driving } from './src/screens/Driving';
 import { Home } from './src/screens/Home';
 import { Onboarding } from './src/screens/Onboarding';
@@ -50,7 +53,7 @@ import {
   type DrivingState,
 } from './src/store';
 import { buildTripSummary, type TripSummary } from './src/trip';
-import type { Story, TriggerPoint } from './src/types';
+import type { Story, StoryLanguage, TriggerPoint } from './src/types';
 import { fitsDiet, type InterestKey } from './src/interests';
 import { Screen } from './src/ui';
 import { hasVoiceFor, loadVoiceSettings } from './src/voice';
@@ -59,11 +62,11 @@ installGlobalErrorHandler();
 
 // Changes sent through Expo Update keep the same version and build number, so
 // this counter is the only way to see on the phone that an update arrived.
-const UPDATE_NUMBER = 14;
+const UPDATE_NUMBER = 15;
 
 const VERSION = `${appConfig.expo.version} (build ${appConfig.expo.android.versionCode}, update ${UPDATE_NUMBER})`;
 
-type Page = 'home' | 'settings' | 'developer';
+type Page = 'home' | 'settings' | 'developer' | 'review';
 
 const NO_HINDI_VOICE =
   'This phone has no Hindi voice yet. Open Settings in Safarnama to see how to add one, or switch to English.';
@@ -99,6 +102,11 @@ export default function App() {
   // "Stories around you". During a drive it uses the stories already saved;
   // from the home screen it downloads the ones near the phone.
   const [aroundOpen, setAroundOpen] = useState(false);
+  const [reviewStories, setReviewStories] = useState<ReviewStory[]>([]);
+  const [reviewMarks, setReviewMarks] = useState<ReviewMarks>({});
+  const [reviewLoading, setReviewLoading] = useState(false);
+  const [reviewError, setReviewError] = useState<string | null>(null);
+  const [reviewLanguage, setReviewLanguage] = useState<StoryLanguage>('en');
   const [around, setAround] = useState<{ stories: Story[]; position: TriggerPoint } | null>(null);
   const [aroundPlayingId, setAroundPlayingId] = useState<string | null>(null);
   const [heardIds, setHeardIds] = useState<ReadonlySet<string>>(new Set());
@@ -148,6 +156,10 @@ export default function App() {
       }
       if (trip) {
         setTrip(null);
+        return true;
+      }
+      if (page === 'review') {
+        setPage('developer');
         return true;
       }
       if (page === 'developer') {
@@ -386,6 +398,51 @@ export default function App() {
     ]);
   };
 
+  // ---- Review of every story (developer menu) ---------------------------
+  const loadReview = async (language: StoryLanguage) => {
+    setReviewLanguage(language);
+    setReviewLoading(true);
+    setReviewError(null);
+    try {
+      setReviewStories(await fetchAllStories(settings.apiBase, language));
+    } catch (err: any) {
+      await recordError('Review stories', err);
+      setReviewError(friendly(err, 'Could not get the stories. Please try again.'));
+    } finally {
+      setReviewLoading(false);
+    }
+  };
+
+  const openReview = async () => {
+    setReviewMarks(await readMarks());
+    setPage('review');
+    await loadReview(settings.storyLanguage);
+  };
+
+  const markStory = (id: string, change: { verdict?: Verdict | null; note?: string }) => {
+    setReviewMarks(current => {
+      const before = current[id] ?? { verdict: null, note: '', at: 0 };
+      const next = {
+        ...current,
+        [id]: {
+          verdict: change.verdict !== undefined ? change.verdict : before.verdict,
+          note: change.note !== undefined ? change.note : before.note,
+          at: Date.now(),
+        },
+      };
+      saveMarks(next);
+      return next;
+    });
+  };
+
+  const shareReview = async () => {
+    try {
+      await Share.share({ title: 'Safarnama story review', message: reviewReport(reviewStories, reviewMarks) });
+    } catch (err) {
+      await recordError('Share review', err);
+    }
+  };
+
   const openDeveloper = async () => {
     setError(null);
     setPlayLog(await readPlayLog());
@@ -489,6 +546,22 @@ export default function App() {
     );
   }
 
+  if (page === 'review') {
+    return (
+      <Review
+        stories={reviewStories}
+        marks={reviewMarks}
+        language={reviewLanguage}
+        loading={reviewLoading}
+        error={reviewError}
+        onLanguage={loadReview}
+        onMark={markStory}
+        onShare={shareReview}
+        onBack={() => setPage('developer')}
+      />
+    );
+  }
+
   if (page === 'developer') {
     return (
       <Developer
@@ -499,6 +572,7 @@ export default function App() {
         onStartPlanned={handleStartPlanned}
         onPreviewJourney={() => handlePreview('journey')}
         onPreviewNearby={() => handlePreview('nearby')}
+        onReview={openReview}
         playLog={playLog}
         onShareLog={handleShareLog}
         onClearLog={handleClearLog}
