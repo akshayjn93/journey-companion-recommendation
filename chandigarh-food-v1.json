@@ -1,0 +1,37 @@
+[
+ {
+  "category": "food",
+  "tags": [
+   "chandigarh",
+   "sector-17",
+   "veg",
+   "sweet-shop"
+  ],
+  "location": {
+   "lng": 76.7840822,
+   "lat": 30.7382313
+  },
+  "coordinateQuality": "exact",
+  "coordinateSource": "OpenStreetMap way for Sindhi Sweets, Himalaya Marg, Sector 17",
+  "confidence": 0.78,
+  "sourceName": "District (blog)",
+  "sourceUrl": "https://www.district.in/blog/desserts-chandigarh",
+  "familyFriendly": true,
+  "storyType": "local_tradition",
+  "translations": {
+   "en": {
+    "title": "Sindhi Sweets in the Sector 17 market",
+    "shortDescription": "A sweet shop and bakery in Sector 17 that says it has served since 1976. Known for kaju katli, hot gulab jamun and lassi.",
+    "longDescription": "Sindhi Sweets, in the Sector 17 market of Chandigarh, says it has been serving since 1976. It is a sweet shop with a bakery and a small eating counter. Try the kaju katli, hot gulab jamun or sweet lassi. For something savoury, people order chole bhature and aloo tikki. It is said to be one of the older shops in this market.",
+    "narrationHint": "Warm and simple, like a local tip."
+   },
+   "hi": {
+    "title": "सेक्टर 17 बाज़ार की सिंधी स्वीट्स",
+    "shortDescription": "सेक्टर 17 की मिठाई और बेकरी की दुकान, जो 1976 से चलने की बात कहती है। काजू कतली, गरम गुलाब जामुन और लस्सी के लिए जानी जाती है।",
+    "longDescription": "सेक्टर 17 के बाज़ार में सिंधी स्वीट्स है। दुकान का कहना है कि वह 1976 से यहाँ चल रही है। यह मिठाई की दुकान है, जहाँ बेकरी और खाने का छोटा काउंटर भी है। काजू कतली, गरम गुलाब जामुन या मीठी लस्सी आज़माइए। नमकीन में लोग छोले भटूरे और आलू टिक्की मँगाते हैं। कहते हैं कि यह इस बाज़ार की पुरानी दुकानों में से एक है।"
+   }
+  },
+  "note": "relaxed source rule. Sources: District blog (dated 27 Oct 2026, shows shop running, Sector 17 Market, 1976) and Chandigarh Bytes blog (undated, about 2022, 1976, same dishes). EazyDiner 2021 only for Sector 17 lassi. Both agree on 1976, kept hedged as shop's own claim. A district.in outlet listing for the Elante Mall branch also says since 1976. One Wanderlog snippet hinted at a conflicting '32-year' age; unresolved. Not independent of a reviewer-style tone; no newspaper source.",
+  "interestingness": 7.5
+ }
+]

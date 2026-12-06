@@ -135,6 +135,7 @@ DATABASE_URL='<the live connection string>' node --import tsx scripts/import-con
 | `delhi-mussoorie-content-v1.json` | 30 | Delhi to Mussoorie, Dehradun |
 | `delhi-lucknow-ayodhya-content-v1.json` | 61 | Muzaffarnagar and Delhi to Lucknow, Lucknow to Ayodhya, 5 road stories (Agra–Lucknow Expressway, old Delhi to Lucknow road) |
 | `delhi-ganga-expressway-content-v1.json` | 40 | Ganga Expressway, 5 road stories |
+| `chandigarh-food-v1.json` | 1 | Sindhi Sweets, Sector 17 (relaxed source rule, live 2026-12-06). Not written: Capital Bakery (needs a second independent source), Puran Singh Dhaba in Ambala Cantt (no recent source shows it open), Resham Dhaba in Murthal (veg or non-veg unconfirmed) |
 | `dehradun-food-v1.json` | 3 | Dehradun food under a relaxed source rule (live 2026-12-06): two readable sources, which may be local food blogs, local news or city guides; one dated within 18 months; every claim hedged; confidence 0.78 to 0.85 |
 | `delhi-ambala-rail-stories-v1.json` | 13 | First train-passenger batch, Delhi to Ambala railway (live 2026-12-05) |
 
