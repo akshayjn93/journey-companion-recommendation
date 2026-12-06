@@ -17,6 +17,8 @@ import type { Story, TriggerPoint } from '../types';
 type Filter = 'all' | 'food' | 'places';
 
 const MAX_SHOWN = 40;
+/** Stories further than this from the phone are not listed. */
+export const AROUND_MAX_METERS = 25000;
 
 function distanceText(meters: number): string {
   if (meters < 950) return `${Math.max(50, Math.round(meters / 50) * 50)} m`;
@@ -57,6 +59,8 @@ export function Around({
             : null;
         return { story, meters };
       })
+      // A story further than this is not "around you". Without a position yet, show all.
+      .filter(item => item.meters === null || item.meters <= AROUND_MAX_METERS)
       .filter(item =>
         filter === 'all'
           ? true
@@ -81,7 +85,8 @@ export function Around({
       <Text style={type.title}>Stories around you</Text>
       <Gap size={space.sm} />
       <Text style={type.small}>
-        Nearest first. Tap one to hear it. Best used when you are parked, or by a passenger.
+        Nearest first, within {AROUND_MAX_METERS / 1000} km. Tap one to hear it. Best used when you
+        are parked, or by a passenger.
       </Text>
 
       <Gap />
@@ -141,7 +146,9 @@ export function Around({
         </Text>
       ) : null}
       {sorted.length === 0 ? (
-        <Text style={type.body}>No stories of this kind near you yet.</Text>
+        <Text style={type.body}>
+          No stories of this kind within {AROUND_MAX_METERS / 1000} km of you yet.
+        </Text>
       ) : null}
 
       {sorted.map(({ story, meters }) => {
@@ -171,7 +178,7 @@ export function Around({
         <View>
           <Gap size={space.md} />
           <Text style={[type.small, { textAlign: 'center' }]}>
-            Showing the {MAX_SHOWN} nearest.
+            Showing the {MAX_SHOWN} nearest, within {AROUND_MAX_METERS / 1000} km.
           </Text>
         </View>
       ) : null}

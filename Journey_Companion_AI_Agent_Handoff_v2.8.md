@@ -27,7 +27,7 @@ The main product idea has not changed: "Navigation tells you where to go. Journe
 | App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
 | Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
 | Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
-| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **11** (update 12 is built, not yet published). |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **12** (update 13 is built, not yet published). |
 
 Live API for the app:
 `GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
@@ -73,11 +73,11 @@ The app checks two distances for each story: how far **ahead** of the car it is,
 Other rules:
 - **Road stories** play either direction, only as filler (a normal story always goes first), and only after **12 quiet minutes**. They are ignored at walking pace and when a destination is set.
 - **Gap between stories** is the listener's setting: Quiet 8, Normal 5, Talkative 3 minutes (`settings.ts`; Normal is the default). Close stories at walking pace use 2 minutes at most; destination stories 60 seconds. Idea not built: halve the gap when 8 or more stories are in reach (a Delhi ride on 2026-12-06 showed 7 to 18 stories in reach but one story per 8.6 minutes; the user wants to re-test and check which setting was on).
-- **Played stories** are remembered, so a story does not repeat on the same device. Bringing played stories back after 14 days is **not built yet**.
+- **Played stories** are remembered, so a story does not repeat on the same device. A played story comes back after **14 days** (`playedMemory.ts`; built in update 13, 2026-12-06). The time each story was told is stored under `journey-companion:explore-played-at`. Stories saved by an older version count as told on the day of the update. "Forget played stories" clears everything.
 - **Destination ("Heading somewhere?")**: the person picks a place from `places.ts` (A to Z). Stories inside that place's radius play first, starting 20 km out, with at least 60 seconds between them. Places list has 39 entries (Shimla and Solan added in update 11). A place's radius is set per place in `places.ts`.
 - **Voice**: `keepVoiceWarm` plays a silent utterance every 2.5 minutes so the voice does not go cold (it took about 10 seconds to start after long silence). The English rate is 0.85. Whether the keep-warm fix works on the phone is **not confirmed**.
 - **Vegetarian setting**: when on, non-veg food stories are skipped.
-- **Play log** (`playLog.ts`, `locationTask.ts`): records `drive_started`, `drive_stopped`, a `position` event every 2 minutes (with heading and what was tellable), and `startDelaySeconds`. Maximum 1500 entries. Use it to check a drive. Two drives (2026-11-29 and 2026-12-01) shaped most of these rules.
+- **Play log** (`playLog.ts`, `locationTask.ts`): from update 13 each story event also records the voice used (`voice`, `voiceNeedsInternet`) and whether the last story download reached the server (`lastDownloadOk`, `lastDownloadMinutesAgo`; a clue to whether the phone had internet, with no extra package). It records `drive_started`, `drive_stopped`, a `position` event every 2 minutes (with heading and what was tellable), and `startDelaySeconds`. Maximum 1500 entries. Use it to check a drive. Two drives (2026-11-29 and 2026-12-01) shaped most of these rules.
 
 ## 5. Story data and how stories get in
 
@@ -173,7 +173,7 @@ Some of these overlap or were later replaced. The database total (467) is the tr
 2. Road stories for Delhi to Nainital, Delhi to Haridwar and Karnal to Chandigarh.
 3. "Take me there" button for "Stories around you" (passengers only, needs a check that the place is a food location).
 4. (Done in update 12: a search box on the home screen.) Still open: a "Show all places" button, and Hindi place names for search.
-5. Bring played stories back after 14 days.
+5. (Done in update 13: played stories come back after 14 days.)
 6. Features that need a new native build (4 free EAS builds left in this period): a chime before a story, audio focus and music ducking, spoken yes or no.
 7. Bigger projects: recorded audio (it would add to app size), Android Auto and CarPlay, train mode, an iOS test route. See section 12.
 8. Human review of stories and Hindi.
@@ -282,7 +282,7 @@ RoadTales is the closest product we know (iPhone, CarPlay, AI-written stories fr
 ### 12.3 Feature list discussed with the user (as of 2026-12-04)
 
 Waiting for the user's yes:
-- Played stories come back after 14 days.
+- (Built in update 13: played stories come back after 14 days.)
 - (Built in update 12, 2026-12-06: a search box replaces the long list of place chips. Type a name, or another spelling such as Gurgaon, Simla or Dehra Dun, and pick a result. Hindi spelling is not searchable yet.)
 - Shorter gap between stories when many are in reach (for example Meerut).
 

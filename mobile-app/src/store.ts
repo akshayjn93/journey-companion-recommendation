@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { pruneRemembered, updateRecord, type PlayedAt } from './playedMemory';
 import type { JourneyMode, Story, StoryLanguage, TriggerPoint } from './types';
 
 const JOURNEY_KEY = 'journey-companion:saved-journey';
@@ -6,6 +7,8 @@ const PROGRESS_KEY = 'journey-companion:progress';
 // Stories already told in explore mode. Kept between explore sessions, so a
 // daily drive does not repeat the same stories.
 const EXPLORE_PLAYED_KEY = 'journey-companion:explore-played';
+// When each of those stories was told. After 14 days a story can be told again.
+const EXPLORE_PLAYED_AT_KEY = 'journey-companion:explore-played-at';
 
 export type DrivingState = {
   isDriving: boolean;
@@ -69,17 +72,47 @@ function saveProgress() {
     isDriving: state.isDriving,
   });
   if (state.mode === 'explore') {
-    enqueueWrite(EXPLORE_PLAYED_KEY, [...state.triggeredIds]);
+    const told = [...state.triggeredIds];
+    enqueueWrite(EXPLORE_PLAYED_KEY, told);
+    // The time each story was told, so it can be told again after 14 days.
+    writeQueue = writeQueue
+      .then(async () => {
+        const record = await loadPlayedAt();
+        await AsyncStorage.setItem(
+          EXPLORE_PLAYED_AT_KEY,
+          JSON.stringify(updateRecord(told, record, Date.now())),
+        );
+      })
+      .catch(() => {});
   }
 }
 
-/** Stories already told in earlier explore sessions. */
+async function loadPlayedAt(): Promise<PlayedAt> {
+  try {
+    const raw = await AsyncStorage.getItem(EXPLORE_PLAYED_AT_KEY);
+    const parsed = raw ? JSON.parse(raw) : {};
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+/**
+ * Stories told in earlier explore sessions that are still remembered. A story
+ * told more than 14 days ago is forgotten, so it can be told again.
+ */
 export async function readExplorePlayed(): Promise<string[]> {
   await writeQueue;
   try {
     const raw = await AsyncStorage.getItem(EXPLORE_PLAYED_KEY);
     const parsed = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed.filter(id => typeof id === 'string') : [];
+    const ids: string[] = Array.isArray(parsed) ? parsed.filter(id => typeof id === 'string') : [];
+    const { keep, playedAt } = pruneRemembered(ids, await loadPlayedAt(), Date.now());
+    if (keep.length !== ids.length || !(await AsyncStorage.getItem(EXPLORE_PLAYED_AT_KEY))) {
+      enqueueWrite(EXPLORE_PLAYED_KEY, keep);
+      enqueueWrite(EXPLORE_PLAYED_AT_KEY, playedAt);
+    }
+    return keep;
   } catch {
     return [];
   }
@@ -95,6 +128,7 @@ export async function forgetExplorePlayed(): Promise<void> {
   } else {
     enqueueWrite(EXPLORE_PLAYED_KEY, []);
   }
+  enqueueWrite(EXPLORE_PLAYED_AT_KEY, {});
   await writeQueue;
 }
 
@@ -134,6 +168,11 @@ export function hydrate(): Promise<void> {
         const progress = progressRaw ? JSON.parse(progressRaw) : null;
         if (progress && progress.journeyId === state.journeyId) {
           state.triggeredIds = new Set(progress.triggeredIds ?? []);
+          if (state.mode === 'explore') {
+            // Stories told more than 14 days ago can be told again.
+            const { keep } = pruneRemembered([...state.triggeredIds], await loadPlayedAt(), Date.now());
+            state.triggeredIds = new Set(keep);
+          }
           state.queuedIds = Array.isArray(progress.queuedIds) ? progress.queuedIds : [];
           state.isPaused = Boolean(progress.isPaused);
           state.driveStartedAt = typeof progress.driveStartedAt === 'string' ? progress.driveStartedAt : null;

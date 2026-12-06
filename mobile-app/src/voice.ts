@@ -67,6 +67,13 @@ export function getVoiceFor(language: StoryLanguage): string | undefined {
   return chosen[language] ?? (language === 'hi' ? fallback.hi : undefined);
 }
 
+/** For the play log: which voice a story used, and whether that voice needs internet. */
+export function describeVoice(language: StoryLanguage): { voice: string; voiceNeedsInternet: boolean } {
+  const id = getVoiceFor(language);
+  if (!id) return { voice: 'phone default', voiceNeedsInternet: false };
+  return { voice: id, voiceNeedsInternet: needsInternet({ name: id, identifier: id }) };
+}
+
 /** True when the phone has at least one voice for this language. */
 export function hasVoiceFor(language: StoryLanguage): boolean {
   return Boolean(fallback[language]);

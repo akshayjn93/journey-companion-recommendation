@@ -1,3 +1,4 @@
+import { connectionForLog } from './connection';
 import { haversineMeters } from './geo';
 import { markStep, recordError } from './diagnostics';
 import { isSpeaking, speakStory, stopSpeaking, type EndReason } from './narration';
@@ -5,6 +6,7 @@ import { logPlay } from './playLog';
 import { GAP_MINUTES, getSettings } from './settings';
 import { getState, setState } from './store';
 import type { Story } from './types';
+import { describeVoice } from './voice';
 
 /**
  * Quiet time between the end of one story and the start of the next.
@@ -145,6 +147,8 @@ export function playNext(position?: Position, gapMs: number = minGapMs()): Story
     distanceMeters: distanceTo(story, here),
     speedKmh: here?.speedKmh,
     accuracyMeters: here?.accuracyMeters,
+    ...describeVoice(story.language === 'hi' ? 'hi' : 'en'),
+    ...connectionForLog(),
   });
   markStep(`Speaking story "${story.title}"`);
   speakStory(
@@ -171,6 +175,7 @@ function onStoryEnd(
     listenedSeconds,
     startDelaySeconds,
     distanceMeters: distanceTo(story, lastPosition),
+    ...describeVoice(story.language === 'hi' ? 'hi' : 'en'),
   });
   if (reason === 'no_voice') {
     // Nothing was heard, so the story does not count as played, and we try

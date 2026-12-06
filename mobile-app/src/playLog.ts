@@ -41,6 +41,12 @@ export type PlayLogEntry = {
   listenedSeconds?: number;
   /** Seconds the phone took to begin speaking, on the story's last event. */
   startDelaySeconds?: number;
+  /** Story events: the voice used ('phone default' when none was named) and whether it needs internet. */
+  voice?: string;
+  voiceNeedsInternet?: boolean;
+  /** Story events: whether the last story download reached the server, and how long ago. */
+  lastDownloadOk?: boolean;
+  lastDownloadMinutesAgo?: number;
   /** 'position' entries: where the phone was, and the heading it was travelling in. */
   lng?: number;
   lat?: number;
