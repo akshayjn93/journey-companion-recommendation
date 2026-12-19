@@ -108,6 +108,7 @@ DATABASE_URL='<the live connection string>' node --import tsx scripts/import-con
 - Legends are worded as legends (`local_tradition`).
 - Hedge claims that sources dispute ("said to", "described as").
 - Whole-road stories never say "ahead", "behind", "start", "end", "entered".
+- **Wording of spot stories (decided 2026-12-20):** a spot story is told up to 2 km before its pin (and 1 km to the side), so it must not say "here", "the station you are passing" or "under your wheels". Write "near here", "just ahead" or "a little way ahead", and "there" for the place itself. Words that say the listener is at the spot belong only to road stories (told on the road). A tight `here` tier (600 m ahead, 400 m side) was considered and not built: the user preferred fixing the wording. The two stories that triggered this (the Formula One track and Afghanistan's home cricket ground) were reworded on 2026-12-20 (`spot-wording-edits-v1.json`). About 17 other spot stories still use "here" or "you are passing" wording and can be reworded the same way when wanted.
 - Religious or political places (for example Ayodhya, Sambhal): neutral, well-sourced facts only.
 - Coordinates: real, from Wikipedia or OpenStreetMap. Never guess. Mark `coordinateQuality` honestly. Town-centre pins are `approximate`.
 - Food: only famous, real, still-running places, confirmed by a major newspaper, magazine or official tourism page. Travel blogs and listing sites alone are not enough.
