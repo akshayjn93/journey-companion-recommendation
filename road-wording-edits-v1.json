@@ -1,0 +1,67 @@
+[
+  {
+    "match": "165 kilometres of concrete to Agra",
+    "convertToRoadStory": { "lineFromTitle": "This road was first planned as the Taj Expressway" },
+    "en": {
+      "title": "A 165-kilometre road made of concrete",
+      "replace": [["Before that, this drive to Agra took around four hours.", "Before that, the drive between Noida and Agra took around four hours."]]
+    },
+    "hi": {
+      "title": "कंक्रीट की बनी 165 किलोमीटर की सड़क",
+      "replace": [["उससे पहले आगरा तक के इस सफ़र में क़रीब चार घंटे लगते थे।", "उससे पहले नोएडा और आगरा के बीच के इस सफ़र में क़रीब चार घंटे लगते थे।"]]
+    }
+  },
+  {
+    "match": "Why this road slows down every winter",
+    "convertToRoadStory": { "lineFromTitle": "This road was first planned as the Taj Expressway" },
+    "en": {
+      "replace": [
+        ["You are near Tappal, about halfway along this expressway. The limit for cars on this road is 100 kilometres an hour. But these flat fields by the Yamuna fill with thick fog in winter.", "On this expressway, the limit for cars is 100 kilometres an hour. But the flat fields by the Yamuna, around Tappal near the middle of the road, fill with thick fog in winter."],
+        ["the limit for cars has been cut to 75, and to 60 for heavy vehicles.", "the limit has been cut to 75 for cars and 60 for heavy vehicles."]
+      ]
+    },
+    "hi": {
+      "replace": [
+        ["आप टप्पल के पास हैं, इस एक्सप्रेसवे के लगभग बीच में। इस सड़क पर कारों की रफ़्तार की सीमा 100 किलोमीटर प्रति घंटा है। लेकिन यमुना के पास के ये सपाट खेत सर्दियों में घने कोहरे से भर जाते हैं।", "इस एक्सप्रेसवे पर कारों की रफ़्तार की सीमा 100 किलोमीटर प्रति घंटा है। लेकिन यमुना के पास के सपाट खेत, ख़ासकर बीच के टप्पल के आसपास, सर्दियों में घने कोहरे से भर जाते हैं।"]
+      ]
+    }
+  },
+  {
+    "match": "You Are on the Road Built to Reach Mumbai",
+    "convertToRoadStory": { "lineFromTitle": "A road cut new through fields, not widened" },
+    "en": { "title": "The expressway that links Delhi and Mumbai" },
+    "hi": { "title": "दिल्ली और मुंबई को जोड़ने वाला एक्सप्रेसवे" }
+  },
+  {
+    "match": "Eight hours by tonga to Shimla",
+    "en": {
+      "title": "By tonga, Kalka to Shimla took eight hours",
+      "replace": [["Today the same climb by car takes far less.", "Today the same trip by car takes far less."]]
+    },
+    "hi": {
+      "title": "तांगे से कालका से शिमला, आठ घंटे",
+      "replace": [["आज कार से यह चढ़ाई बहुत कम समय में होती है।", "आज कार से यही सफ़र बहुत कम समय में होता है।"]]
+    }
+  },
+  {
+    "match": "One old road, three highway numbers to Lucknow",
+    "en": { "title": "Delhi and Lucknow: one old road, three highway numbers" },
+    "hi": { "title": "दिल्ली और लखनऊ: एक पुरानी सड़क, तीन हाईवे नंबर" }
+  },
+  {
+    "match": "Seventy kilometres of eight-lane road out of Delhi",
+    "en": {
+      "title": "Seventy kilometres of eight lanes, Delhi to Panipat",
+      "replace": [["Out of Delhi, this road is eight lanes wide for about 70 kilometres, from Mukarba Chowk to Panipat.", "Between Mukarba Chowk in Delhi and Panipat, this road is eight lanes wide for about 70 kilometres."]]
+    },
+    "hi": {
+      "title": "सत्तर किलोमीटर की आठ लेन, दिल्ली से पानीपत",
+      "replace": [["दिल्ली से बाहर यह सड़क मुकरबा चौक से पानीपत तक करीब 70 किलोमीटर आठ लेन चौड़ी है।", "दिल्ली के मुकरबा चौक और पानीपत के बीच यह सड़क करीब 70 किलोमीटर आठ लेन चौड़ी है।"]]
+    }
+  },
+  {
+    "match": "The highway climbs over Panipat on a long flyover",
+    "en": { "replace": [["As you reach Panipat, the highway rises onto a six-lane flyover.", "At Panipat, the highway rises onto a six-lane flyover."]] },
+    "hi": { "replace": [["पानीपत पहुँचते ही हाईवे छह लेन के फ्लाईओवर पर चढ़ जाता है।", "पानीपत में हाईवे छह लेन के फ्लाईओवर पर चढ़ जाता है।"]] }
+  }
+]
