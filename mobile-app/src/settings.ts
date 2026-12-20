@@ -28,6 +28,10 @@ export type Settings = {
   interests: InterestKey[];
   /** Vegetarian only, or everything. Food stories are filtered by this. */
   diet: Diet;
+  /** A soft chime before each story. */
+  chime: boolean;
+  /** Turn other apps' music down while a story is spoken. */
+  lowerMusic: boolean;
   /** True once the first-run screens have been finished. */
   onboarded: boolean;
   /** True once the hidden developer menu has been unlocked. */
@@ -41,6 +45,8 @@ const settings: Settings = {
   talkativeness: 'normal',
   interests: [...ALL_INTERESTS],
   diet: 'all',
+  chime: true,
+  lowerMusic: true,
   onboarded: false,
   developer: false,
 };
@@ -67,6 +73,8 @@ export function loadSettings(): Promise<Settings> {
             settings.interests = ALL_INTERESTS.filter(key => saved.interests.includes(key));
           }
           if (saved.diet === 'veg') settings.diet = 'veg';
+          if (saved.chime === false) settings.chime = false;
+          if (saved.lowerMusic === false) settings.lowerMusic = false;
           settings.onboarded = Boolean(saved.onboarded);
           settings.developer = Boolean(saved.developer);
         }

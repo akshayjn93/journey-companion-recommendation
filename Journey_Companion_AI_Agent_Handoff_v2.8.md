@@ -27,7 +27,7 @@ The main product idea has not changed: "Navigation tells you where to go. Journe
 | App | Expo SDK 57, React Native 0.86. Folder `mobile-app/`. |
 | Phone updates | EAS Update, channel `preview`, runtime version 2.1.0, Android. |
 | Branch | `safarnama-mobile-app`. Latest commit when this was written: `8dfc60b`. |
-| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **17** (update 18 is built, not yet published). |
+| App version label | `UPDATE_NUMBER` in `mobile-app/App.tsx`. Last published: **18**. Update 19 (new build 2.2.0, see below) is written but not built or published. |
 
 Live API for the app:
 `GET /v1/content/nearby?lat&lng&radiusMeters&lang&limit`
@@ -314,3 +314,14 @@ Content and other open items:
 
 
 (Update 16 also raised the bottom padding of every screen to 120 so the three-button Android navigation bar does not cover the last buttons. Note: "Take me there" is only on the story card in "Stories around you", not on the review card.)
+
+
+## Build 2.2.0 (written 2026-12-20, NOT yet built or committed)
+- **Chime before each story** and **music turned down during a story**. New files: `mobile-app/src/audioFocus.ts`, `mobile-app/assets/sounds/chime.wav` (two soft notes, 0.95 s, made with a script) and `silence.wav` (1 s, looped to hold the audio focus). `narration.ts` `speakStory` holds focus, plays the chime, then speaks. The voice test (`plain: true`) skips both. The "slow start" time is counted from when the phone was asked to speak, so the chime is not counted.
+- Two new settings, both On by default: `chime` and `lowerMusic` (Settings screen).
+- Packages: `expo-audio ~57.0.5`, `expo-asset ~57.0.22` (needed by expo-audio). Plugin in `app.json` with no microphone and no recording, background playback on (adds the media playback foreground service).
+- `app.json`: version **2.2.0**, versionCode **9**. Runtime policy is `appVersion`, so later updates reach only phones with this build.
+- **Icon and splash (user asked for both, 2026-12-20):** same S-road mark, recoloured: wine background (`#3A1829` to `#2A0F1E`), gold road (`#F2CC6E` to `#D9A441`), cream dot. Files in `mobile-app/assets/` (`icon.png`, `android-icon-*.png`, `splash-icon.png`) and the SVG sources in `assets/safarnama/`. Adaptive icon background colour `#2A0F1E`. New package `expo-splash-screen ~57.0.12` with plugin config (wine background, `splash-icon.png`, width 200). The user rejected an "SN" icon with a spoon. Pictures were made with `@resvg/resvg-js` installed in the scratchpad only. A test prebuild showed the splash colour and logo generated correctly.
+- **Not done:** waiting while Google Maps speaks. It needs a custom native module (Android `AudioManager.getActivePlaybackConfigurations`), which cannot be compiled on this Mac (no Android SDK). The "turn music down" setting also turns Maps voice down only if Maps does not itself take focus; it does not make Safarnama wait.
+- Checked: typecheck passes; Android bundle includes both sounds; a test prebuild showed the expected permissions (FOREGROUND_SERVICE_MEDIA_PLAYBACK, MODIFY_AUDIO_SETTINGS) and no microphone permission. Not tested on a phone.
+- Needs one EAS build (1 of the 4 free ones): `npx eas-cli@latest build --profile preview --platform android` from `mobile-app/`.
