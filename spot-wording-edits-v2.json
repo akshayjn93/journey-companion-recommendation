@@ -1,0 +1,372 @@
+[
+ {
+  "match": "The Hindon Is a River Fed Only by Rain",
+  "en": {
+   "replace": [
+    [
+     "The river you cross here is the Hindon.",
+     "The river just ahead is the Hindon."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "यहाँ आप जिस नदी को पार कर रहे हैं, वह हिंडन है।",
+     "आगे जिस नदी को आप पार करेंगे, वह हिंडन है।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "A Canal to Agra Begins at This Barrage",
+  "en": {
+   "replace": [
+    [
+     "The low dam across the Yamuna here is the Okhla barrage.",
+     "The low dam across the Yamuna just ahead is the Okhla barrage."
+    ],
+    [
+     "which begins right at this point.",
+     "which begins right at that point."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "यमुना पर बना यह छोटा बाँध ओखला बैराज है।",
+     "यमुना पर आगे बना छोटा बाँध ओखला बैराज है।"
+    ],
+    [
+     "उसी साल यहीं से आगरा नहर भी निकाली गई।",
+     "उसी साल वहीं से आगरा नहर भी निकाली गई।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "The railway line that was moved for New Delhi",
+  "en": {
+   "replace": [
+    [
+     "The station here is New Delhi.",
+     "The station just ahead is New Delhi."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "यहाँ का स्टेशन नई दिल्ली है।",
+     "आगे का स्टेशन नई दिल्ली है।"
+    ],
+    [
+     "शुरू में यहाँ सिर्फ़ एक प्लेटफ़ॉर्म",
+     "शुरू में वहाँ सिर्फ़ एक प्लेटफ़ॉर्म"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "This railway line opened on 1 March 1891",
+  "en": {
+   "replace": [
+    [
+     "The station you are passing is Badli.",
+     "The station just ahead is Badli."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "आप जिस स्टेशन से गुज़र रहे हैं, वह बदली है।",
+     "आगे जो स्टेशन आ रहा है, वह बदली है।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "This station became a junction in 1910",
+  "en": {
+   "replace": [
+    [
+     "The station you are passing is Kurukshetra Junction. The main line here opened in 1891",
+     "The station just ahead is Kurukshetra Junction. The main line there opened in 1891"
+    ],
+    [
+     "a branch line opened from here to Kaithal",
+     "a branch line opened from there to Kaithal"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "आप जिस स्टेशन से गुज़र रहे हैं, वह कुरुक्षेत्र जंक्शन है। यहाँ की मुख्य लाइन",
+     "आगे जो स्टेशन आ रहा है, वह कुरुक्षेत्र जंक्शन है। वहाँ की मुख्य लाइन"
+    ],
+    [
+     "दिसंबर 1910 में यहाँ से कैथल तक",
+     "दिसंबर 1910 में वहाँ से कैथल तक"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "Aurangzeb is said to have been crowned here",
+  "en": {
+   "title": "Aurangzeb is said to have been crowned near here",
+   "replace": [
+    [
+     "The area you are passing is Shalimar Bagh.",
+     "The area just ahead is Shalimar Bagh."
+    ],
+    [
+     "a Mughal garden was made here, with",
+     "a Mughal garden was made there, with"
+    ],
+    [
+     "to have been crowned here in 1658",
+     "to have been crowned there in 1658"
+    ]
+   ]
+  },
+  "hi": {
+   "title": "कहा जाता है औरंगज़ेब की ताजपोशी यहीं पास के बाग़ में हुई",
+   "replace": [
+    [
+     "आप जिस इलाक़े से गुज़र रहे हैं, वह शालीमार बाग़ है।",
+     "आगे जो इलाक़ा आ रहा है, वह शालीमार बाग़ है।"
+    ],
+    [
+     "1653 में यहाँ एक मुग़ल बाग़ बना",
+     "1653 में वहाँ एक मुग़ल बाग़ बना"
+    ],
+    [
+     "1658 में औरंगज़ेब की ताजपोशी यहीं हुई",
+     "1658 में औरंगज़ेब की ताजपोशी वहीं हुई"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "The 1857 battle fought across this road",
+  "en": {
+   "replace": [
+    [
+     "a battle was fought right here.",
+     "a battle was fought near here."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "ठीक यहीं एक लड़ाई हुई थी।",
+     "यहीं पास एक लड़ाई हुई थी।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "India's First 14-Lane National Highway",
+  "en": {
+   "replace": [
+    [
+     "The wide highway here is part of",
+     "The wide highway just ahead is part of"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "यहाँ की यह चौड़ी सड़क दिल्ली-मेरठ",
+     "आगे की यह चौड़ी सड़क दिल्ली-मेरठ"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "Jal Mahal: a palace with four floors under water",
+  "en": {
+   "replace": [
+    [
+     "Look at the lake beside the road.",
+     "Just ahead, a lake lies beside the road."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "सड़क के किनारे की झील को देखिए।",
+     "आगे सड़क के किनारे एक झील है।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "Solan's old brewery and the Englishman who started it",
+  "en": {
+   "replace": [
+    [
+     "The big brewery beside the road at Solan goes back",
+     "The big brewery beside the road at Solan, just ahead, goes back"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "सोलन में सड़क के किनारे की बड़ी शराब फैक्ट्री",
+     "आगे सोलन में सड़क के किनारे की बड़ी शराब फैक्ट्री"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "The Husainabad Clock Tower and its flower-shaped dial",
+  "en": {
+   "replace": [
+    [
+     "Look at the clock face. It is shaped like a flower",
+     "The clock face is shaped like a flower"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "घड़ी का चेहरा देखिए। वह 12 पंखुड़ियों वाले फूल जैसा है",
+     "घड़ी का चेहरा 12 पंखुड़ियों वाले फूल जैसा है"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "The Rumi Darwaza, the Turkish Gate of Lucknow",
+  "en": {
+   "replace": [
+    [
+     "Look at the tall gate ahead. This is the Rumi Darwaza,",
+     "The tall gate ahead is the Rumi Darwaza,"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "आगे जो ऊँचा फाटक दिख रहा है, यह रूमी दरवाज़ा है।",
+     "आगे जो ऊँचा फाटक आ रहा है, वह रूमी दरवाज़ा है।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "Hawa Mahal: 953 windows to watch the street unseen",
+  "en": {
+   "replace": [
+    [
+     "Look at the pink front with hundreds of tiny windows, on the main road of the old city. This is Hawa Mahal.",
+     "Just ahead, on the main road of the old city, is a pink front with hundreds of tiny windows. This is Hawa Mahal."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "पुराने शहर की बड़ी सड़क पर सैकड़ों छोटी खिड़कियों वाला गुलाबी मुखड़ा देखिए। यही हवा महल है।",
+     "आगे पुराने शहर की बड़ी सड़क पर सैकड़ों छोटी खिड़कियों वाला गुलाबी मुखड़ा है। यही हवा महल है।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "A 185-foot Buddhist stupa rises beside this Tibetan monastery",
+  "en": {
+   "replace": [
+    [
+     "This is Mindrolling monastery, in the Clement Town area. The tall building here is",
+     "Just ahead is Mindrolling monastery, in the Clement Town area. The tall building there is"
+    ],
+    [
+     "re-founded here in 1965",
+     "re-founded there in 1965"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "यह मिंड्रोलिंग मठ है, क्लेमेंट टाउन इलाक़े में। यहाँ की ऊँची इमारत",
+     "आगे मिंड्रोलिंग मठ है, क्लेमेंट टाउन इलाक़े में। वहाँ की ऊँची इमारत"
+    ],
+    [
+     "मठ की यहाँ 1965 में",
+     "मठ की वहाँ 1965 में"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "Two gates left from a Mughal inn",
+  "en": {
+   "replace": [
+    [
+     "At Gharaunda, the town you are passing, a noble",
+     "At Gharaunda, the town just ahead, a noble"
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "घरौंडा में, जिस क़स्बे से आप गुज़र रहे हैं, फ़िरोज़",
+     "घरौंडा में, जो क़स्बा आगे आ रहा है, फ़िरोज़"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "The milestones emperors left beside this road",
+  "en": {
+   "replace": [
+    [
+     "The road you are on is far older than its tarmac.",
+     "The old road just ahead is far older than its tarmac."
+    ]
+   ]
+  },
+  "hi": {
+   "replace": [
+    [
+     "आप जिस सड़क पर हैं, वह अपने डामर से बहुत पुरानी है।",
+     "आगे की पुरानी सड़क अपने डामर से कहीं पुरानी है।"
+    ]
+   ]
+  }
+ },
+ {
+  "match": "Where India's yellow diggers come from",
+  "en": {
+   "replace": [
+    [
+     "Many of them are born right here.",
+     "Many of them are born near here."
+    ]
+   ]
+  },
+  "hi": {
+   "title": "यहीं पास बनती हैं देश की पीली खुदाई मशीनें",
+   "replace": [
+    [
+     "उनमें से बहुत सी यहीं बनती हैं।",
+     "उनमें से बहुत सी यहीं पास बनती हैं।"
+    ]
+   ]
+  }
+ }
+]
