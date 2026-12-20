@@ -132,9 +132,9 @@ export function Chips<T extends string>({
             accessibilityState={{ checked: picked }}
             accessibilityLabel={option.label}
             onPress={() => onToggle(option.key)}
-            style={[styles.chipButton, picked && styles.choicePicked]}
+            style={[styles.chipButton, picked && styles.chipPicked]}
           >
-            <Text style={[styles.chipLabel, picked && styles.choiceLabelPicked]}>
+            <Text style={[styles.chipLabel, picked && styles.chipLabelPicked]}>
               {picked ? '✓ ' : ''}
               {option.label}
             </Text>
@@ -174,7 +174,7 @@ const styles = StyleSheet.create({
   },
   buttonBig: { minHeight: 68, borderRadius: radius.lg },
   primary: { backgroundColor: colors.accent },
-  secondary: { backgroundColor: colors.surfaceRaised, borderWidth: 1, borderColor: colors.border },
+  secondary: { backgroundColor: colors.secondary, borderWidth: 1, borderColor: colors.secondary },
   // Ghost buttons are quiet text links, so they hug their label.
   ghost: { backgroundColor: 'transparent', alignSelf: 'flex-start', paddingHorizontal: 0 },
   dangerButton: { backgroundColor: 'transparent', borderWidth: 1, borderColor: colors.danger },
@@ -216,5 +216,8 @@ const styles = StyleSheet.create({
     paddingVertical: space.sm,
   },
   chipLabel: { fontSize: 16, fontWeight: '600', color: colors.textMuted },
+  // A picked place or kind of story is teal; the picked language is gold.
+  chipPicked: { backgroundColor: colors.secondary, borderColor: colors.secondary },
+  chipLabelPicked: { color: colors.secondaryText },
   label: { ...type.small, marginBottom: space.sm, textTransform: 'uppercase', letterSpacing: 0.6 },
 });

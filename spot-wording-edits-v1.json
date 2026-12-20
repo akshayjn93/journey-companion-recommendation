@@ -1,0 +1,35 @@
+[
+  {
+    "match": "India's Formula One track beside the road",
+    "en": {
+      "replace": [
+        ["Right beside this road is the only track", "Just ahead, right beside this road, is the only track"],
+        ["was held here on", "was held there on"]
+      ]
+    },
+    "hi": {
+      "replace": [
+        ["इस सड़क के ठीक बगल में भारत का वह अकेला ट्रैक", "थोड़ा आगे, इस सड़क के ठीक बगल में, भारत का वह अकेला ट्रैक"],
+        ["पहली इंडियन ग्रां प्री यहाँ 30", "पहली इंडियन ग्रां प्री वहाँ 30"],
+        ["फ़ॉर्मूला वन यहाँ नहीं लौटी", "फ़ॉर्मूला वन वहाँ नहीं लौटी"]
+      ]
+    }
+  },
+  {
+    "match": "Afghanistan's home cricket ground is here",
+    "en": {
+      "title": "Afghanistan's home cricket ground is near here",
+      "replace": [
+        ["has played its home matches here, in Greater Noida", "has played its home matches near here, in Greater Noida"],
+        ["to play New Zealand here in a Test match", "to play New Zealand there in a Test match"]
+      ]
+    },
+    "hi": {
+      "title": "अफ़ग़ानिस्तान का घरेलू क्रिकेट मैदान यहीं पास है",
+      "replace": [
+        ["अपने घरेलू मैच यहाँ ग्रेटर नोएडा में खेलती रही है", "अपने घरेलू मैच यहाँ पास ही, ग्रेटर नोएडा में खेलती रही है"],
+        ["सितंबर 2024 में यहाँ अफ़ग़ानिस्तान", "सितंबर 2024 में वहाँ अफ़ग़ानिस्तान"]
+      ]
+    }
+  }
+]

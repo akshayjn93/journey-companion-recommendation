@@ -1,4 +1,6 @@
 import * as Speech from 'expo-speech';
+import { holdAudioFocus, playChime, releaseAudioFocus } from './audioFocus';
+import { getSettings } from './settings';
 import { prepareForSpeech } from './speechText';
 import type { StoryLanguage } from './types';
 import { getVoiceFor, speechRateFor } from './voice';
@@ -24,6 +26,8 @@ type Utterance = {
   startedAt: number;
   /** True once the phone reports that it has begun to speak. */
   voiceStarted: boolean;
+  /** When the phone was asked to speak (after the chime). */
+  speakAt?: number;
   /** When the phone began to speak. */
   spokeAt?: number;
   startTimer: ReturnType<typeof setTimeout> | null;
@@ -39,12 +43,15 @@ function end(token: number, reason: EndReason) {
   const finished = current;
   current = null;
   if (finished.startTimer) clearTimeout(finished.startTimer);
+  // Other apps' music comes back to full volume.
+  releaseAudioFocus();
   // A voice that was too slow must not start talking after we gave up on it.
   if (reason === 'no_voice' || reason === 'timeout') Speech.stop();
   finished.onEnd(
     reason,
     Math.round((Date.now() - finished.startedAt) / 1000),
-    finished.spokeAt ? Math.round((finished.spokeAt - finished.startedAt) / 100) / 10 : undefined,
+    // From the moment the phone was asked to speak, so the chime is not counted as a slow start.
+    finished.spokeAt ? Math.round((finished.spokeAt - (finished.speakAt ?? finished.startedAt)) / 100) / 10 : undefined,
   );
 }
 
@@ -52,7 +59,12 @@ function end(token: number, reason: EndReason) {
  * Speaks one story. `onEnd` is called exactly once, with the reason it ended
  * and how many seconds were heard.
  */
-export function speakStory(text: string, onEnd: OnEnd, language: string = 'en') {
+export function speakStory(
+  text: string,
+  onEnd: OnEnd,
+  language: string = 'en',
+  options: { plain?: boolean } = {},
+) {
   const spokenLanguage: StoryLanguage = language === 'hi' ? 'hi' : 'en';
   // What the voice is given. Short forms and road numbers are written out.
   const spokenText = prepareForSpeech(text, spokenLanguage);
@@ -73,20 +85,38 @@ export function speakStory(text: string, onEnd: OnEnd, language: string = 'en') 
   };
   // The whole story in one piece. Speaking it sentence by sentence made the
   // voice stop and start again between sentences.
-  Speech.speak(spokenText, {
-    language: spokenLanguage,
-    voice: getVoiceFor(spokenLanguage),
-    rate: speechRateFor(spokenLanguage),
-    onStart: () => {
-      if (current?.token === token && !current.voiceStarted) {
-        current.voiceStarted = true;
-        current.spokeAt = Date.now();
-      }
-    },
-    onDone: () => end(token, 'finished'),
-    onStopped: () => end(token, 'stopped'),
-    onError: () => end(token, 'error'),
-  });
+  const speak = () => {
+    // Stopped or replaced while the chime was playing.
+    if (!current || current.token !== token) return;
+    current.speakAt = Date.now();
+    Speech.speak(spokenText, {
+      language: spokenLanguage,
+      voice: getVoiceFor(spokenLanguage),
+      rate: speechRateFor(spokenLanguage),
+      onStart: () => {
+        if (current?.token === token && !current.voiceStarted) {
+          current.voiceStarted = true;
+          current.spokeAt = Date.now();
+        }
+      },
+      onDone: () => end(token, 'finished'),
+      onStopped: () => end(token, 'stopped'),
+      onError: () => end(token, 'error'),
+    });
+  };
+
+  // First the audio around the story (music turned down, then the chime), and
+  // only then the story itself. A voice test skips both.
+  const { lowerMusic, chime } = getSettings();
+  if (options.plain || (!lowerMusic && !chime)) {
+    speak();
+    return;
+  }
+  (async () => {
+    if (lowerMusic) await holdAudioFocus();
+    if (chime) await playChime();
+    speak();
+  })();
 }
 
 /** How often a silent word is sent to keep the phone's speech engine awake. */
@@ -145,6 +175,6 @@ export function testVoice(
       ? 'यह सफ़रनामा है। आपकी आवाज़ ठीक काम कर रही है।'
       : 'This is Safarnama. Your voice is working.';
   return new Promise(resolve => {
-    speakStory(line, (reason, seconds) => resolve({ reason, seconds }), language);
+    speakStory(line, (reason, seconds) => resolve({ reason, seconds }), language, { plain: true });
   });
 }

@@ -12,6 +12,8 @@ export function SettingsScreen({
   onTalkativeness,
   onToggleInterest,
   onDiet,
+  onChime,
+  onLowerMusic,
   playedCount,
   onForgetPlayed,
   onDeveloper,
@@ -23,6 +25,8 @@ export function SettingsScreen({
   onTalkativeness: (value: Talkativeness) => void;
   onToggleInterest: (key: InterestKey) => void;
   onDiet: (diet: Diet) => void;
+  onChime: (on: boolean) => void;
+  onLowerMusic: (on: boolean) => void;
   /** How many stories this phone remembers having told. */
   playedCount: number;
   onForgetPlayed: () => void;
@@ -124,6 +128,32 @@ export function SettingsScreen({
         {settings.diet === 'veg'
           ? 'You will only hear about places where the story recommends vegetarian food.'
           : 'You will hear about every kind of place to eat.'}
+      </Text>
+
+      <Gap size={space.xl} />
+      <Label>Chime before a story</Label>
+      <Choice
+        value={settings.chime ? 'on' : 'off'}
+        onChange={value => onChime(value === 'on')}
+        options={[
+          { value: 'on', label: 'On' },
+          { value: 'off', label: 'Off' },
+        ]}
+      />
+      <Gap size={space.lg} />
+      <Label>Turn music down during a story</Label>
+      <Choice
+        value={settings.lowerMusic ? 'on' : 'off'}
+        onChange={value => onLowerMusic(value === 'on')}
+        options={[
+          { value: 'on', label: 'On' },
+          { value: 'off', label: 'Off' },
+        ]}
+      />
+      <Gap size={space.sm} />
+      <Text style={type.small}>
+        A soft two-note chime tells you a story is about to start. With the music setting on, music
+        from other apps is turned down while the story is spoken and comes back after it.
       </Text>
 
       <Gap size={space.xl} />

@@ -184,7 +184,7 @@ export async function startDriving(): Promise<{ ok: boolean; message: string }> 
       foregroundService: {
         notificationTitle: 'Safarnama is tracking your drive',
         notificationBody: 'Listening for nearby stories along your route.',
-        notificationColor: '#F77F00',
+        notificationColor: '#D9A441',
       },
     });
     await markStep('Tracking started, waiting for first GPS fix');

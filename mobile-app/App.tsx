@@ -62,7 +62,7 @@ installGlobalErrorHandler();
 
 // Changes sent through Expo Update keep the same version and build number, so
 // this counter is the only way to see on the phone that an update arrived.
-const UPDATE_NUMBER = 16;
+const UPDATE_NUMBER = 19;
 
 const VERSION = `${appConfig.expo.version} (build ${appConfig.expo.android.versionCode}, update ${UPDATE_NUMBER})`;
 
@@ -537,6 +537,8 @@ export default function App() {
         onTalkativeness={talkativeness => updateSettings({ talkativeness })}
         onToggleInterest={toggleInterest}
         onDiet={diet => updateSettings({ diet })}
+        onChime={chime => updateSettings({ chime })}
+        onLowerMusic={lowerMusic => updateSettings({ lowerMusic })}
         playedCount={playedCount}
         onForgetPlayed={handleForgetPlayed}
         onDeveloper={openDeveloper}
