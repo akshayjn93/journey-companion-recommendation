@@ -119,6 +119,7 @@ export function Home({
       </Text>
 
       <Gap size={space.xl} />
+      <View style={{ borderTopWidth: 1, borderTopColor: colors.accent, opacity: 0.6, marginBottom: space.lg }} />
       <AppButton label={loading ? 'Getting stories…' : 'Start drive'} big loading={loading} onPress={onStart} />
       <Gap size={space.md} />
       <Text style={type.small}>
