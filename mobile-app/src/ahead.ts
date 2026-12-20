@@ -256,10 +256,23 @@ export function chooseNext(
 
 // ---- Heading to a place ---------------------------------------------------
 
-/** Stories of the place the listener is heading to start this far out. */
-export const DESTINATION_START_METERS = 20000;
+/**
+ * Stories of the place the listener is heading to start this far from the
+ * place's edge (so this far plus the place's radius from its centre).
+ */
+export const DESTINATION_START_METERS = 10000;
 /** Stories of the destination can follow each other this soon. */
-export const DESTINATION_GAP_MS = 60 * 1000;
+export const DESTINATION_GAP_MS = 2 * 60 * 1000;
+
+/**
+ * Only town-level stories are told early because the listener is heading to
+ * the place: a whole town, a must-hear, a food place, or a town just off the
+ * road. A story about one spot (a bridge, a barrage, a gate) waits until the
+ * listener is near it, under the normal rules.
+ */
+export function isDestinationStory(story: Story): boolean {
+  return isFood(story) || isArea(story) || isMustHear(story) || isNearbyTown(story);
+}
 
 /**
  * Unplayed stories that belong to the destination, once the listener is
@@ -279,6 +292,7 @@ export function findAtDestination(
   for (const story of stories) {
     if (excludeIds.has(story.id)) continue;
     if (isRoad(story)) continue;
+    if (!isDestinationStory(story)) continue;
     const point = story.point ?? story.triggerPoint;
     if (!point) continue;
     if (haversineMeters([place.lng, place.lat], [point.lng, point.lat]) > place.radiusMeters) continue;
