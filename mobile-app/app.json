@@ -7,15 +7,18 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true,
+      "supportsTablet": false,
       "infoPlist": {
         "UIBackgroundModes": [
           "location",
           "audio"
         ],
-        "NSLocationWhenInUseUsageDescription": "Safarnama uses your location to trigger nearby stories along your route.",
-        "NSLocationAlwaysAndWhenInUseUsageDescription": "Safarnama uses your location in the background so stories keep triggering while your phone is locked or the app is minimized."
-      }
+        "NSLocationWhenInUseUsageDescription": "Safarnama uses your location to tell you stories about the places you are passing.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Safarnama uses your location in the background so stories keep playing while your phone is locked or another app, such as maps, is open.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.safarnama.app",
+      "buildNumber": "1"
     },
     "android": {
       "versionCode": 9,
@@ -48,10 +51,12 @@
       [
         "expo-location",
         {
-          "locationAlwaysAndWhenInUsePermission": "Safarnama uses your location in the background so stories keep triggering while your phone is locked or the app is minimized.",
+          "locationAlwaysAndWhenInUsePermission": "Safarnama uses your location in the background so stories keep playing while your phone is locked or another app, such as maps, is open.",
           "isAndroidBackgroundLocationEnabled": true,
           "isAndroidForegroundServiceEnabled": true,
-          "androidForegroundServiceIcon": "./assets/android-icon-monochrome.png"
+          "androidForegroundServiceIcon": "./assets/android-icon-monochrome.png",
+          "isIosBackgroundLocationEnabled": true,
+          "locationWhenInUsePermission": "Safarnama uses your location to tell you stories about the places you are passing."
         }
       ],
       [

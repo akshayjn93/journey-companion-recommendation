@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Alert, BackHandler, Share } from 'react-native';
+import { Alert, BackHandler, Platform, Share } from 'react-native';
 import appConfig from './app.json';
 import { fetchJourneySimulation } from './src/api';
 import {
@@ -64,7 +64,9 @@ installGlobalErrorHandler();
 // this counter is the only way to see on the phone that an update arrived.
 const UPDATE_NUMBER = 19;
 
-const VERSION = `${appConfig.expo.version} (build ${appConfig.expo.android.versionCode}, update ${UPDATE_NUMBER})`;
+const BUILD_NUMBER =
+  Platform.OS === 'ios' ? appConfig.expo.ios.buildNumber : appConfig.expo.android.versionCode;
+const VERSION = `${appConfig.expo.version} (build ${BUILD_NUMBER}, update ${UPDATE_NUMBER})`;
 
 type Page = 'home' | 'settings' | 'developer' | 'review';
 

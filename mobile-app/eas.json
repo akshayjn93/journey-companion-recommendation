@@ -5,7 +5,18 @@
       "android": {
         "buildType": "apk"
       },
-      "channel": "preview"
+      "channel": "preview",
+      "ios": {
+        "simulator": false,
+        "image": "sdk-57"
+      }
+    },
+    "testflight": {
+      "distribution": "store",
+      "channel": "preview",
+      "ios": {
+        "image": "sdk-57"
+      }
     }
   }
 }
