@@ -181,6 +181,9 @@ export async function startDriving(): Promise<{ ok: boolean; message: string }> 
       timeInterval: 5000,
       distanceInterval: 25,
       showsBackgroundLocationIndicator: true,
+      // iPhone only: do not let iOS pause tracking when it thinks the vehicle has stopped.
+      pausesUpdatesAutomatically: false,
+      activityType: Location.ActivityType.AutomotiveNavigation,
       foregroundService: {
         notificationTitle: 'Safarnama is tracking your drive',
         notificationBody: 'Listening for nearby stories along your route.',
