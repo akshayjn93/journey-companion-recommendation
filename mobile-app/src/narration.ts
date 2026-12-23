@@ -1,8 +1,10 @@
+import { createAudioPlayer, type AudioPlayer } from 'expo-audio';
 import * as Speech from 'expo-speech';
-import { holdAudioFocus, playChime, releaseAudioFocus } from './audioFocus';
+import { configureAudio, holdAudioFocus, playChime, releaseAudioFocus } from './audioFocus';
 import { getSettings } from './settings';
 import { prepareForSpeech } from './speechText';
 import type { StoryLanguage } from './types';
+import { cachedAudioUri } from './storyAudio';
 import { getVoiceFor, speechRateFor } from './voice';
 
 /** Why a narration ended. */
@@ -32,11 +34,26 @@ type Utterance = {
   spokeAt?: number;
   startTimer: ReturnType<typeof setTimeout> | null;
   maxMs: number;
+  /** The recorded voice player, when the story is told from a recording. */
+  player?: AudioPlayer;
   onEnd: OnEnd;
 };
 
 let current: Utterance | null = null;
 let nextToken = 0;
+
+/** Stops and frees the recording player of a story. */
+function releasePlayer(utterance: Utterance) {
+  const player = utterance.player;
+  if (!player) return;
+  utterance.player = undefined;
+  try {
+    player.pause();
+    player.remove();
+  } catch {
+    // Already gone.
+  }
+}
 
 function end(token: number, reason: EndReason) {
   if (!current || current.token !== token) return;
@@ -45,6 +62,7 @@ function end(token: number, reason: EndReason) {
   if (finished.startTimer) clearTimeout(finished.startTimer);
   // Other apps' music comes back to full volume.
   releaseAudioFocus();
+  releasePlayer(finished);
   // A voice that was too slow must not start talking after we gave up on it.
   if (reason === 'no_voice' || reason === 'timeout') Speech.stop();
   finished.onEnd(
@@ -56,6 +74,44 @@ function end(token: number, reason: EndReason) {
 }
 
 /**
+ * Tells the story from a recording on the phone. `onFail` is called once if
+ * the recording cannot be played, so the phone's voice can take over.
+ */
+async function playRecording(token: number, uri: string, seconds: number | undefined, onFail: () => void) {
+  // Plays in silent mode and in the background, even with the chime and music setting off.
+  await configureAudio();
+  if (!current || current.token !== token) return;
+  let failed = false;
+  const fail = () => {
+    if (failed) return;
+    failed = true;
+    if (current?.token === token) releasePlayer(current);
+    onFail();
+  };
+  try {
+    const player = createAudioPlayer({ uri });
+    current.player = player;
+    // The length of the recording is known, so wait for that, not for a guess.
+    if (seconds) current.maxMs = Math.max(30000, seconds * 1000 + 20000);
+    player.addListener('playbackStatusUpdate', status => {
+      if (!current || current.token !== token || failed) return;
+      if (status.error) {
+        fail();
+        return;
+      }
+      if (status.playing && !current.voiceStarted) {
+        current.voiceStarted = true;
+        current.spokeAt = Date.now();
+      }
+      if (status.didJustFinish) end(token, 'finished');
+    });
+    player.play();
+  } catch {
+    fail();
+  }
+}
+
+/**
  * Speaks one story. `onEnd` is called exactly once, with the reason it ended
  * and how many seconds were heard.
  */
@@ -63,7 +119,7 @@ export function speakStory(
   text: string,
   onEnd: OnEnd,
   language: string = 'en',
-  options: { plain?: boolean } = {},
+  options: { plain?: boolean; audio?: { audioUrl?: string; audioSeconds?: number } } = {},
 ) {
   const spokenLanguage: StoryLanguage = language === 'hi' ? 'hi' : 'en';
   // What the voice is given. Short forms and road numbers are written out.
@@ -87,6 +143,19 @@ export function speakStory(
   // voice stop and start again between sentences.
   const speak = () => {
     // Stopped or replaced while the chime was playing.
+    if (!current || current.token !== token) return;
+    current.speakAt = Date.now();
+    // A recording saved on the phone is told instead of the phone's voice.
+    // If it cannot be played, the phone's voice takes over.
+    const recording = options.audio ? cachedAudioUri(options.audio) : null;
+    if (recording) {
+      playRecording(token, recording, options.audio?.audioSeconds, speakWithPhoneVoice);
+      return;
+    }
+    speakWithPhoneVoice();
+  };
+
+  const speakWithPhoneVoice = () => {
     if (!current || current.token !== token) return;
     current.speakAt = Date.now();
     Speech.speak(spokenText, {

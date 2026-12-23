@@ -140,6 +140,8 @@ export async function fetchNearbyStories(
             ? item.coordinateQuality
             : null,
         routeLine: cleanLine(item.routeLine),
+        audioUrl: typeof item.audioUrl === 'string' && item.audioUrl ? item.audioUrl : undefined,
+        audioSeconds: typeof item.audioSeconds === 'number' ? item.audioSeconds : undefined,
         approxKm: null,
       }));
 

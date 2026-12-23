@@ -55,6 +55,7 @@ import {
 import { buildTripSummary, type TripSummary } from './src/trip';
 import type { Story, StoryLanguage, TriggerPoint } from './src/types';
 import { fitsDiet, type InterestKey } from './src/interests';
+import { countAudio, downloadAudioFor } from './src/storyAudio';
 import { Screen } from './src/ui';
 import { hasVoiceFor, loadVoiceSettings } from './src/voice';
 
@@ -62,7 +63,7 @@ installGlobalErrorHandler();
 
 // Changes sent through Expo Update keep the same version and build number, so
 // this counter is the only way to see on the phone that an update arrived.
-const UPDATE_NUMBER = 19;
+const UPDATE_NUMBER = 20;
 
 const BUILD_NUMBER =
   Platform.OS === 'ios' ? appConfig.expo.ios.buildNumber : appConfig.expo.android.versionCode;
@@ -131,6 +132,8 @@ export default function App() {
       if (!active) setLastRun(await readLastRun());
       setPlayedCount((await readExplorePlayed()).length);
       setReady(true);
+      // Stories saved from the last drive get their recorded voices when on Wi-Fi.
+      downloadAudioFor(getState().stories).catch(() => {});
     })();
 
     return () => {
@@ -308,6 +311,17 @@ export default function App() {
   const handleForgetPlayed = async () => {
     await forgetExplorePlayed();
     setPlayedCount(0);
+  };
+
+  /** Settings: "Download voices now". Works on any network, because the listener asked for it. */
+  const handleDownloadAudio = async (): Promise<string> => {
+    const near = await fetchNearbyForPreview(settings.apiBase, settings.storyLanguage);
+    const total = countAudio(near.stories).total;
+    if (!total) return 'No recorded voices are available near you yet.';
+    const result = await downloadAudioFor(near.stories, { force: true });
+    return result.saved >= result.total
+      ? `All ${result.total} voices around you are saved.`
+      : `Saved ${result.saved} of ${result.total}. Try again to save the rest.`;
   };
 
   // ---- Developer menu actions -------------------------------------------
@@ -541,6 +555,8 @@ export default function App() {
         onDiet={diet => updateSettings({ diet })}
         onChime={chime => updateSettings({ chime })}
         onLowerMusic={lowerMusic => updateSettings({ lowerMusic })}
+        onAudioOnMobileData={audioOnMobileData => updateSettings({ audioOnMobileData })}
+        onDownloadAudio={handleDownloadAudio}
         playedCount={playedCount}
         onForgetPlayed={handleForgetPlayed}
         onDeveloper={openDeveloper}
