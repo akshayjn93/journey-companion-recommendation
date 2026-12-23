@@ -94,6 +94,7 @@ export function PreviewScreen({
         }
       },
       languageOf(target),
+      { audio: target },
     );
   };
 

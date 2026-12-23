@@ -287,6 +287,7 @@ export default function App() {
       story.summary,
       () => setAroundPlayingId(current => (current === story.id ? null : current)),
       story.language ?? 'en',
+      { audio: story },
     );
   };
 
