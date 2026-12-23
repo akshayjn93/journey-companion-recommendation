@@ -270,6 +270,11 @@ export async function contentRoutes(app: FastifyInstance) {
       ...(row.route_line_json
         ? { routeLine: JSON.parse(row.route_line_json).coordinates as [number, number][] }
         : {}),
+      // Recorded voice, from the same row as the text above. The phone plays
+      // it when it has it and uses the phone voice when it does not.
+      ...(row.audio_url
+        ? { audioUrl: row.audio_url, audioSeconds: row.audio_seconds ?? null }
+        : {}),
       distanceMeters: Math.round(Number(row.distance_m)),
     }));
 
