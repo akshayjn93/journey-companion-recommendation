@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Alert, Text, View } from 'react-native';
 import { AppButton, Card, Chips, Choice, Gap, Label, Screen } from '../ui';
 import { colors, space, type } from '../theme';
@@ -14,6 +15,8 @@ export function SettingsScreen({
   onDiet,
   onChime,
   onLowerMusic,
+  onAudioOnMobileData,
+  onDownloadAudio,
   playedCount,
   onForgetPlayed,
   onDeveloper,
@@ -27,6 +30,9 @@ export function SettingsScreen({
   onDiet: (diet: Diet) => void;
   onChime: (on: boolean) => void;
   onLowerMusic: (on: boolean) => void;
+  onAudioOnMobileData: (on: boolean) => void;
+  /** Saves the recorded voices for the stories around the phone. Resolves to a line to show. */
+  onDownloadAudio: () => Promise<string>;
   /** How many stories this phone remembers having told. */
   playedCount: number;
   onForgetPlayed: () => void;
@@ -35,6 +41,19 @@ export function SettingsScreen({
   version: string;
 }) {
   const voice = useVoice(settings.storyLanguage);
+  const [downloading, setDownloading] = useState(false);
+  const [audioStatus, setAudioStatus] = useState<string | null>(null);
+
+  const download = async () => {
+    setDownloading(true);
+    setAudioStatus('Saving voices. This can take a few minutes.');
+    try {
+      setAudioStatus(await onDownloadAudio());
+    } catch {
+      setAudioStatus('Could not save the voices now. Check your internet and try again.');
+    }
+    setDownloading(false);
+  };
 
   const confirmForget = () =>
     Alert.alert(
@@ -65,26 +84,57 @@ export function SettingsScreen({
       <Gap size={space.xl} />
       <Label>Voice</Label>
       <Card>
-        <Text style={type.body}>{voice.label}</Text>
+        <Text style={type.body}>
+          Stories are told in a recorded voice. They are saved on your phone, so they play without signal.
+        </Text>
         <Gap size={space.md} />
-        <AppButton label="Hear the voice" kind="secondary" loading={voice.testing} onPress={voice.test} />
-        <Gap size={space.sm} />
-        <AppButton
-          label="Try another voice"
-          kind="secondary"
-          disabled={!voice.voices.length || voice.testing}
-          onPress={voice.next}
+        <Choice
+          value={settings.audioOnMobileData ? 'any' : 'wifi'}
+          onChange={(value: 'wifi' | 'any') => onAudioOnMobileData(value === 'any')}
+          options={[
+            { value: 'wifi', label: 'Save on Wi-Fi only' },
+            { value: 'any', label: 'Also on mobile data' },
+          ]}
         />
-        {voice.result ? (
+        <Gap size={space.md} />
+        <AppButton
+          label="Download voices now"
+          kind="secondary"
+          loading={downloading}
+          disabled={downloading}
+          onPress={download}
+        />
+        {audioStatus ? (
           <View>
-            <Gap size={space.md} />
-            <Text style={type.small}>{voice.result}</Text>
+            <Gap size={space.sm} />
+            <Text style={type.small}>{audioStatus}</Text>
           </View>
         ) : null}
         <Gap size={space.md} />
         <Text style={type.small}>
-          The voices come from your phone. More can be added in the phone's Text-to-speech settings.
+          A story with no saved recording is told with the voice built into your phone. A full download of the stories around you is about 20 to 40 MB.
         </Text>
+        {settings.developer ? (
+          <View>
+            <Gap size={space.lg} />
+            <Text style={type.body}>Phone voice (advanced): {voice.label}</Text>
+            <Gap size={space.md} />
+            <AppButton label="Hear the phone voice" kind="secondary" loading={voice.testing} onPress={voice.test} />
+            <Gap size={space.sm} />
+            <AppButton
+              label="Try another phone voice"
+              kind="secondary"
+              disabled={!voice.voices.length || voice.testing}
+              onPress={voice.next}
+            />
+            {voice.result ? (
+              <View>
+                <Gap size={space.md} />
+                <Text style={type.small}>{voice.result}</Text>
+              </View>
+            ) : null}
+          </View>
+        ) : null}
       </Card>
 
       <Gap size={space.xl} />

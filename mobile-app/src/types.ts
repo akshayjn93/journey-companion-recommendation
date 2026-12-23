@@ -26,6 +26,9 @@ export type Story = {
    * is about. The story is told whenever the traveller is on this line.
    */
   routeLine?: [number, number][];
+  /** Link to a recorded voice for this story, in the same language as the text. Missing when there is none. */
+  audioUrl?: string;
+  audioSeconds?: number;
   approxKm: number | null;
 };
 

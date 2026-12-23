@@ -16,7 +16,8 @@ let chime: AudioPlayer | null = null;
 let hold: AudioPlayer | null = null;
 let holding = false;
 
-async function configure(): Promise<void> {
+/** Sets how the app's sound behaves (silent switch, background, ducking). Safe to call often. */
+export async function configureAudio(): Promise<void> {
   if (configured) return;
   configured = true;
   try {
@@ -33,7 +34,7 @@ async function configure(): Promise<void> {
 /** Starts holding the audio focus. Other apps' music is turned down. */
 export async function holdAudioFocus(): Promise<void> {
   try {
-    await configure();
+    await configureAudio();
     if (!hold) {
       hold = createAudioPlayer(require('../assets/sounds/silence.wav'));
       hold.loop = true;
@@ -78,7 +79,7 @@ export function playChime(maxMs = 1600): Promise<void> {
     const timer = setTimeout(finish, maxMs);
     (async () => {
       try {
-        await configure();
+        await configureAudio();
         if (!chime) chime = createAudioPlayer(require('../assets/sounds/chime.wav'));
         subscription = chime.addListener('playbackStatusUpdate', status => {
           if (status.didJustFinish) finish();

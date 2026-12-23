@@ -16,6 +16,7 @@ import {
 import { fetchNearbyStories } from './api';
 import { recordDownload } from './connection';
 import { keepVoiceWarm } from './narration';
+import { downloadAudioFor } from './storyAudio';
 import { markStep, recordError } from './diagnostics';
 import { haversineMeters } from './geo';
 import type { StoryLanguage } from './types';
@@ -128,6 +129,8 @@ export async function prepareExplore(
 
   resetExplore();
   resetJourneyState(EXPLORE_JOURNEY_ID, result.stories, { apiBase, center, playedIds, language });
+  // Recorded voices are saved in the background. The drive does not wait for them.
+  downloadAudioFor(result.stories).catch(() => {});
   return { ok: true, message: `${fresh} new stories saved.` };
 }
 
@@ -171,6 +174,7 @@ function refreshIfNeeded(position: Position) {
       if (!now.isDriving || now.mode !== 'explore' || now.center !== center) return;
       // An empty answer is kept too: it means we drove out of covered areas.
       replaceNearbyStories(result.stories, newCenter);
+      downloadAudioFor(result.stories).catch(() => {});
       recordDownload(true);
       markStep(`Nearby stories refreshed, ${result.stories.length} stories`);
     })

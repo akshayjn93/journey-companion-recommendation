@@ -5,7 +5,6 @@ import { AppButton, Chips, Choice, Gap, Label, Screen } from '../ui';
 import { colors, space, type } from '../theme';
 import { INTERESTS, type Diet, type InterestKey } from '../interests';
 import type { StoryLanguage } from '../types';
-import { useVoice } from '../useVoice';
 
 /** The four first-run screens: what this is, location, what you like, and language. */
 export function Onboarding({
@@ -27,7 +26,6 @@ export function Onboarding({
 }) {
   const [step, setStep] = useState(0);
   const [locationNote, setLocationNote] = useState<string | null>(null);
-  const voice = useVoice(language);
 
   const askLocation = async () => {
     try {
@@ -132,22 +130,9 @@ export function Onboarding({
           />
           <Gap />
           <Label>Voice</Label>
-          <Text style={type.body}>{voice.label}</Text>
-          <Gap size={space.md} />
-          <AppButton label="Hear the voice" kind="secondary" loading={voice.testing} onPress={voice.test} />
-          <Gap size={space.sm} />
-          <AppButton
-            label="Try another voice"
-            kind="secondary"
-            disabled={!voice.voices.length || voice.testing}
-            onPress={voice.next}
-          />
-          {voice.result ? (
-            <View>
-              <Gap size={space.md} />
-              <Text style={type.small}>{voice.result}</Text>
-            </View>
-          ) : null}
+          <Text style={type.body}>
+            Stories are told in a recorded voice. They are saved on your phone when you are on Wi-Fi, so they also play without signal.
+          </Text>
           <Gap size={space.xxl} />
           <AppButton label="Done" big onPress={onDone} />
           <Gap size={space.sm} />

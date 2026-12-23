@@ -6,6 +6,7 @@ import { logPlay } from './playLog';
 import { GAP_MINUTES, getSettings } from './settings';
 import { getState, setState } from './store';
 import type { Story } from './types';
+import { cachedAudioUri } from './storyAudio';
 import { describeVoice } from './voice';
 
 /**
@@ -63,6 +64,12 @@ function distanceTo(story: Story, position: Position | null): number | undefined
   const point = story.triggerPoint ?? story.point;
   if (!point || !position) return undefined;
   return Math.round(haversineMeters([position.lng, position.lat], [point.lng, point.lat]));
+}
+
+/** For the play log: the recorded voice when the story has one on the phone, else the phone voice. */
+function voiceForLog(story: Story) {
+  if (cachedAudioUri(story)) return { voice: 'recorded', voiceNeedsInternet: false };
+  return describeVoice(story.language === 'hi' ? 'hi' : 'en');
 }
 
 function findStory(id: string): Story | undefined {
@@ -147,7 +154,7 @@ export function playNext(position?: Position, gapMs: number = minGapMs()): Story
     distanceMeters: distanceTo(story, here),
     speedKmh: here?.speedKmh,
     accuracyMeters: here?.accuracyMeters,
-    ...describeVoice(story.language === 'hi' ? 'hi' : 'en'),
+    ...voiceForLog(story),
     ...connectionForLog(),
   });
   markStep(`Speaking story "${story.title}"`);
@@ -156,6 +163,7 @@ export function playNext(position?: Position, gapMs: number = minGapMs()): Story
     (reason, listenedSeconds, startDelaySeconds) =>
       onStoryEnd(story, reason, listenedSeconds, startDelaySeconds),
     story.language ?? 'en',
+    { audio: story },
   );
   return story;
 }
@@ -175,7 +183,7 @@ function onStoryEnd(
     listenedSeconds,
     startDelaySeconds,
     distanceMeters: distanceTo(story, lastPosition),
-    ...describeVoice(story.language === 'hi' ? 'hi' : 'en'),
+    ...voiceForLog(story),
   });
   if (reason === 'no_voice') {
     // Nothing was heard, so the story does not count as played, and we try
@@ -242,6 +250,7 @@ export function playStoryNow(story: Story) {
     (reason, listenedSeconds, startDelaySeconds) =>
       onStoryEnd(story, reason, listenedSeconds, startDelaySeconds),
     story.language ?? 'en',
+    { audio: story },
   );
 }
 
@@ -278,6 +287,7 @@ export function replayCurrentStory() {
     (reason, listenedSeconds, startDelaySeconds) =>
       onStoryEnd(story, reason, listenedSeconds, startDelaySeconds),
     story.language ?? 'en',
+    { audio: story },
   );
 }
 
