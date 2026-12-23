@@ -84,6 +84,9 @@ export type NearbyStoryRow = {
   route_line_json: string | null;
   /** 'exact', 'approximate', or null when not known. */
   coordinate_quality: string | null;
+  /** Recorded voice for this story, from the same row as the text language. Null when none. */
+  audio_url: string | null;
+  audio_seconds: number | null;
 };
 
 /**
@@ -107,6 +110,8 @@ export async function findNearPoint(
       COALESCE(t.narration_hint, te.narration_hint) AS narration_hint,
       ST_X(c.location) AS lng,
       ST_Y(c.location) AS lat,
+      CASE WHEN t.content_id IS NOT NULL THEN t.audio_url ELSE te.audio_url END AS audio_url,
+      CASE WHEN t.content_id IS NOT NULL THEN t.audio_seconds ELSE te.audio_seconds END AS audio_seconds,
       LEAST(
         ST_Distance(c.location::geography, here.geom::geography),
         COALESCE(ST_Distance(c.route_line::geography, here.geom::geography), 'Infinity'::float8)
