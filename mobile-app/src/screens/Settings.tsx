@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Alert, Text, View } from 'react-native';
 import { AppButton, Card, Chips, Choice, Gap, Label, Screen } from '../ui';
 import { colors, space, type } from '../theme';
@@ -15,8 +14,6 @@ export function SettingsScreen({
   onDiet,
   onChime,
   onLowerMusic,
-  onAudioOnMobileData,
-  onDownloadAudio,
   playedCount,
   onForgetPlayed,
   onDeveloper,
@@ -30,9 +27,6 @@ export function SettingsScreen({
   onDiet: (diet: Diet) => void;
   onChime: (on: boolean) => void;
   onLowerMusic: (on: boolean) => void;
-  onAudioOnMobileData: (on: boolean) => void;
-  /** Saves the recorded voices for the stories around the phone. Resolves to a line to show. */
-  onDownloadAudio: () => Promise<string>;
   /** How many stories this phone remembers having told. */
   playedCount: number;
   onForgetPlayed: () => void;
@@ -41,19 +35,6 @@ export function SettingsScreen({
   version: string;
 }) {
   const voice = useVoice(settings.storyLanguage);
-  const [downloading, setDownloading] = useState(false);
-  const [audioStatus, setAudioStatus] = useState<string | null>(null);
-
-  const download = async () => {
-    setDownloading(true);
-    setAudioStatus('Saving voices. This can take a few minutes.');
-    try {
-      setAudioStatus(await onDownloadAudio());
-    } catch {
-      setAudioStatus('Could not save the voices now. Check your internet and try again.');
-    }
-    setDownloading(false);
-  };
 
   const confirmForget = () =>
     Alert.alert(
@@ -88,31 +69,8 @@ export function SettingsScreen({
           Stories are told in a recorded voice. They are saved on your phone, so they play without signal.
         </Text>
         <Gap size={space.md} />
-        <Choice
-          value={settings.audioOnMobileData ? 'any' : 'wifi'}
-          onChange={(value: 'wifi' | 'any') => onAudioOnMobileData(value === 'any')}
-          options={[
-            { value: 'wifi', label: 'Save on Wi-Fi only' },
-            { value: 'any', label: 'Also on mobile data' },
-          ]}
-        />
-        <Gap size={space.md} />
-        <AppButton
-          label="Download voices now"
-          kind="secondary"
-          loading={downloading}
-          disabled={downloading}
-          onPress={download}
-        />
-        {audioStatus ? (
-          <View>
-            <Gap size={space.sm} />
-            <Text style={type.small}>{audioStatus}</Text>
-          </View>
-        ) : null}
-        <Gap size={space.md} />
         <Text style={type.small}>
-          A story with no saved recording is told with the voice built into your phone. A full download of the stories around you is about 20 to 40 MB.
+          The voices save by themselves when you start a drive or open Stories around you. On Wi-Fi all of them are saved, about 20 to 40 MB. On mobile data only the 40 nearest are saved. A story with no saved recording is told with the voice built into your phone.
         </Text>
         {settings.developer ? (
           <View>

@@ -11,6 +11,7 @@
  *   --lang en|hi     only one language
  *   --out <folder>   where to save the files (default ./audio-out)
  *   --texts <file>   read stories from a json file instead of the database
+ *   --with-title     say the story title first (a short pause, then the story), as the phone voice does
  *                    (a list of {id, language, title, text}); no DATABASE_URL needed
  *
  * Environment (type these in your own terminal; never save them in a file):
@@ -26,7 +27,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { db } from '../src/common/db.js';
-import { RATE, VOICES, audioHash, spokenText, type Lang } from './lib/audio-hash.js';
+import { RATE, VOICES, audioHash, spokenText, titledText, type Lang } from './lib/audio-hash.js';
 
 const FORMAT = 'audio-24khz-48kbitrate-mono-mp3';
 const CONCURRENCY = 3;
@@ -76,6 +77,7 @@ async function main() {
   const limit = valueOf('--limit') ? Number(valueOf('--limit')) : Infinity;
   const only = valueOf('--lang') as Lang | undefined;
   const outDir = valueOf('--out') ?? 'audio-out';
+  const withTitle = args.includes('--with-title');
 
   const textsFile = valueOf('--texts');
   let source: { id: string; language: Lang; title: string; text: string | null }[];
@@ -102,7 +104,7 @@ async function main() {
       language: row.language,
       title: row.title,
       // The very same cleaning the phone applies before speaking.
-      text: spokenText(row.text!, row.language),
+      text: spokenText(withTitle ? titledText(row.title, row.text!, row.language) : row.text!, row.language),
     }));
 
   const withFile = rows.map(row => {

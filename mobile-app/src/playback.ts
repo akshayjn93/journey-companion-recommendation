@@ -6,7 +6,7 @@ import { logPlay } from './playLog';
 import { GAP_MINUTES, getSettings } from './settings';
 import { getState, setState } from './store';
 import type { Story } from './types';
-import { cachedAudioUri } from './storyAudio';
+import { cachedAudioUri, saveStoryAudio } from './storyAudio';
 import { describeVoice } from './voice';
 
 /**
@@ -225,6 +225,15 @@ export function getLastPosition(): Position | null {
  * now. It counts as played, and the usual quiet gap follows it.
  */
 export function playStoryNow(story: Story) {
+  // A story that is not saved yet is saved first (about a second), on any network.
+  if (story.audioUrl && !cachedAudioUri(story)) {
+    saveStoryAudio(story, 5000).finally(() => startPicked(story));
+    return;
+  }
+  startPicked(story);
+}
+
+function startPicked(story: Story) {
   // Ending the current story first lets its own bookkeeping finish.
   stopSpeaking('stopped');
   const state = getState();

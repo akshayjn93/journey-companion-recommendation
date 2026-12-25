@@ -8,6 +8,7 @@ import {
   HeadingTracker,
   isFood,
   isRoad,
+  bearingDegrees,
   PaceTracker,
   ROAD_QUIET_MS,
   WALK_GAP_MS,
@@ -16,10 +17,10 @@ import {
 import { fetchNearbyStories } from './api';
 import { recordDownload } from './connection';
 import { keepVoiceWarm } from './narration';
-import { downloadAudioFor } from './storyAudio';
+import { downloadAudioFor, saveFirstAudio } from './storyAudio';
 import { markStep, recordError } from './diagnostics';
-import { haversineMeters } from './geo';
-import type { StoryLanguage } from './types';
+import { haversineMeters, pointAhead } from './geo';
+import type { Story, StoryLanguage, TriggerPoint } from './types';
 import {
   canStartNow,
   currentGapMs,
@@ -56,6 +57,23 @@ const REFRESH_RETRY_MS = 3 * 60 * 1000;
 /** The first download can be slow when the server is waking up. */
 const FIRST_DOWNLOAD_TIMEOUT_MS = 70000;
 const REFRESH_TIMEOUT_MS = 20000;
+/**
+ * Stories are also downloaded around a point this far ahead, in the direction
+ * of travel. On a long trip the signal can drop for an hour. Stories already
+ * on the phone for the next 200 km or so keep the trip going.
+ */
+const LOOKAHEAD_METERS = 120000;
+/** Stories ahead of the traveller are kept up to this far. */
+const KEEP_AHEAD_METERS = 260000;
+/** Stories behind the traveller are kept only this far. */
+const KEEP_BEHIND_METERS = 40000;
+/** With no known direction, keep stories this close. */
+const KEEP_ANY_DIRECTION_METERS = 150000;
+/**
+ * Most stories kept on the phone at once. The saved list must stay under about
+ * 2 MB (an Android limit on one stored value); a Hindi story is about 2 KB.
+ */
+const MAX_KEPT_STORIES = 800;
 
 const heading = new HeadingTracker();
 const pace = new PaceTracker();
@@ -101,13 +119,13 @@ export async function prepareExplore(
   const center = { lng: fix.coords.longitude, lat: fix.coords.latitude };
 
   await markStep('Downloading stories near you');
-  const result = await fetchNearbyStories(
-    apiBase,
-    center,
-    DOWNLOAD_RADIUS_METERS,
-    FIRST_DOWNLOAD_TIMEOUT_MS,
-    language,
-  );
+  // With a destination chosen, also download ahead, towards it.
+  const toward = destination
+    ? bearingDegrees(center, destination)
+    : null;
+  const result = {
+    stories: await fetchWithLookahead(apiBase, center, toward, FIRST_DOWNLOAD_TIMEOUT_MS, language),
+  };
   recordDownload(true);
   await markStep(`Nearby stories downloaded, ${result.stories.length} stories`);
   if (!result.stories.length) {
@@ -129,8 +147,10 @@ export async function prepareExplore(
 
   resetExplore();
   resetJourneyState(EXPLORE_JOURNEY_ID, result.stories, { apiBase, center, playedIds, language });
-  // Recorded voices are saved in the background. The drive does not wait for them.
-  downloadAudioFor(result.stories).catch(() => {});
+  // The nearest few recordings are saved first (waiting at most 8 seconds), so
+  // the first stories already have the recorded voice. The rest saves while driving.
+  await saveFirstAudio(result.stories, center);
+  downloadAudioFor(result.stories, center).catch(() => {});
   return { ok: true, message: `${fresh} new stories saved.` };
 }
 
@@ -156,6 +176,69 @@ export async function fetchNearbyForPreview(apiBase: string, language: StoryLang
   );
 }
 
+/**
+ * Downloads the stories around `center`, and also around a point ahead when
+ * the direction of travel is known. Failing to get the area ahead is fine:
+ * only the area around `center` has to work.
+ */
+async function fetchWithLookahead(
+  apiBase: string,
+  center: TriggerPoint,
+  bearing: number | null,
+  timeoutMs: number,
+  language: StoryLanguage,
+): Promise<Story[]> {
+  const aroundHere = fetchNearbyStories(apiBase, center, DOWNLOAD_RADIUS_METERS, timeoutMs, language);
+  let ahead: Promise<Story[]> = Promise.resolve([]);
+  if (bearing !== null) {
+    const [lng, lat] = pointAhead([center.lng, center.lat], bearing, LOOKAHEAD_METERS);
+    ahead = fetchNearbyStories(apiBase, { lng, lat }, DOWNLOAD_RADIUS_METERS, timeoutMs, language)
+      .then(result => result.stories)
+      .catch(() => []);
+  }
+  const here = (await aroundHere).stories;
+  const seen = new Set(here.map(story => story.id));
+  return [...here, ...(await ahead).filter(story => !seen.has(story.id))];
+}
+
+/**
+ * Joins a fresh download with the stories already on the phone. Stories ahead
+ * are kept (they were downloaded in advance), stories far behind are dropped,
+ * and the story playing now or waiting to play is never dropped.
+ */
+function mergeKept(
+  fresh: Story[],
+  old: Story[],
+  here: TriggerPoint,
+  headingDeg: number | null,
+  mustKeep: ReadonlySet<string>,
+): Story[] {
+  const byId = new Map(fresh.map(story => [story.id, story]));
+  for (const story of old) if (!byId.has(story.id)) byId.set(story.id, story);
+  const kept: { story: Story; d: number }[] = [];
+  for (const story of byId.values()) {
+    const point = story.point ?? story.triggerPoint;
+    if (!point) {
+      if (mustKeep.has(story.id)) kept.push({ story, d: 0 });
+      continue;
+    }
+    const d = haversineMeters([here.lng, here.lat], [point.lng, point.lat]);
+    let keep = mustKeep.has(story.id);
+    if (!keep) {
+      if (headingDeg === null) {
+        keep = d <= KEEP_ANY_DIRECTION_METERS;
+      } else {
+        const turn = bearingDegrees(here, point) - headingDeg;
+        const angle = Math.abs(((turn + 540) % 360) - 180);
+        keep = angle <= 100 ? d <= KEEP_AHEAD_METERS : d <= KEEP_BEHIND_METERS;
+      }
+    }
+    if (keep) kept.push({ story, d });
+  }
+  kept.sort((a, b) => a.d - b.d);
+  return kept.slice(0, MAX_KEPT_STORIES).map(item => item.story);
+}
+
 /** Downloads a fresh set of stories once the traveller has moved far enough. */
 function refreshIfNeeded(position: Position) {
   const { apiBase, center, storyLanguage } = getState();
@@ -167,16 +250,20 @@ function refreshIfNeeded(position: Position) {
   refreshing = true;
   lastRefreshAttemptAt = Date.now();
   const newCenter = { lng: position.lng, lat: position.lat };
-  fetchNearbyStories(apiBase, newCenter, DOWNLOAD_RADIUS_METERS, REFRESH_TIMEOUT_MS, storyLanguage)
-    .then(result => {
+  fetchWithLookahead(apiBase, newCenter, lastHeading, REFRESH_TIMEOUT_MS, storyLanguage)
+    .then(fetched => {
       // Ignore the result if driving stopped or a new journey started meanwhile.
       const now = getState();
       if (!now.isDriving || now.mode !== 'explore' || now.center !== center) return;
-      // An empty answer is kept too: it means we drove out of covered areas.
-      replaceNearbyStories(result.stories, newCenter);
-      downloadAudioFor(result.stories).catch(() => {});
+      // Stories ahead stay on the phone, stories far behind go, and the story
+      // playing or waiting is never dropped.
+      const mustKeep = new Set(now.queuedIds);
+      if (now.currentStoryId) mustKeep.add(now.currentStoryId);
+      const merged = mergeKept(fetched, now.stories, newCenter, lastHeading, mustKeep);
+      replaceNearbyStories(merged, newCenter);
+      downloadAudioFor(merged, newCenter).catch(() => {});
       recordDownload(true);
-      markStep(`Nearby stories refreshed, ${result.stories.length} stories`);
+      markStep(`Nearby stories refreshed, ${fetched.length} downloaded, ${merged.length} kept`);
     })
     .catch(() => {
       // No signal is normal on the highway. The saved stories keep working.

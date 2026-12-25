@@ -32,8 +32,6 @@ export type Settings = {
   chime: boolean;
   /** Turn other apps' music down while a story is spoken. */
   lowerMusic: boolean;
-  /** Save recorded voices on mobile data too. Off by default: they are saved on Wi-Fi. */
-  audioOnMobileData: boolean;
   /** True once the first-run screens have been finished. */
   onboarded: boolean;
   /** True once the hidden developer menu has been unlocked. */
@@ -49,7 +47,6 @@ const settings: Settings = {
   diet: 'all',
   chime: true,
   lowerMusic: true,
-  audioOnMobileData: false,
   onboarded: false,
   developer: false,
 };
@@ -78,7 +75,6 @@ export function loadSettings(): Promise<Settings> {
           if (saved.diet === 'veg') settings.diet = 'veg';
           if (saved.chime === false) settings.chime = false;
           if (saved.lowerMusic === false) settings.lowerMusic = false;
-          if (saved.audioOnMobileData === true) settings.audioOnMobileData = true;
           settings.onboarded = Boolean(saved.onboarded);
           settings.developer = Boolean(saved.developer);
         }

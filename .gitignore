@@ -25,7 +25,7 @@ yarn-error.log*
 # editor
 .vscode/*
 !.vscode/extensions.json
-audio-out/
+audio-out*/
 backend/audio-test-texts.json
 voice-test*/
-backend/audio-texts-all.json
+backend/audio-texts-*.json

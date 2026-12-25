@@ -19,7 +19,7 @@
 
 import { readFileSync } from 'node:fs';
 import { db } from '../src/common/db.js';
-import { audioHash, spokenText, type Lang } from './lib/audio-hash.js';
+import { audioHash, spokenText, titledText, type Lang } from './lib/audio-hash.js';
 import type { Uploaded } from './upload-audio.js';
 
 async function main() {
@@ -49,8 +49,8 @@ async function main() {
   try {
     await client.query('BEGIN');
     for (const item of items) {
-      const row = await client.query<{ text: string | null; audio_text_hash: string | null }>(
-        `SELECT COALESCE(long_description, short_description) AS text,
+      const row = await client.query<{ text: string | null; title: string; audio_text_hash: string | null }>(
+        `SELECT title, COALESCE(long_description, short_description) AS text,
                 ${hasColumns ? 'audio_text_hash' : 'NULL::text AS audio_text_hash'}
            FROM content_translations WHERE content_id = $1 AND language = $2`,
         [item.contentId, item.language],
@@ -59,8 +59,11 @@ async function main() {
         missing.push(`${item.title} (${item.language})`);
         continue;
       }
-      const current = audioHash(spokenText(row.rows[0].text, item.language as Lang), item.language as Lang);
-      if (current !== item.textHash) {
+      // The audio may have been made with the title said first, or without it.
+      const lang = item.language as Lang;
+      const plain = audioHash(spokenText(row.rows[0].text, lang), lang);
+      const titled = audioHash(spokenText(titledText(row.rows[0].title, row.rows[0].text, lang), lang), lang);
+      if (item.textHash !== plain && item.textHash !== titled) {
         stale.push(`${item.title} (${item.language})`);
         continue;
       }

@@ -55,7 +55,7 @@ import {
 import { buildTripSummary, type TripSummary } from './src/trip';
 import type { Story, StoryLanguage, TriggerPoint } from './src/types';
 import { fitsDiet, type InterestKey } from './src/interests';
-import { countAudio, downloadAudioFor } from './src/storyAudio';
+import { cachedAudioUri, downloadAudioFor, saveStoryAudio } from './src/storyAudio';
 import { Screen } from './src/ui';
 import { hasVoiceFor, loadVoiceSettings } from './src/voice';
 
@@ -102,6 +102,7 @@ export default function App() {
   const [playLog, setPlayLog] = useState<PlayLogEntry[]>([]);
   const [playedCount, setPlayedCount] = useState(0);
   const versionTaps = useRef<number[]>([]);
+  const aroundToken = useRef(0);
   // "Stories around you". During a drive it uses the stories already saved;
   // from the home screen it downloads the ones near the phone.
   const [aroundOpen, setAroundOpen] = useState(false);
@@ -250,6 +251,7 @@ export default function App() {
   // ---- "Stories around you" ----------------------------------------------
 
   const closeAround = () => {
+    aroundToken.current++;
     stopSpeaking('stopped');
     setAroundPlayingId(null);
     setAround(null);
@@ -272,6 +274,8 @@ export default function App() {
       }
       setHeardIds(new Set(await readExplorePlayed()));
       setAround({ stories: result.stories, position: result.center });
+      // The recorded voices of the list are saved in the background, nearest first.
+      downloadAudioFor(result.stories, result.center).catch(() => {});
     } catch (err: any) {
       await recordError('Stories around you', err);
       setError(friendly(err, 'Could not get the stories near you. Please try again.'));
@@ -281,8 +285,13 @@ export default function App() {
   };
 
   // Outside a drive, a picked story is simply spoken. It is not marked as heard.
-  const playAround = (story: Story) => {
+  const playAround = async (story: Story) => {
+    const token = ++aroundToken.current;
     setAroundPlayingId(story.id);
+    // A story that is not saved yet is saved first (about a second), on any network.
+    if (story.audioUrl && !cachedAudioUri(story)) await saveStoryAudio(story);
+    // The listener tapped something else, or stopped, while the file was saving.
+    if (token !== aroundToken.current) return;
     speakStory(
       story.summary,
       () => setAroundPlayingId(current => (current === story.id ? null : current)),
@@ -312,17 +321,6 @@ export default function App() {
   const handleForgetPlayed = async () => {
     await forgetExplorePlayed();
     setPlayedCount(0);
-  };
-
-  /** Settings: "Download voices now". Works on any network, because the listener asked for it. */
-  const handleDownloadAudio = async (): Promise<string> => {
-    const near = await fetchNearbyForPreview(settings.apiBase, settings.storyLanguage);
-    const total = countAudio(near.stories).total;
-    if (!total) return 'No recorded voices are available near you yet.';
-    const result = await downloadAudioFor(near.stories, { force: true });
-    return result.saved >= result.total
-      ? `All ${result.total} voices around you are saved.`
-      : `Saved ${result.saved} of ${result.total}. Try again to save the rest.`;
   };
 
   // ---- Developer menu actions -------------------------------------------
@@ -514,6 +512,7 @@ export default function App() {
         playingId={aroundPlayingId}
         onPlay={playAround}
         onStop={() => {
+          aroundToken.current++;
           stopSpeaking('stopped');
           setAroundPlayingId(null);
         }}
@@ -556,8 +555,6 @@ export default function App() {
         onDiet={diet => updateSettings({ diet })}
         onChime={chime => updateSettings({ chime })}
         onLowerMusic={lowerMusic => updateSettings({ lowerMusic })}
-        onAudioOnMobileData={audioOnMobileData => updateSettings({ audioOnMobileData })}
-        onDownloadAudio={handleDownloadAudio}
         playedCount={playedCount}
         onForgetPlayed={handleForgetPlayed}
         onDeveloper={openDeveloper}

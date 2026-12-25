@@ -5,6 +5,7 @@
  *   npm run import-content
  *   npm run import-content -- path/to/content.json
  *   npm run import-content -- path/to/content.json --pending
+ *   npm run import-content -- path/to/content.json --dry-run   (does everything, then rolls back; writes nothing)
  *
  * Imports are idempotent by content_key. Re-running the same file updates the
  * existing story and its translations instead of creating another UUID row.
@@ -68,6 +69,7 @@ function buildContentKey(rec: ContentRecord): string {
 async function main() {
   const args = process.argv.slice(2);
   const pending = args.includes('--pending');
+  const dryRun = args.includes('--dry-run');
   const fileArg = args.find(arg => !arg.startsWith('--'));
   const filePath = fileArg ?? resolve(__dirname, '../../delhi-nainital-content-v1.json');
 
@@ -93,6 +95,7 @@ async function main() {
 
   const client = await db.connect();
   let upserted = 0;
+  let created = 0;
 
   try {
     await client.query('BEGIN');
@@ -161,6 +164,7 @@ async function main() {
         );
       } else {
         contentId = id;
+        created++;
 
         await client.query(
           `INSERT INTO content
@@ -226,8 +230,13 @@ async function main() {
       console.log(`  ✓  [${rec.category.padEnd(12)}] ${rec.translations.en.title}`);
     }
 
-    await client.query('COMMIT');
-    console.log(`\n✓ Import complete — ${upserted} content records upserted.\n`);
+    if (dryRun) {
+      await client.query('ROLLBACK');
+      console.log(`\nDRY RUN: nothing was written. ${created} new stories, ${upserted - created} already in the database (would be updated).\n`);
+    } else {
+      await client.query('COMMIT');
+      console.log(`\n✓ Import complete — ${upserted} content records upserted.\n`);
+    }
   } catch (err) {
     await client.query('ROLLBACK');
     console.error('\n✗ Import failed, transaction rolled back.\n', err);
